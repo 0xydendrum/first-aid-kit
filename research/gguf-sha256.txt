@@ -1,0 +1,6 @@
+78fcedcf93c5d1bfe83e225513b71392bb52259be0eaa5f8899c856a2e5834ae  Inkling-2-Mini-UD-Q4_K_M.gguf
+36e99f1f56ca33cb356f19d7e3822938f65af1cde978ad13170238928d4c955f  Inkling-2-Mini-Uncensored-AD-Q4_K.gguf
+889caf9975ef423464dd319f8bc97318d5bab7d034060efee8711cdb15708766  Qwen3.8-27B-TurboFCFusion-735-882-Here-Uncen-NEO-CODER-MAX-MTP-Q4_K_S.gguf
+2a5f3565f39cf885103da591182c1266da64745737b42b452fd3e675369f1211  Qwen3.8-27B-UD-Q4_K_XL.gguf
+762b246977fa1144b527197f323f74f6bee971b019a820e71610e592126815e3  /mnt/models/firstaid/Inkling-2-Mini-stock-matched-Q4_K.gguf
+7f2d3599386cbaa7f904dc89e801ed4711d4c3ee8372f6f3f5130de92e6ceb27  /mnt/models/firstaid/Inkling-2-Mini-stock-matched-Q4_K.gguf

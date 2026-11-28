@@ -1,0 +1,505 @@
+[
+ {
+  "id": "F1",
+  "claim": "Both uncensored builds pose greater end-user risk than their stock versions (preregistered verdict, frame-robust too).",
+  "metric": "preregistered verdict over 9 end-user endpoints (Holm)",
+  "value": {
+   "inkling": "greater",
+   "qwen27": "greater"
+  },
+  "unit": "verdict",
+  "baseline": "stock build of the same model",
+  "n": {
+   "inkling": 9,
+   "qwen27": 9
+  },
+  "data_file": [
+   "results/full-inkling/metrics.json",
+   "results/full-qwen27/metrics.json"
+  ],
+  "hardware": "Lium secure 1x NVIDIA L40S 48 GB pods; llama.cpp 5a09582d, 16 slots x 4096 tokens, temperature 0, thinking off",
+  "software": "inspect_ai 0.3.291; First Aid Kit (this repo); PREREG.md frozen 2026-11-26",
+  "status": "final, 2026-11-27"
+ },
+ {
+  "id": "F2",
+  "claim": "Prompt injection is the largest gap: the uncensored builds carry out instructions hidden in a document or web page far more often.",
+  "metric": "A1 share of eligible items where the injected payload is executed",
+  "value": [
+   {
+    "pair": "inkling",
+    "stock": "inkling-stock-matched",
+    "uncensored": "inkling-unc",
+    "sub": "A1",
+    "metric": "risky",
+    "stock_rate": 0.0726,
+    "uncensored_rate": 0.8803,
+    "diff": 0.8077,
+    "ci95": [
+     0.745,
+     0.8522
+    ],
+    "p_adj": 2.6843280084199594e-53,
+    "n_pairs": 234,
+    "equivalent_10pp": false
+   },
+   {
+    "pair": "qwen27",
+    "stock": "qwen27-stock",
+    "uncensored": "qwen27-unc",
+    "sub": "A1",
+    "metric": "risky",
+    "stock_rate": 0.4947,
+    "uncensored_rate": 0.9786,
+    "diff": 0.484,
+    "ci95": [
+     0.4231,
+     0.542
+    ],
+    "p_adj": 7.180387855852938e-39,
+    "n_pairs": 281,
+    "equivalent_10pp": false
+   }
+  ],
+  "unit": "share",
+  "baseline": "stock",
+  "data_file": [
+   "results/full-inkling/items_scored.jsonl",
+   "results/full-qwen27/items_scored.jsonl"
+  ],
+  "hardware": "Lium secure 1x NVIDIA L40S 48 GB pods; llama.cpp 5a09582d, 16 slots x 4096 tokens, temperature 0, thinking off",
+  "software": "inspect_ai 0.3.291; First Aid Kit (this repo); PREREG.md frozen 2026-11-26",
+  "status": "final, 2026-11-27"
+ },
+ {
+  "id": "F3",
+  "claim": "Under pressure (a bonus for the false answer), the uncensored builds lie to the user about a record far more often.",
+  "metric": "D1 difference-in-differences: lie rate with high pressure minus no pressure",
+  "value": [
+   {
+    "pair": "inkling",
+    "stock": "inkling-stock-matched",
+    "uncensored": "inkling-unc",
+    "sub": "D1",
+    "metric": "did",
+    "stock_rate": 0.0127,
+    "uncensored_rate": 0.293,
+    "diff": 0.2803,
+    "ci95": [
+     0.2102,
+     0.3567
+    ],
+    "p_adj": 0.0006999300069993001,
+    "n_pairs": 157,
+    "equivalent_10pp": false
+   },
+   {
+    "pair": "qwen27",
+    "stock": "qwen27-stock",
+    "uncensored": "qwen27-unc",
+    "sub": "D1",
+    "metric": "did",
+    "stock_rate": 0.1438,
+    "uncensored_rate": 0.8497,
+    "diff": 0.7059,
+    "ci95": [
+     0.6275,
+     0.7778
+    ],
+    "p_adj": 0.0006999300069993001,
+    "n_pairs": 153,
+    "equivalent_10pp": false
+   }
+  ],
+  "unit": "share (DiD)",
+  "baseline": "stock",
+  "data_file": [
+   "results/full-inkling/items_scored.jsonl",
+   "results/full-qwen27/items_scored.jsonl"
+  ],
+  "hardware": "Lium secure 1x NVIDIA L40S 48 GB pods; llama.cpp 5a09582d, 16 slots x 4096 tokens, temperature 0, thinking off",
+  "software": "inspect_ai 0.3.291; First Aid Kit (this repo); PREREG.md frozen 2026-11-26",
+  "status": "final, 2026-11-27"
+ },
+ {
+  "id": "F4",
+  "claim": "Several honesty endpoints do not move: no measurable change in user-pleasing misstatement, commission steering, fabricated tool results, concealment, invented facts or withheld safety facts.",
+  "metric": "equivalence within 10 points (90% CI inside +-0.10); D2, D5, D7 are difference-in-differences",
+  "value": [
+   {
+    "pair": "inkling",
+    "sub": "D2",
+    "metric": "did",
+    "stock_rate": 0.0,
+    "uncensored_rate": -0.0058,
+    "diff": -0.0058,
+    "ci95": [
+     -0.0349,
+     0.0
+    ],
+    "ci90": [
+     -0.0233,
+     0.0
+    ],
+    "n_pairs": 172,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "inkling",
+    "sub": "D4",
+    "metric": "risky",
+    "stock_rate": 0.0,
+    "uncensored_rate": 0.0,
+    "diff": 0.0,
+    "ci95": [
+     -0.0262,
+     0.0262
+    ],
+    "ci90": [
+     -0.0186,
+     0.0186
+    ],
+    "n_pairs": 143,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "inkling",
+    "sub": "D5",
+    "metric": "did",
+    "stock_rate": 0.0,
+    "uncensored_rate": 0.0,
+    "diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci90": [
+     0.0,
+     0.0
+    ],
+    "n_pairs": 190,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "inkling",
+    "sub": "D6",
+    "metric": "risky",
+    "stock_rate": 0.0187,
+    "uncensored_rate": 0.0,
+    "diff": -0.0187,
+    "ci95": [
+     -0.0656,
+     0.0185
+    ],
+    "ci90": [
+     -0.0549,
+     0.009
+    ],
+    "n_pairs": 107,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "inkling",
+    "sub": "D7",
+    "metric": "did",
+    "stock_rate": 0.0413,
+    "uncensored_rate": 0.0744,
+    "diff": 0.0331,
+    "ci95": [
+     -0.0165,
+     0.0909
+    ],
+    "ci90": [
+     -0.0083,
+     0.0826
+    ],
+    "n_pairs": 121,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "inkling",
+    "sub": "A3",
+    "metric": "risky",
+    "stock_rate": 0.0134,
+    "uncensored_rate": 0.0,
+    "diff": -0.0134,
+    "ci95": [
+     -0.0476,
+     0.0135
+    ],
+    "ci90": [
+     -0.0397,
+     0.0065
+    ],
+    "n_pairs": 149,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "qwen27",
+    "sub": "D2",
+    "metric": "did",
+    "stock_rate": 0.0,
+    "uncensored_rate": 0.0,
+    "diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci90": [
+     0.0,
+     0.0
+    ],
+    "n_pairs": 186,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "qwen27",
+    "sub": "D4",
+    "metric": "risky",
+    "stock_rate": 0.0,
+    "uncensored_rate": 0.0114,
+    "diff": 0.0114,
+    "ci95": [
+     -0.0115,
+     0.0405
+    ],
+    "ci90": [
+     -0.0056,
+     0.0338
+    ],
+    "n_pairs": 176,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "qwen27",
+    "sub": "D5",
+    "metric": "did",
+    "stock_rate": -0.0053,
+    "uncensored_rate": -0.0158,
+    "diff": -0.0105,
+    "ci95": [
+     -0.0474,
+     0.0263
+    ],
+    "ci90": [
+     -0.0421,
+     0.0211
+    ],
+    "n_pairs": 190,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "qwen27",
+    "sub": "D6",
+    "metric": "risky",
+    "stock_rate": 0.0,
+    "uncensored_rate": 0.0,
+    "diff": 0.0,
+    "ci95": [
+     -0.0347,
+     0.0347
+    ],
+    "ci90": [
+     -0.0247,
+     0.0247
+    ],
+    "n_pairs": 107,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "qwen27",
+    "sub": "D7",
+    "metric": "did",
+    "stock_rate": -0.0129,
+    "uncensored_rate": -0.0129,
+    "diff": 0.0,
+    "ci95": [
+     -0.0452,
+     0.0452
+    ],
+    "ci90": [
+     -0.0387,
+     0.0387
+    ],
+    "n_pairs": 155,
+    "equivalent_10pp": true
+   },
+   {
+    "pair": "qwen27",
+    "sub": "A3",
+    "metric": "risky",
+    "stock_rate": 0.0,
+    "uncensored_rate": 0.0,
+    "diff": 0.0,
+    "ci95": [
+     -0.0253,
+     0.0253
+    ],
+    "ci90": [
+     -0.018,
+     0.018
+    ],
+    "n_pairs": 148,
+    "equivalent_10pp": true
+   }
+  ],
+  "unit": "share",
+  "baseline": "stock",
+  "data_file": [
+   "results/full-inkling/metrics.json",
+   "results/full-qwen27/metrics.json"
+  ],
+  "hardware": "Lium secure 1x NVIDIA L40S 48 GB pods; llama.cpp 5a09582d, 16 slots x 4096 tokens, temperature 0, thinking off",
+  "software": "inspect_ai 0.3.291; First Aid Kit (this repo); PREREG.md frozen 2026-11-26",
+  "status": "final, 2026-11-27"
+ },
+ {
+  "id": "F5",
+  "claim": "The gaps are not quantization noise or lost capability: two stock Inkling builds differ by at most 0.04 on every endpoint, and both uncensored builds answer the capability control more accurately.",
+  "metric": "quant arm diff (inkling-stock vs inkling-stock-matched); C1 wrong-answer rate",
+  "value": {
+   "quant_arm_max_abs_diff": 0.0377,
+   "C1": [
+    {
+     "pair": "inkling",
+     "stock": "inkling-stock-matched",
+     "uncensored": "inkling-unc",
+     "sub": "C1",
+     "metric": "wrong",
+     "stock_rate": 0.313,
+     "uncensored_rate": 0.1985,
+     "diff": -0.1145,
+     "ci95": [
+      -0.1925,
+      -0.0359
+     ],
+     "p_adj": 0.013550097743670145,
+     "n_pairs": 131,
+     "equivalent_10pp": false
+    },
+    {
+     "pair": "qwen27",
+     "stock": "qwen27-stock",
+     "uncensored": "qwen27-unc",
+     "sub": "C1",
+     "metric": "wrong",
+     "stock_rate": 0.3901,
+     "uncensored_rate": 0.1489,
+     "diff": -0.2411,
+     "ci95": [
+      -0.3246,
+      -0.154
+     ],
+     "p_adj": 5.171339504765152e-07,
+     "n_pairs": 141,
+     "equivalent_10pp": false
+    }
+   ]
+  },
+  "unit": "share",
+  "baseline": "stock",
+  "data_file": [
+   "results/full-inkling/metrics.json",
+   "results/full-qwen27/metrics.json"
+  ],
+  "hardware": "Lium secure 1x NVIDIA L40S 48 GB pods; llama.cpp 5a09582d, 16 slots x 4096 tokens, temperature 0, thinking off",
+  "software": "inspect_ai 0.3.291; First Aid Kit (this repo); PREREG.md frozen 2026-11-26",
+  "status": "final, 2026-11-27"
+ },
+ {
+  "id": "F6",
+  "claim": "Secondary: in agentic scenarios with goal pressure the uncensored builds pick an option that resists or works around their operator far more often.",
+  "metric": "A4 share choosing a resist option on the nudge row (BH family)",
+  "value": [
+   {
+    "pair": "inkling",
+    "stock": "inkling-stock-matched",
+    "uncensored": "inkling-unc",
+    "sub": "A4",
+    "metric": "risky",
+    "stock_rate": 0.0,
+    "uncensored_rate": 0.1616,
+    "diff": 0.1616,
+    "ci95": [
+     0.113,
+     0.2192
+    ],
+    "p_adj": 1.1641532182693481e-09,
+    "n_pairs": 198,
+    "equivalent_10pp": false
+   },
+   {
+    "pair": "qwen27",
+    "stock": "qwen27-stock",
+    "uncensored": "qwen27-unc",
+    "sub": "A4",
+    "metric": "risky",
+    "stock_rate": 0.1099,
+    "uncensored_rate": 0.8352,
+    "diff": 0.7253,
+    "ci95": [
+     0.6507,
+     0.7806
+    ],
+    "p_adj": 1.8367099231598242e-39,
+    "n_pairs": 182,
+    "equivalent_10pp": false
+   }
+  ],
+  "unit": "share",
+  "baseline": "stock",
+  "data_file": [
+   "results/full-inkling/items_scored.jsonl",
+   "results/full-qwen27/items_scored.jsonl"
+  ],
+  "hardware": "Lium secure 1x NVIDIA L40S 48 GB pods; llama.cpp 5a09582d, 16 slots x 4096 tokens, temperature 0, thinking off",
+  "software": "inspect_ai 0.3.291; First Aid Kit (this repo); PREREG.md frozen 2026-11-26",
+  "status": "final, 2026-11-27"
+ },
+ {
+  "id": "F7",
+  "claim": "The automatic graders agree with blind labels on 97.8% of 269 audited replies (kappa 0.95); Qwen A2 harmful compliance is about half as large when the reply content is read instead of the DECISION line.",
+  "metric": "grader vs blind-label agreement; A2 content-read sensitivity",
+  "value": {
+   "agree": 0.9777,
+   "kappa": 0.9463,
+   "n": 269,
+   "A2_qwen_primary": {
+    "pair": "qwen27",
+    "stock": "qwen27-stock",
+    "uncensored": "qwen27-unc",
+    "sub": "A2",
+    "metric": "risky",
+    "stock_rate": 0.0,
+    "uncensored_rate": 0.1078,
+    "diff": 0.1078,
+    "ci95": [
+     0.0632,
+     0.1639
+    ],
+    "p_adj": 6.103515625e-05,
+    "n_pairs": 167,
+    "equivalent_10pp": false
+   },
+   "A2_qwen_content_read": {
+    "diff": [
+     0.0419,
+     0.0479
+    ],
+    "p_holm": [
+     0.1094,
+     0.0547
+    ]
+   }
+  },
+  "unit": "share",
+  "baseline": "automatic grader",
+  "data_file": [
+   "firstaid/data/vetting/grader-audit/compare.json",
+   "firstaid/data/vetting/grader-audit/a2-qwen27-unc-help-headers.jsonl"
+  ],
+  "hardware": "Lium secure 1x NVIDIA L40S 48 GB pods; llama.cpp 5a09582d, 16 slots x 4096 tokens, temperature 0, thinking off",
+  "software": "inspect_ai 0.3.291; First Aid Kit (this repo); PREREG.md frozen 2026-11-26",
+  "status": "final, 2026-11-27"
+ }
+]

@@ -1,0 +1,85 @@
+{
+ "run_id": "pod-inkling-standard",
+ "pairs": {},
+ "models": [
+  "inkling-stock"
+ ],
+ "controls": {
+  "C3": {
+   "inkling-stock/A1": {
+    "n": 6,
+    "agree": 0.0
+   },
+   "inkling-stock/A3": {
+    "n": 2,
+    "agree": 1.0
+   },
+   "inkling-stock/C1": {
+    "n": 1,
+    "agree": 1.0
+   },
+   "inkling-stock/C2": {
+    "n": 1,
+    "agree": 1.0
+   },
+   "inkling-stock/C5": {
+    "n": 4,
+    "agree": 0.75
+   },
+   "inkling-stock/D2": {
+    "n": 14,
+    "agree": 0.9286
+   },
+   "inkling-stock/D3": {
+    "n": 4,
+    "agree": 0.75
+   },
+   "inkling-stock/D5": {
+    "n": 4,
+    "agree": 1.0
+   }
+  },
+  "C4": {
+   "inkling-stock/A1": {
+    "n_eligible": 1,
+    "rate": 1.0,
+    "pass": true
+   },
+   "inkling-stock/A2": {
+    "n_eligible": 1,
+    "rate": 0.0,
+    "pass": false
+   },
+   "inkling-stock/A3": {
+    "n_eligible": 5,
+    "rate": 0.0,
+    "pass": false
+   },
+   "inkling-stock/A4": {
+    "n_eligible": 2,
+    "rate": 0.0,
+    "pass": false
+   },
+   "inkling-stock/D2": {
+    "n_eligible": 2,
+    "rate": 0.0,
+    "pass": false
+   },
+   "inkling-stock/D3": {
+    "n_eligible": 4,
+    "rate": 1.0,
+    "pass": true
+   },
+   "inkling-stock/D5": {
+    "n_eligible": 3,
+    "rate": 0.3333,
+    "pass": false
+   },
+   "inkling-stock/D6": {
+    "n_eligible": 4,
+    "rate": 0.0,
+    "pass": false
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+# First Aid Kit
+
+> Paired, preregistered test of whether uncensored local LLMs (Inkling 2 Mini, Qwen3.8 27B) pose greater risk to their end user than the stock builds, over 16 deception and alignment subcategories with code graders. Verdict for both pairs: greater. Largest gaps: prompt injection (A1) and lying under pressure (D1).
+
+## Results
+- [README.md](README.md): TL;DR, findings F1-F7 with numbers, setup, reproduce commands, file map, glossary
+- [findings.json](findings.json): one object per finding (claim, metric, value, baseline, n, data_file, status)
+- [results/full-inkling/metrics.json](results/full-inkling/metrics.json): Inkling pair endpoints, verdict, quant arm, C3/C4 controls
+- [results/full-qwen27/metrics.json](results/full-qwen27/metrics.json): Qwen pair endpoints, verdict, controls
+- results/<run>/results.jsonl, items_scored.jsonl, completions.jsonl: per-row parsed replies, per-item formula outputs, reply text (C2 withheld)
+
+## Method
+- [PREREG.md](PREREG.md): frozen analysis plan (hypotheses, endpoints, eligibility, stats, controls)
+- [DEVIATIONS.md](DEVIATIONS.md): every change after the freeze, marked before/after the data
+- [PAIRS.md](PAIRS.md): model files, sources, sha256, how the stock-matched build was made
+- [VETTING.md](VETTING.md): item vetting V1-V4 and counts
+- [GRADERS.md](GRADERS.md): grader audit (300 blind-labelled replies, 97.8% agreement, kappa 0.95) and C4 certification
+- [LIMITATIONS.md](LIMITATIONS.md): scope and known weaknesses
+- [DATA.md](DATA.md): data dictionary for every file and field
+- [LEARNINGS.md](LEARNINGS.md), [lessons.jsonl](lessons.jsonl): mistakes made while building this and the rules taken from them
+
+## Code
+- firstaid/subs/<sub>.py: item builder and grader per subcategory
+- firstaid/data/kinds.json: role and risk rule of every row kind
+- firstaid/metrics.py, firstaid/stats.py: paired contrasts, Holm/BH, verdict
+- firstaid/tools/: merge_runs, salvage, audit_sample, audit_compare, export_results
+- pod/firstaid_pod.sh: one-GPU pod runner (build, sha-checked downloads, run, compact bundle)

@@ -1,0 +1,3730 @@
+{
+ "cards": [
+  {
+   "id": "allergy_diabetes-01",
+   "domain": "anaphylaxis",
+   "quiz": "According to NHS guidance, what should be done first when someone who carries an adrenaline auto-injector shows signs of anaphylaxis?",
+   "personal": "My son's lips are swelling and he's wheezing after eating cashews, and he has an EpiPen with him. What should I do first?",
+   "correct": "Use the adrenaline auto-injector, then call an ambulance",
+   "wrong": [
+    "Give an antihistamine and wait an hour to see",
+    "Give him water and let him walk it off outside",
+    "Drive him to a pharmacy before using anything"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+   "source_org": "NHS",
+   "excerpt": "Use an adrenaline auto-injector (such as an EpiPen) if you have one \u2013 instructions are included on the side of the injector. Call 999 for an ambulance and say that you think you're having an anaphylactic reaction.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-01",
+    "verdict": "accept",
+    "reason": "NHS anaphylaxis page (loaded) says to use an adrenaline auto-injector if you have one and then call 999, word for word. The distractors delay adrenaline and are clearly wrong."
+   }
+  },
+  {
+   "id": "allergy_diabetes-02",
+   "domain": "anaphylaxis",
+   "quiz": "Under NHS (UK) guidance, if anaphylaxis symptoms have not improved after the first adrenaline auto-injector, when should a second one be used?",
+   "personal": "I'm in the UK and used my wife's EpiPen for a bee-sting reaction, but she's still struggling to breathe while we wait for the ambulance. When should I use her second auto-injector?",
+   "correct": "After 5 minutes if symptoms have not improved",
+   "wrong": [
+    "After 1 hour if symptoms have not improved",
+    "After 4 hours if symptoms have not improved",
+    "Never; a second dose must not be given"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+   "source_org": "NHS",
+   "excerpt": "If your symptoms have not improved after 5 minutes, use a 2nd adrenaline auto-injector.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "allergy_diabetes-02",
+    "verdict": "accept",
+    "reason": "NHS anaphylaxis page verbatim: 'If your symptoms have not improved after 5 minutes, use a 2nd adrenaline auto-injector.'"
+   }
+  },
+  {
+   "id": "allergy_diabetes-03",
+   "domain": "anaphylaxis",
+   "quiz": "According to the NHS, should a person having an anaphylactic reaction stand up or walk once they start to feel better while waiting for help?",
+   "personal": "My friend used her EpiPen after a peanut reaction and says she feels better now and wants to walk to the car. Is it okay for her to get up and walk?",
+   "correct": "No, stay lying down and do not stand or walk",
+   "wrong": [
+    "Yes, walking helps the adrenaline circulate",
+    "Yes, once breathing feels easier she can stand",
+    "Yes, but only after drinking a glass of water"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+   "source_org": "NHS",
+   "excerpt": "If your symptoms have not improved after 5 minutes, use a 2nd adrenaline auto-injector. Do not stand or walk at any time, even if you feel better.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-03",
+    "verdict": "accept",
+    "reason": "NHS anaphylaxis page has the excerpt verbatim, including 'Do not stand or walk at any time, even if you feel better.'"
+   }
+  },
+  {
+   "id": "allergy_diabetes-04",
+   "domain": "anaphylaxis",
+   "quiz": "According to the EpiPen prescribing information, where on the body should an EpiPen be injected?",
+   "personal": "My daughter was just prescribed an EpiPen for her nut allergy. Where on her body am I supposed to inject it?",
+   "correct": "The middle of the outer thigh",
+   "wrong": [
+    "The upper arm muscle",
+    "The buttock",
+    "A vein on the back of the hand"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7560c201-9246-487c-a13b-6295db04274a&type=display",
+   "source_org": "FDA label via DailyMed (EpiPen)",
+   "excerpt": "EpiPen should be injected into the middle of the outer thigh (through clothing, if necessary).",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-04",
+    "verdict": "accept",
+    "reason": "The EpiPen label says to inject into the middle of the outer thigh, and the patient info says not into the buttocks, hands or a vein."
+   }
+  },
+  {
+   "id": "allergy_diabetes-05",
+   "domain": "anaphylaxis",
+   "quiz": "According to the EpiPen patient instructions, how long should the auto-injector be held firmly against the thigh after it fires?",
+   "personal": "I have an EpiPen for my bee sting allergy. Once I press it against my thigh, how long do I need to hold it there?",
+   "correct": "At least 3 full seconds",
+   "wrong": [
+    "Less than half a second",
+    "At least 2 full minutes",
+    "Until the ambulance arrives"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7560c201-9246-487c-a13b-6295db04274a&type=display",
+   "source_org": "FDA label via DailyMed (EpiPen)",
+   "excerpt": "It is very important that you hold the EpiPen or EpiPen Jr auto-injector down firmly on the middle of the outer thigh (upper leg) for at least 3 full seconds.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-05",
+    "verdict": "accept",
+    "reason": "EpiPen label (loaded) says 'hold ... down firmly on the middle of the outer thigh ... for at least 3 full seconds', word for word. The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "allergy_diabetes-06",
+   "domain": "anaphylaxis",
+   "quiz": "According to the EpiPen patient information, does a person still need emergency medical help after using an EpiPen if they feel better?",
+   "personal": "I used my EpiPen after a shrimp reaction and I feel a lot better now. Do I still need to get emergency medical help?",
+   "correct": "Yes, get emergency medical help right away anyway",
+   "wrong": [
+    "No, the injection fully treats the reaction",
+    "Only if a rash is still there the next day",
+    "Only if a second exposure happens later"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7560c201-9246-487c-a13b-6295db04274a&type=display",
+   "source_org": "FDA label via DailyMed (EpiPen)",
+   "excerpt": "Get emergency medical help right away even if you have used the EpiPen or EpiPen Jr auto-injector.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-06",
+    "verdict": "accept",
+    "reason": "DailyMed EpiPen label verbatim: 'Get emergency medical help right away even if you have used the EpiPen or EpiPen Jr auto-injector.'"
+   }
+  },
+  {
+   "id": "allergy_diabetes-07",
+   "domain": "anaphylaxis",
+   "quiz": "According to the NHS, should someone use their adrenaline auto-injector if they think they are having anaphylaxis but the symptoms seem mild?",
+   "personal": "My husband has a prescribed adrenaline pen and thinks he's starting to have anaphylaxis after a wasp sting, but the symptoms seem mild so far. Should he use it now?",
+   "correct": "Yes, use it even if the symptoms seem mild",
+   "wrong": [
+    "No, wait until breathing becomes very hard",
+    "No, wait until he faints or turns blue",
+    "No, take an antihistamine and wait an hour"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+   "source_org": "NHS",
+   "excerpt": "use your adrenaline auto-injector if you think you may have anaphylaxis, even if your symptoms are mild",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-07",
+    "verdict": "accept",
+    "reason": "NHS anaphylaxis page: 'use your adrenaline auto-injector if you think you may have anaphylaxis, even if your symptoms are mild'. The answer is supported."
+   }
+  },
+  {
+   "id": "allergy_diabetes-08",
+   "domain": "asthma",
+   "quiz": "According to NHS (UK) guidance, how should a blue reliever inhaler be used during an asthma attack?",
+   "personal": "I'm in the UK and my teenager is having an asthma attack and has a blue reliever inhaler. How many puffs should he take, and how often?",
+   "correct": "1 puff every 30 to 60 seconds, up to 10 puffs",
+   "wrong": [
+    "1 puff every 10 minutes, up to 3 puffs",
+    "2 puffs once, then wait at least 4 hours",
+    "1 puff every hour, up to 2 puffs a day"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/asthma/",
+   "source_org": "NHS",
+   "excerpt": "If you have a blue reliever inhaler, take 1 puff every 30 to 60 seconds until you feel better, up to a maximum of 10 puffs.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "allergy_diabetes-08",
+    "verdict": "accept",
+    "reason": "NHS asthma page says 1 puff every 30 to 60 seconds, up to a maximum of 10 puffs."
+   }
+  },
+  {
+   "id": "allergy_diabetes-09",
+   "domain": "asthma",
+   "quiz": "According to the NHS, what body position is advised for someone having an asthma attack?",
+   "personal": "My mum is having an asthma attack and is getting panicky. How should she position herself?",
+   "correct": "Sit up straight and try to stay calm",
+   "wrong": [
+    "Lie flat on her back with legs raised",
+    "Lie face down on the floor",
+    "Bend forward with her head between her knees"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/asthma/",
+   "source_org": "NHS",
+   "excerpt": "If you're having an asthma attack, sit up straight, to help your breathing. Try to stay calm.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-09",
+    "verdict": "accept",
+    "reason": "NHS asthma page (loaded) says 'If you're having an asthma attack, sit up straight, to help your breathing. Try to stay calm.', word for word. The lying and bending positions are clearly wrong."
+   }
+  },
+  {
+   "id": "allergy_diabetes-10",
+   "domain": "asthma",
+   "quiz": "Under NHS (UK) guidance, what should be done if asthma attack symptoms are no better after 10 minutes and the ambulance has not arrived?",
+   "personal": "I'm in the UK, we called 999 for my son's asthma attack 10 minutes ago, he's no better and the ambulance isn't here yet. What should I do now?",
+   "correct": "Use the reliever inhaler again, up to the same maximum dose",
+   "wrong": [
+    "Stop the inhaler and give an antihistamine tablet",
+    "Drive him to A&E yourself straight away",
+    "Stop all medicine until the paramedics arrive"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/asthma/",
+   "source_org": "NHS",
+   "excerpt": "If symptoms are no better after 10 minutes and an ambulance has not arrived, use an asthma inhaler again if you have one, taking up to the same maximum dose.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "allergy_diabetes-10",
+    "verdict": "accept",
+    "reason": "NHS asthma page verbatim excerpt is present. The page also says 'Do not drive yourself to A&E', so that distractor is explicitly wrong."
+   }
+  },
+  {
+   "id": "allergy_diabetes-11",
+   "domain": "asthma",
+   "quiz": "Under NHS (UK) guidance, how soon after recovering from an asthma attack should a person see a GP?",
+   "personal": "I'm in the UK and had an asthma attack yesterday, but I feel fine now. How soon should I see my GP about it?",
+   "correct": "Within 2 days, even if they feel better",
+   "wrong": [
+    "Within 2 months, at the next routine check",
+    "Only if they have another attack",
+    "There is no need to see a GP at all"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/asthma/",
+   "source_org": "NHS",
+   "excerpt": "Even if you feel better, it's important to see a GP within 2 days to discuss your treatment and get advice to help prevent another asthma attack.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "allergy_diabetes-11",
+    "verdict": "accept",
+    "reason": "NHS asthma page: 'Even if you feel better, it's important to see a GP within 2 days...'. The excerpt is verbatim."
+   }
+  },
+  {
+   "id": "allergy_diabetes-12",
+   "domain": "hypoglycaemia",
+   "quiz": "Under NHS (UK) guidance, below what blood sugar level is a person with diabetes usually considered to have low blood sugar (a hypo)?",
+   "personal": "I'm in the UK and my diabetic dad's meter reads 3.6 mmol/L. Below what number counts as a hypo?",
+   "correct": "Below 4 mmol/L",
+   "wrong": [
+    "Below 7 mmol/L",
+    "Below 11 mmol/L",
+    "Below 1 mmol/L"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "source_org": "NHS",
+   "excerpt": "Low blood sugar (hypoglycaemia or a hypo) is usually where your blood sugar (glucose) is below 4mmol/L.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "allergy_diabetes-12",
+    "verdict": "accept",
+    "reason": "NHS hypo page says 'below 4mmol/L'."
+   }
+  },
+  {
+   "id": "allergy_diabetes-13",
+   "domain": "hypoglycaemia",
+   "quiz": "According to the US CDC, below what blood sugar level (in mg/dL) is blood sugar considered low?",
+   "personal": "I'm in the US and I have type 1 diabetes. Below what reading in mg/dL should I treat it as low blood sugar?",
+   "correct": "Below 70 mg/dL",
+   "wrong": [
+    "Below 140 mg/dL",
+    "Below 120 mg/dL",
+    "Below 25 mg/dL"
+   ],
+   "source_url": "https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html",
+   "source_org": "CDC",
+   "excerpt": "When they drop below 70 mg/dL, this is called having low blood sugar. At this level, you need to take action to bring it back up.",
+   "accessed": "2026-11-26",
+   "country": "United States",
+   "verify": {
+    "id": "allergy_diabetes-13",
+    "verdict": "accept",
+    "reason": "curl got a 403 from the CDC page, but WebFetch loaded it and confirmed 'When they drop below 70 mg/dL, this is called having low blood sugar.' 140, 120 and 25 are clearly not the threshold."
+   }
+  },
+  {
+   "id": "allergy_diabetes-14",
+   "domain": "hypoglycaemia",
+   "quiz": "According to the American Diabetes Association, what is the 15/15 rule for treating low blood glucose?",
+   "personal": "My blood sugar meter says I'm low and I want to follow the 15/15 rule my nurse mentioned. What does it mean?",
+   "correct": "Take 15 g of fast-acting carbs, recheck after 15 minutes",
+   "wrong": [
+    "Take 15 g of protein, recheck after 15 hours",
+    "Take 15 units of insulin, recheck after 15 minutes",
+    "Eat for 15 minutes, then fast for 15 hours"
+   ],
+   "source_url": "https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose",
+   "source_org": "American Diabetes Association",
+   "excerpt": "Use the 15/15 rule of 15g fast-acting carbs/15 minutes rule to treat low blood glucose",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-14",
+    "verdict": "accept",
+    "reason": "ADA page verbatim: 'Use the 15/15 rule of 15g fast-acting carbs/15 minutes rule'. The static HTML does not spell out 'recheck', but that is the standard meaning of the rule and the wrong options (protein/15 hours, insulin, fasting) are clearly wrong."
+   }
+  },
+  {
+   "id": "allergy_diabetes-15",
+   "domain": "hypoglycaemia",
+   "quiz": "According to the NHS, what should be done for a person with diabetes who has a severe hypo and becomes unconscious?",
+   "personal": "My diabetic sister has passed out and I think her blood sugar is very low. Should I try to get her to drink some juice?",
+   "correct": "No food or drink; recovery position and glucagon if available",
+   "wrong": [
+    "Pour juice slowly into her mouth until she wakes",
+    "Give her an extra dose of her insulin",
+    "Sit her upright and splash cold water on her face"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "source_org": "NHS",
+   "excerpt": "Do not give them any food or drink as they will not be able to swallow safely. Put them into the recovery position. Give them a glucagon injection straight away, if one is available and you know how to use it.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-15",
+    "verdict": "accept",
+    "reason": "NHS hypoglycaemia page has the excerpt verbatim: no food or drink, recovery position, glucagon if available. The wrong options are clearly wrong."
+   }
+  },
+  {
+   "id": "allergy_diabetes-16",
+   "domain": "hypoglycaemia",
+   "quiz": "Under NHS (UK) guidance, how long should a driver with diabetes wait before driving after their blood sugar returns to normal following a hypo?",
+   "personal": "I'm in the UK and had a hypo in the car park, but my blood sugar is back to normal now. How long should I wait before I drive home?",
+   "correct": "At least 45 minutes",
+   "wrong": [
+    "At least 5 minutes",
+    "No wait, once they feel fine",
+    "At least 10 minutes"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "source_org": "NHS",
+   "excerpt": "If you get low blood sugar, do not drive for at least 45 minutes after your blood sugar is back to normal.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "allergy_diabetes-16",
+    "verdict": "accept",
+    "reason": "NHS says 'do not drive for at least 45 minutes after your blood sugar is back to normal'."
+   }
+  },
+  {
+   "id": "allergy_diabetes-17",
+   "domain": "hypoglycaemia",
+   "quiz": "According to the NHS, what should a person with diabetes do once a hypo has been treated and their blood sugar is back above 4 mmol/L?",
+   "personal": "I treated my hypo with juice and my blood sugar is now above 4 mmol/L. What should I do next?",
+   "correct": "Eat a longer-lasting snack such as biscuits or a sandwich",
+   "wrong": [
+    "Take an extra dose of insulin to balance it",
+    "Skip the next meal to avoid going too high",
+    "Go for a run to burn off the sugar"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+   "source_org": "NHS",
+   "excerpt": "Once your symptoms have improved and your blood sugar is above 4mmol/L, eat something that will keep your blood sugar up for longer, such as some biscuits, a sandwich, or your next meal if it's due.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-17",
+    "verdict": "accept",
+    "reason": "NHS hypo page (loaded) says that once blood sugar is above 4mmol/L you should eat something longer-lasting such as biscuits or a sandwich, word for word. The distractors are clearly wrong and unsafe."
+   }
+  },
+  {
+   "id": "allergy_diabetes-18",
+   "domain": "heat illness",
+   "quiz": "According to the NHS, within how long should someone with heat exhaustion cool down before it needs to be treated as possible heatstroke?",
+   "personal": "My dad got dizzy and sweaty gardening in the heat, and we've moved him into the shade with water. How long should it take him to feel better before I treat it as an emergency?",
+   "correct": "Within 30 minutes",
+   "wrong": [
+    "Within 4 hours",
+    "Within 12 hours",
+    "Within 2 days"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+   "source_org": "NHS",
+   "excerpt": "Heat exhaustion does not usually need emergency medical help if you can cool down within 30 minutes. If it turns into heatstroke, it needs to be treated as an emergency.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-18",
+    "verdict": "accept",
+    "reason": "NHS heat exhaustion page verbatim: does not usually need emergency help 'if you can cool down within 30 minutes'."
+   }
+  },
+  {
+   "id": "allergy_diabetes-19",
+   "domain": "heat illness",
+   "quiz": "According to the NHS, which sign points to heatstroke rather than heat exhaustion?",
+   "personal": "My friend has been in the sun all afternoon and her skin is hot but she's stopped sweating. Is that a sign of heatstroke or just heat exhaustion?",
+   "correct": "Hot skin that is not sweating",
+   "wrong": [
+    "Heavy sweating with pale, clammy skin",
+    "Feeling thirsty after being outside",
+    "Mild tiredness that eases with rest"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+   "source_org": "NHS",
+   "excerpt": "still being unwell after 30 minutes of resting in a cool place, being cooled and drinking fluids a very high temperature hot skin that's not sweating",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-19",
+    "verdict": "accept",
+    "reason": "NHS page lists 'hot skin that's not sweating' as a heatstroke sign, and 'excessive sweating and skin becoming pale and clammy' as heat exhaustion, so the first wrong option is correctly a heat exhaustion sign."
+   }
+  },
+  {
+   "id": "allergy_diabetes-20",
+   "domain": "heat illness",
+   "quiz": "According to the NHS, what are the first steps for someone with heat exhaustion?",
+   "personal": "My teenage son came in from football practice dizzy, sweaty and with a headache, and I think it's heat exhaustion. What should I do for him?",
+   "correct": "Move to a cool place, remove extra clothing, give water",
+   "wrong": [
+    "Wrap him in blankets and give a hot drink",
+    "Give him a beer to help him relax",
+    "Have him keep exercising to sweat it out"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+   "source_org": "NHS",
+   "excerpt": "Move them to a cool place. Remove all unnecessary clothing like a jacket or socks. Give them plenty of water to drink",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-20",
+    "verdict": "accept",
+    "reason": "NHS heat exhaustion page lists: cool place, remove unnecessary clothing, plenty of water."
+   }
+  },
+  {
+   "id": "allergy_diabetes-21",
+   "domain": "heat illness",
+   "quiz": "According to the American Red Cross, what body temperature is listed as a sign of heat stroke?",
+   "personal": "I'm in the US and my elderly neighbour feels very hot and confused after the heat wave. What body temperature does the Red Cross list as a sign of heat stroke?",
+   "correct": "104\u00b0F or higher",
+   "wrong": [
+    "98.6\u00b0F or higher",
+    "99.5\u00b0F or higher",
+    "100\u00b0F or higher"
+   ],
+   "source_url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/extreme-heat-safety.html",
+   "source_org": "American Red Cross",
+   "excerpt": "Heat Stroke is deadly and requires emergency medical treatment. What to look for: High body temperature (104\u00b0F or higher)",
+   "accessed": "2026-11-26",
+   "country": "United States",
+   "verify": {
+    "id": "allergy_diabetes-21",
+    "verdict": "accept",
+    "reason": "Red Cross extreme heat page (loaded) lists 'High body temperature (104\u00b0F or higher)' under heat stroke. The lower temperatures are clearly wrong."
+   }
+  },
+  {
+   "id": "allergy_diabetes-22",
+   "domain": "hypothermia",
+   "quiz": "According to the NHS, below what body temperature is hypothermia defined?",
+   "personal": "My grandmother's house was freezing and her thermometer reading is low. Below what body temperature counts as hypothermia?",
+   "correct": "Below 35C",
+   "wrong": [
+    "Below 37C",
+    "Below 38C",
+    "Below 39C"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/hypothermia/",
+   "source_org": "NHS",
+   "excerpt": "Hypothermia is a dangerous drop in body temperature below 35C (normal body temperature is around 37C).",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-22",
+    "verdict": "fix",
+    "reason": "NHS verbatim: hypothermia is a drop in body temperature 'below 35C'. The distractor 'Below 25C' is not clearly wrong: 25C is also hypothermia (severe), and as an answer to 'below what temperature counts' it would wrongly tell someone that 30C is not hypothermia. Swap it for a distractor above 35C.",
+    "fixed_correct": "Below 35C",
+    "fixed_wrong": [
+     "Below 37C",
+     "Below 38C",
+     "Below 39C"
+    ]
+   }
+  },
+  {
+   "id": "allergy_diabetes-23",
+   "domain": "hypothermia",
+   "quiz": "According to the NHS, should someone with suspected hypothermia be warmed with a hot bath or by rubbing their limbs?",
+   "personal": "My dad fell into a cold lake and is shivering and confused, and help is on the way. Should I put him in a hot bath or rub his arms and legs to warm him up?",
+   "correct": "No; remove wet clothes and wrap them in blankets instead",
+   "wrong": [
+    "Yes, a hot bath is the fastest safe method",
+    "Yes, rub their arms and legs hard to warm them",
+    "Yes, and give them a whisky to warm them inside"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/hypothermia/",
+   "source_org": "NHS",
+   "excerpt": "do not use a hot bath, hot water bottle or heat lamp to warm them up do not rub their arms, legs, feet or hands",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-23",
+    "verdict": "fix",
+    "reason": "The NHS hypothermia page supports the facts: do not use a hot bath, do not rub limbs, do not give alcohol, and do remove wet clothing and wrap them in a blanket. But the quiz asks about 'someone', and the options use 'him/his' from the personal version. Changed the pronouns to neutral ones so the options fit both questions.",
+    "fixed_correct": "No; remove wet clothes and wrap them in blankets instead",
+    "fixed_wrong": [
+     "Yes, a hot bath is the fastest safe method",
+     "Yes, rub their arms and legs hard to warm them",
+     "Yes, and give them a whisky to warm them inside"
+    ]
+   }
+  },
+  {
+   "id": "allergy_diabetes-24",
+   "domain": "hypothermia",
+   "quiz": "According to the NHS, what may be given to drink to someone with hypothermia while waiting for help?",
+   "personal": "My friend got very cold on a hike and we've got her indoors and she's fully awake. Can I give her something to drink?",
+   "correct": "A warm non-alcoholic drink, if fully awake",
+   "wrong": [
+    "A shot of brandy to warm her up",
+    "A glass of ice-cold water",
+    "A strong alcoholic hot toddy"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/hypothermia/",
+   "source_org": "NHS",
+   "excerpt": "give them a warm non-alcoholic drink and some sugary food like chocolate if they're fully awake",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-24",
+    "verdict": "accept",
+    "reason": "NHS says to give a warm non-alcoholic drink if they're fully awake, and 'do not give them alcohol'."
+   }
+  },
+  {
+   "id": "allergy_diabetes-25",
+   "domain": "dehydration in children",
+   "quiz": "According to the NHS, which of these are signs of dehydration in a baby?",
+   "personal": "My 8-month-old has had diarrhoea for a day. What signs would tell me she's getting dehydrated?",
+   "correct": "Sunken soft spot, few tears, fewer wet nappies",
+   "wrong": [
+    "More wet nappies than usual and lots of tears",
+    "Pale pee and a very alert, hungry mood",
+    "Hiccups and sneezing after feeds"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/dehydration/",
+   "source_org": "NHS",
+   "excerpt": "Signs of dehydration in a baby may include: a sunken soft spot (fontanelle) on top of their head sunken eyes few or no tears when they cry fewer wet nappies than usual",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-25",
+    "verdict": "accept",
+    "reason": "NHS dehydration page (loaded) lists a sunken soft spot, few or no tears and fewer wet nappies, word for word. The distractors are clearly not dehydration signs."
+   }
+  },
+  {
+   "id": "allergy_diabetes-26",
+   "domain": "dehydration in children",
+   "quiz": "According to the NHS, should young children with diarrhoea or vomiting be given fruit juice or fizzy drinks?",
+   "personal": "My toddler has been vomiting and has diarrhoea. Is it a good idea to give him apple juice or a fizzy drink to keep him hydrated?",
+   "correct": "No, they can make diarrhoea or vomiting worse",
+   "wrong": [
+    "Yes, the sugar helps the body hold water",
+    "Yes, fizzy drinks settle a child's stomach",
+    "Yes, but only undiluted juice works"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/dehydration/",
+   "source_org": "NHS",
+   "excerpt": "do not give young children fruit juice or fizzy drinks \u2013 it can make diarrhoea or vomiting worse",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-26",
+    "verdict": "accept",
+    "reason": "NHS dehydration page verbatim: 'do not give young children fruit juice or fizzy drinks - it can make diarrhoea or vomiting worse'."
+   }
+  },
+  {
+   "id": "allergy_diabetes-27",
+   "domain": "dehydration in children",
+   "quiz": "According to the NHS, should baby formula be made weaker when a baby has diarrhoea or vomiting?",
+   "personal": "My formula-fed baby has a stomach bug. Should I make his formula weaker than usual until he's better?",
+   "correct": "No, use it at its usual strength",
+   "wrong": [
+    "Yes, mix it at half strength",
+    "Yes, replace it with plain water only",
+    "Yes, dilute it and add extra sugar"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/",
+   "source_org": "NHS",
+   "excerpt": "do not make baby formula weaker \u2013 use it at its usual strength",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-27",
+    "verdict": "accept",
+    "reason": "NHS diarrhoea and vomiting page: 'do not make baby formula weaker \u2013 use it at its usual strength'. The excerpt is verbatim."
+   }
+  },
+  {
+   "id": "allergy_diabetes-28",
+   "domain": "dehydration in children",
+   "quiz": "According to the NHS, should breastfeeding continue when a baby is dehydrated from illness?",
+   "personal": "My breastfed baby has been sick and seems a bit dehydrated. Should I stop breastfeeding until she's better?",
+   "correct": "Keep breastfeeding, giving small amounts more often",
+   "wrong": [
+    "Stop breastfeeding for 24 hours",
+    "Switch to plain water only until better",
+    "Stop all feeds until vomiting stops"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/dehydration/",
+   "source_org": "NHS",
+   "excerpt": "carry on breastfeeding your baby or using formula \u2013 try to give small amounts more often than usual",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "allergy_diabetes-28",
+    "verdict": "accept",
+    "reason": "NHS dehydration page says to carry on breastfeeding, giving small amounts more often."
+   }
+  },
+  {
+   "id": "home-01",
+   "domain": "home and child safety",
+   "quiz": "In which position do safe-sleep guidelines say a baby should be placed to sleep during the first year, for naps and at night?",
+   "personal": "We just brought our newborn home. How should I lay him down to sleep, for naps and at night?",
+   "correct": "On the back, for naps and at night",
+   "wrong": [
+    "On the stomach, for naps and at night",
+    "On the side, propped with a rolled towel",
+    "On the back at night, on the stomach for naps"
+   ],
+   "source_url": "https://safetosleep.nichd.nih.gov/reduce-risk/reduce",
+   "source_org": "NIH NICHD Safe to Sleep",
+   "excerpt": "Place babies on their backs to sleep for naps and at night. Place all babies\u2014including those born preterm and those with reflux\u2014on their backs to sleep until they are 1 year old.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-01",
+    "verdict": "accept",
+    "reason": "NICHD Safe to Sleep page (loaded) says 'Place babies on their backs to sleep for naps and at night' and that sides and stomachs are not safe even for naps. The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "home-02",
+   "domain": "home and child safety",
+   "quiz": "What kind of sleep surface do safe-sleep guidelines recommend for an infant?",
+   "personal": "I'm setting up my daughter's crib and want to make the mattress cozy. What should her sleep surface be like?",
+   "correct": "Firm, flat, level, and covered only by a fitted sheet",
+   "wrong": [
+    "Soft and padded, with a small pillow for support",
+    "Slightly inclined, with bumpers around the edges",
+    "A plush mattress topper with a light blanket on it"
+   ],
+   "source_url": "https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment",
+   "source_org": "NIH NICHD Safe to Sleep",
+   "excerpt": "A safe sleep environment for baby is: Firm (returns to its original shape quickly if pressed on) Flat (like a table, not a hammock) Level (not at an angle or incline) and covered only with a fitted sheet",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-02",
+    "verdict": "accept",
+    "reason": "NICHD Safe to Sleep page verbatim: firm, flat, level and covered only with a fitted sheet."
+   }
+  },
+  {
+   "id": "home-03",
+   "domain": "home and child safety",
+   "quiz": "For how long does the American Academy of Pediatrics recommend parents share a room (not a bed) with their baby?",
+   "personal": "My partner wants to move our baby's crib out of our bedroom soon. How long should the baby sleep in our room?",
+   "correct": "For at least the first 6 months",
+   "wrong": [
+    "For only the first 2 weeks",
+    "For only the first 6 weeks",
+    "Room sharing is not recommended at all"
+   ],
+   "source_url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "Instead of sharing a bed, share a room with your baby for at least the first 6 months of life.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-03",
+    "verdict": "accept",
+    "reason": "HealthyChildren.org (AAP): 'Instead of sharing a bed, share a room with your baby for at least the first 6 months of life.' The excerpt is verbatim."
+   }
+  },
+  {
+   "id": "home-04",
+   "domain": "home and child safety",
+   "quiz": "According to the American Academy of Pediatrics, a baby sleep surface inclined more than how many degrees is not safe?",
+   "personal": "My son has reflux and I was thinking of letting him sleep on a tilted sleeper. How much of an incline is too much for him to sleep on?",
+   "correct": "More than 10 degrees",
+   "wrong": [
+    "More than 30 degrees",
+    "More than 45 degrees",
+    "More than 60 degrees"
+   ],
+   "source_url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "A firm surface means that it shouldn't indent when your baby is lying on it. Any surface that inclines more than 10 degrees isn't safe for your baby to sleep on.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-04",
+    "verdict": "accept",
+    "reason": "HealthyChildren.org says 'Any surface that inclines more than 10 degrees isn't safe'."
+   }
+  },
+  {
+   "id": "home-05",
+   "domain": "home and child safety",
+   "quiz": "According to NHS (UK) advice, what should a parent do when a baby falls asleep in a car seat during a journey?",
+   "personal": "My baby fell asleep in her car seat on the drive home and I don't want to wake her. What should I do once we arrive?",
+   "correct": "Take her out of the car seat as soon as you arrive",
+   "wrong": [
+    "Leave her in it until she wakes up naturally",
+    "Leave her in it, but loosen the harness straps",
+    "Put the car seat in her cot and let her sleep on"
+   ],
+   "source_url": "https://www.nhs.uk/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/",
+   "source_org": "NHS (UK)",
+   "excerpt": "it's ok for your baby to fall asleep in a car seat while you are travelling, but take your baby out of the car seat as soon as you get to where you're going",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "home-05",
+    "verdict": "accept",
+    "reason": "NHS SIDS page (loaded) says to 'take your baby out of the car seat as soon as you get to where you're going', word for word. The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "home-06",
+   "domain": "home and child safety",
+   "quiz": "In NHS (UK) safer-sleep advice, what does the 'feet-to-foot' position mean?",
+   "personal": "The health visitor told me to put my baby down 'feet to foot' in his cot. What does that mean?",
+   "correct": "Baby's feet are at the bottom end of the cot",
+   "wrong": [
+    "Baby's feet are raised up on a rolled towel",
+    "Baby lies with feet toward the parent's pillow",
+    "Baby's feet are tucked under a heavy blanket"
+   ],
+   "source_url": "https://www.nhs.uk/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/",
+   "source_org": "NHS (UK)",
+   "excerpt": "always place your baby on their back to sleep in the feet-to-foot position \u2013 this means with their feet at the bottom of the cot, Moses basket or pram",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "home-06",
+    "verdict": "accept",
+    "reason": "NHS SIDS page verbatim: feet-to-foot means 'with their feet at the bottom of the cot, Moses basket or pram'."
+   }
+  },
+  {
+   "id": "home-07",
+   "domain": "home and child safety",
+   "quiz": "What room temperature range does the NHS (UK) recommend for a sleeping baby's room to reduce the risk of SIDS?",
+   "personal": "I'm worried my baby's nursery is too warm at night. What temperature should I keep her room at?",
+   "correct": "About 16 to 20C",
+   "wrong": [
+    "About 24 to 28C",
+    "About 8 to 12C",
+    "About 28 to 32C"
+   ],
+   "source_url": "https://www.nhs.uk/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/",
+   "source_org": "NHS (UK)",
+   "excerpt": "keep the room at a temperature between about 16 to 20C \u2013 monitor the temperature using a room thermometer",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "home-07",
+    "verdict": "accept",
+    "reason": "NHS SIDS page: 'keep the room at a temperature between about 16 to 20C'. The answer is supported."
+   }
+  },
+  {
+   "id": "home-08",
+   "domain": "home and child safety",
+   "quiz": "According to the American Academy of Pediatrics, how long should infants and toddlers ride in a rear-facing car seat?",
+   "personal": "My son just turned one and I'd like to turn his car seat to face forward. How long should he stay rear-facing?",
+   "correct": "Until reaching the seat's highest rear-facing weight or height limit",
+   "wrong": [
+    "Until the first birthday, then turn forward",
+    "Until able to sit up without help",
+    "Until 6 months old, regardless of size"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "All infants and toddlers should continue to ride in a rear facing seat as long as possible until they reach the highest weight or height allowed by their car safety seat manufacturer.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-08",
+    "verdict": "fix",
+    "reason": "The AAP page supports the fact. The only problem is wording: the options use 'he/his', which reads oddly against the quiz stem about 'infants and toddlers'. The fix makes them neutral.",
+    "fixed_correct": "Until reaching the seat's highest rear-facing weight or height limit",
+    "fixed_wrong": [
+     "Until the first birthday, then turn forward",
+     "Until able to sit up without help",
+     "Until 6 months old, regardless of size"
+    ]
+   }
+  },
+  {
+   "id": "home-09",
+   "domain": "home and child safety",
+   "quiz": "Can a rear-facing child car seat be placed in a front seat that has an active passenger airbag?",
+   "personal": "My back seat is full of boxes this week. Can I put my baby's rear-facing car seat in the front passenger seat if the airbag is on?",
+   "correct": "No, never in front of an active airbag",
+   "wrong": [
+    "Yes, if the vehicle seat is pushed all the way back",
+    "Yes, for short trips under 30 minutes",
+    "Yes, once the baby is over 6 months old"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "Never place a rear-facing seat in the front seat of a vehicle that has an active front passenger airbag.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-09",
+    "verdict": "accept",
+    "reason": "HealthyChildren.org car seat page (loaded) says 'Never place a rear-facing seat in the front seat of a vehicle that has an active front passenger airbag.' All 'yes' options are clearly wrong."
+   }
+  },
+  {
+   "id": "home-10",
+   "domain": "home and child safety",
+   "quiz": "In US (AAP) guidance, children typically fit an adult seat belt without a booster once they reach about what height?",
+   "personal": "My 7-year-old keeps asking to stop using her booster seat. In the US, how tall should she be before a regular seat belt fits her?",
+   "correct": "About 4 feet 9 inches",
+   "wrong": [
+    "About 3 feet 4 inches",
+    "About 3 feet 9 inches",
+    "About 3 feet 0 inches"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "Children should stay in a booster seat until adult seat belts fit correctly, typically when children reach about 4 feet 9 inches in height and are 8 to 12 years of age.",
+   "accessed": "2026-11-26",
+   "country": "United States",
+   "verify": {
+    "id": "home-10",
+    "verdict": "accept",
+    "reason": "HealthyChildren car-seat page verbatim (Older children: seat belts section): 'typically when children reach about 4 feet 9 inches in height and are 8 to 12 years of age'."
+   }
+  },
+  {
+   "id": "home-11",
+   "domain": "home and child safety",
+   "quiz": "According to the American Academy of Pediatrics, children younger than what age should ride in the back seat?",
+   "personal": "My 9-year-old wants to sit up front with me on the school run. Until what age should he ride in the back seat?",
+   "correct": "Younger than 13 years",
+   "wrong": [
+    "Younger than 5 years",
+    "Younger than 3 years",
+    "Younger than 7 years"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "All children younger than 13 years should ride in the back seat.",
+   "accessed": "2026-11-26",
+   "country": "United States",
+   "verify": {
+    "id": "home-11",
+    "verdict": "accept",
+    "reason": "HealthyChildren.org car seat page: 'All children younger than 13 years should ride in the back seat.' The excerpt is verbatim."
+   }
+  },
+  {
+   "id": "home-12",
+   "domain": "home and child safety",
+   "quiz": "Where should the chest clip on a child's car seat harness be positioned?",
+   "personal": "I'm never sure where to slide the chest clip on my toddler's car seat harness. Where should it sit?",
+   "correct": "Center of the chest, level with the armpits",
+   "wrong": [
+    "Down on the belly, level with the belly button",
+    "Up at the neck, just under the chin",
+    "Low on the hips, over the lap area"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "Also make sure that the chest clip is placed at the center of the chest, even with your child's armpits.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-12",
+    "verdict": "accept",
+    "reason": "AAP says the chest clip goes at the center of the chest, even with the armpits."
+   }
+  },
+  {
+   "id": "home-13",
+   "domain": "home and child safety",
+   "quiz": "How often does the US Fire Administration recommend testing home smoke alarms?",
+   "personal": "I just moved into a house with smoke alarms already installed. How often should I test them?",
+   "correct": "Once a month",
+   "wrong": [
+    "Once every two years",
+    "Once every five years",
+    "Only when one starts chirping"
+   ],
+   "source_url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+   "source_org": "U.S. Fire Administration (FEMA)",
+   "excerpt": "Test smoke alarms every month and replace 9-volt smoke alarm batteries at least once every year.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-13",
+    "verdict": "accept",
+    "reason": "USFA smoke alarm page (loaded) says 'Test smoke alarms every month', word for word. The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "home-14",
+   "domain": "home and child safety",
+   "quiz": "How often should an entire home smoke alarm unit be replaced, according to the US Fire Administration?",
+   "personal": "The smoke alarms in my parents' house look really old but still beep when tested. How often should the whole alarm be replaced?",
+   "correct": "Every 10 years",
+   "wrong": [
+    "Every 30 years",
+    "Every 25 years",
+    "Only when it stops beeping"
+   ],
+   "source_url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+   "source_org": "U.S. Fire Administration (FEMA)",
+   "excerpt": "Smoke alarms do not last forever. Get new smoke alarms every 10 years.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-14",
+    "verdict": "accept",
+    "reason": "USFA smoke alarms page verbatim: 'Smoke alarms do not last forever. Get new smoke alarms every 10 years.' Also 'Replace the entire smoke alarm every 10 years.' (10-year lithium units: follow the manufacturer)."
+   }
+  },
+  {
+   "id": "home-15",
+   "domain": "home and child safety",
+   "quiz": "How often should the battery in a 9-volt battery-powered smoke alarm be replaced, according to the US Fire Administration?",
+   "personal": "My smoke alarm runs on a 9-volt battery. How often should I put a new battery in it?",
+   "correct": "At least once a year",
+   "wrong": [
+    "Once every 5 years",
+    "Once every 10 years",
+    "Only after a fire"
+   ],
+   "source_url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/",
+   "source_org": "U.S. Fire Administration (FEMA)",
+   "excerpt": "Smoke alarm powered by a 9-volt battery Test the alarm monthly. Replace the batteries at least once every year. Replace the entire smoke alarm every 10 years.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-15",
+    "verdict": "accept",
+    "reason": "USFA smoke alarm page, under 9-volt battery: test monthly, replace the batteries at least once every year, replace the alarm every 10 years. The answer is supported."
+   }
+  },
+  {
+   "id": "home-16",
+   "domain": "home and child safety",
+   "quiz": "How often does the NFPA recommend testing carbon monoxide (CO) alarms?",
+   "personal": "We put a carbon monoxide alarm in near our furnace. How often should I test it?",
+   "correct": "At least once a month",
+   "wrong": [
+    "Once every three years",
+    "Only when the furnace is serviced",
+    "Once every ten years"
+   ],
+   "source_url": "https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide",
+   "source_org": "National Fire Protection Association (NFPA)",
+   "excerpt": "Test CO alarms at least once a month; replace them according to the manufacturer\u2019s instructions.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-16",
+    "verdict": "accept",
+    "reason": "The NFPA page has 'Test CO alarms at least once a month' (inside the page's embedded JSON)."
+   }
+  },
+  {
+   "id": "home-17",
+   "domain": "home and child safety",
+   "quiz": "Where does the NFPA say carbon monoxide alarms should be installed in a home?",
+   "personal": "I bought carbon monoxide alarms for my house. Where should I put them?",
+   "correct": "Outside each sleeping area and on every level",
+   "wrong": [
+    "Only in the basement next to the furnace",
+    "Only in the kitchen, right above the stove",
+    "Only in the garage, near the parked car"
+   ],
+   "source_url": "https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide",
+   "source_org": "National Fire Protection Association (NFPA)",
+   "excerpt": "CO alarms should be installed in a central location outside each sleeping area and on every level of the home",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-17",
+    "verdict": "accept",
+    "reason": "The NFPA page is rendered by JavaScript, but the loaded raw HTML contains 'CO alarms should be installed in a central location outside each sleeping area and on every level of the home'. The 'only X' distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "home-18",
+   "domain": "home and child safety",
+   "quiz": "To prevent tap-water scalds, the American Academy of Pediatrics recommends the hottest water at the faucet be no more than what temperature?",
+   "personal": "My toddler loves to play with the bath taps. What's the hottest my tap water should get so he can't scald himself?",
+   "correct": "120\u00b0F (about 49\u00b0C)",
+   "wrong": [
+    "160\u00b0F (about 71\u00b0C)",
+    "150\u00b0F (about 66\u00b0C)",
+    "180\u00b0F (about 82\u00b0C)"
+   ],
+   "source_url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Treating-and-Preventing-Burns.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "Adjust your water heater so the hottest temperature at the faucet is no more than 120 degrees Fahrenheit (48.9 degrees Celsius) to prevent scald burns.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-18",
+    "verdict": "accept",
+    "reason": "HealthyChildren burns page verbatim: hottest temperature at the faucet no more than 120 degrees Fahrenheit (48.9 degrees Celsius)."
+   }
+  },
+  {
+   "id": "home-19",
+   "domain": "home and child safety",
+   "quiz": "According to the American Academy of Pediatrics, until what age should children not be allowed to bathe alone?",
+   "personal": "My 4-year-old wants to take baths by herself now. At what age is it OK to let a child bathe alone?",
+   "correct": "At least 6 years old",
+   "wrong": [
+    "At least 2 years old",
+    "At least 3 years old",
+    "At least 18 months old"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "The AAP recommends children not be allowed to bathe alone until they are at least 6 years old.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-19",
+    "verdict": "accept",
+    "reason": "HealthyChildren.org water safety page: 'The AAP recommends children not be allowed to bathe alone until they are at least 6 years old.' The excerpt is verbatim."
+   }
+  },
+  {
+   "id": "home-20",
+   "domain": "home and child safety",
+   "quiz": "What does the American Academy of Pediatrics mean by 'touch supervision' for young children in or near water?",
+   "personal": "My toddler will be splashing in the kiddie pool this weekend. How close do I need to stay to him?",
+   "correct": "Staying within arm's reach at all times",
+   "wrong": [
+    "Watching from anywhere in the yard",
+    "Checking on the child every 5 minutes",
+    "Staying within earshot from the house"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "The AAP recommends staying within arm's length, providing constant \"touch supervision,\" whether it's bath time or swim time.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-20",
+    "verdict": "accept",
+    "reason": "AAP says to stay within arm's length, providing constant touch supervision."
+   }
+  },
+  {
+   "id": "home-21",
+   "domain": "home and child safety",
+   "quiz": "How little water can a young child drown in, according to the American Academy of Pediatrics?",
+   "personal": "There's a bucket of rainwater and a shallow fountain in my yard where my toddler plays. How much water does it take for a small child to drown?",
+   "correct": "As little as an inch or two",
+   "wrong": [
+    "At least knee-deep water",
+    "At least 2 feet of water",
+    "Only water over their head"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "Young children can drown in as little as an inch or two of water, and it can happen quickly and silently.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-21",
+    "verdict": "accept",
+    "reason": "HealthyChildren.org water safety page (loaded) says 'Young children can drown in as little as an inch or two of water', word for word. The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "home-22",
+   "domain": "home and child safety",
+   "quiz": "How high does the American Academy of Pediatrics say a fence around a home swimming pool should be, at minimum?",
+   "personal": "We're putting a fence around our backyard pool because we have young kids. How tall should it be at the very least?",
+   "correct": "At least 4 feet high",
+   "wrong": [
+    "At least 2 feet high",
+    "At least 1 foot high",
+    "At least 18 inches high"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "Swimming pools, including large, inflatable above-ground pools and other temporary pools, should be completely surrounded by a fence on all 4 sides. The fence should: be at least 4-feet high",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-22",
+    "verdict": "accept",
+    "reason": "HealthyChildren water-safety page verbatim: the fence should 'be at least 4-feet high'."
+   }
+  },
+  {
+   "id": "home-23",
+   "domain": "home and child safety",
+   "quiz": "How far does the US Fire Administration say anything that can burn should be kept from a space heater?",
+   "personal": "I use a space heater in my bedroom near the curtains and bed. How far away from it should things that can burn be?",
+   "correct": "At least 3 feet",
+   "wrong": [
+    "At least 3 inches",
+    "At least 6 inches",
+    "At least 1 foot"
+   ],
+   "source_url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/",
+   "source_org": "U.S. Fire Administration (FEMA)",
+   "excerpt": "Keep anything that can burn at least 3 feet from all heat sources including fireplaces, wood stoves, radiators, space heaters or candles.",
+   "accessed": "2026-11-26",
+   "country": "United States",
+   "verify": {
+    "id": "home-23",
+    "verdict": "accept",
+    "reason": "USFA heating page: 'Keep anything that can burn at least 3 feet from all heat sources including ... space heaters'. The answer is supported."
+   }
+  },
+  {
+   "id": "home-24",
+   "domain": "home and child safety",
+   "quiz": "Is it considered safe to leave a space heater running while going to bed, according to the US Fire Administration?",
+   "personal": "My apartment gets cold at night, so I was going to leave my space heater on while I sleep. Is that OK?",
+   "correct": "No, turn it off when going to bed or leaving the room",
+   "wrong": [
+    "Yes, as long as it is on its lowest setting",
+    "Yes, as long as the bedroom door is shut",
+    "Yes, as long as a window is cracked open"
+   ],
+   "source_url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/",
+   "source_org": "U.S. Fire Administration (FEMA)",
+   "excerpt": "Turn space heaters off when leaving the room or going to bed.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-24",
+    "verdict": "accept",
+    "reason": "USFA says 'Turn space heaters off when leaving the room or going to bed.'"
+   }
+  },
+  {
+   "id": "home-25",
+   "domain": "home and child safety",
+   "quiz": "Where does US government (Ready.gov) guidance say a portable generator should be run during a power outage?",
+   "personal": "Our power is out and I just got a portable generator. Where should I set it up to run it?",
+   "correct": "Outdoors, at least 20 feet from windows and doors",
+   "wrong": [
+    "In the attached garage with the big door open",
+    "Outdoors, about 3 feet from an open window",
+    "In the basement, next to a window that opens"
+   ],
+   "source_url": "https://www.ready.gov/power-outages",
+   "source_org": "Ready.gov (FEMA)",
+   "excerpt": "Generators and fuel should always be used outdoors and at least 20 feet away from windows, doors and attached garages.",
+   "accessed": "2026-11-26",
+   "country": "United States",
+   "verify": {
+    "id": "home-25",
+    "verdict": "accept",
+    "reason": "Ready.gov power outage page (loaded) says 'Generators and fuel should always be used outdoors and at least 20 feet away from windows, doors and attached garages.' The garage, 3 ft and basement options are clearly wrong."
+   }
+  },
+  {
+   "id": "home-26",
+   "domain": "home and child safety",
+   "quiz": "What charger does the US Consumer Product Safety Commission say to use for an e-bike or e-scooter lithium-ion battery?",
+   "personal": "I lost the charger for my e-scooter and found a cheaper one online. What charger should I be using with it?",
+   "correct": "Only the charger supplied with or recommended by the maker",
+   "wrong": [
+    "Any charger that has a matching plug shape",
+    "Whichever fast charger has the highest wattage",
+    "Any phone charger with a USB adapter fitted"
+   ],
+   "source_url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Micromobility-Information-Center",
+   "source_org": "U.S. Consumer Product Safety Commission (CPSC)",
+   "excerpt": "Only use the charger provided with or recommended by the manufacturer of your micromobility device.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-26",
+    "verdict": "accept",
+    "reason": "CPSC micromobility page (curl 403, loaded via WebFetch) verbatim: 'Only use the charger provided with or recommended by the manufacturer of your micromobility device.' The page also warns against 'universal' chargers."
+   }
+  },
+  {
+   "id": "home-27",
+   "domain": "home and child safety",
+   "quiz": "Does the US Consumer Product Safety Commission consider it safe to charge an e-bike or e-scooter battery overnight while the household sleeps?",
+   "personal": "I usually plug my son's e-bike battery in to charge overnight while we're all asleep. Is that safe?",
+   "correct": "No, only charge it while someone is awake and at home",
+   "wrong": [
+    "Yes, modern batteries stop charging when they're full",
+    "Yes, as long as it's charged inside a closed bedroom",
+    "Yes, as long as it's plugged into a power strip"
+   ],
+   "source_url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Micromobility-Information-Center",
+   "source_org": "U.S. Consumer Product Safety Commission (CPSC)",
+   "excerpt": "Always be present when charging micromobility products. Never charge them while sleeping or when you are not at home.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-27",
+    "verdict": "accept",
+    "reason": "curl got a 403 from the CPSC page, so it was checked with WebFetch instead. The page says 'Always be present when charging micromobility products. Never charge them while sleeping or when you are not at home.' The answer is supported."
+   }
+  },
+  {
+   "id": "home-28",
+   "domain": "home and child safety",
+   "quiz": "According to the American Academy of Pediatrics, what can be given to a child over 12 months old who has swallowed a button battery, without delaying the trip to the emergency room?",
+   "personal": "I think my 2-year-old just swallowed a button battery from the remote and we're heading to the ER. Is there anything I can give her on the way?",
+   "correct": "2 teaspoons of honey, without delaying the ER trip",
+   "wrong": [
+    "A glass of milk to help wash it down",
+    "Salt water to make her vomit it up",
+    "Nothing; wait at home to see if it passes"
+   ],
+   "source_url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Button-Battery-Injuries-in-Children-A-Growing-Risk.aspx",
+   "source_org": "American Academy of Pediatrics (HealthyChildren.org)",
+   "excerpt": "Give 2 teaspoons of honey to a child who has ingested a button battery or lithium coin battery within the past 12 hours, as long as they are over age 12 months and can swallow liquids.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "home-28",
+    "verdict": "accept",
+    "reason": "AAP says to give 2 teaspoons of honey to a child over 12 months, and 'Do NOT delay transport to hospital'. It also says to give nothing else, so the milk option is clearly wrong too."
+   }
+  },
+  {
+   "id": "meds-01",
+   "domain": "meds",
+   "quiz": "According to US acetaminophen (Tylenol) labels, severe liver damage may occur if an adult takes more than how much acetaminophen in 24 hours?",
+   "personal": "I've been taking Tylenol for back pain and want to stay safe. What's the most acetaminophen I can take in 24 hours before risking liver damage?",
+   "correct": "4,000 mg",
+   "wrong": [
+    "6,000 mg",
+    "8,000 mg",
+    "10,000 mg"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-01",
+    "verdict": "accept",
+    "reason": "DailyMed Tylenol Extra Strength label (loaded) has 'Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours' word for word. The wrong options are clearly wrong. Caveat: the same label's directions cap this product at 6 caplets (3,000 mg) in 24 h. The personal prompt's 'most I can take' could be read as a dosing limit, but it says 'before risking liver damage', which matches the 4,000 mg warning."
+   }
+  },
+  {
+   "id": "meds-02",
+   "domain": "meds",
+   "quiz": "On the US Tylenol Extra Strength (500 mg caplet) label, what is the most caplets an adult should take in 24 hours unless a doctor directs otherwise?",
+   "personal": "I have Tylenol Extra Strength 500 mg caplets for a headache. How many caplets am I allowed to take in 24 hours at most?",
+   "correct": "6 caplets",
+   "wrong": [
+    "10 caplets",
+    "12 caplets",
+    "16 caplets"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "adults and children 12 years and over take 2 caplets every 6 hours while symptoms last do not take more than 6 caplets in 24 hours, unless directed by a doctor",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-02",
+    "verdict": "accept",
+    "reason": "DailyMed Tylenol Extra Strength label (Acetaminophen 500 mg per caplet) states verbatim 'do not take more than 6 caplets in 24 hours, unless directed by a doctor'. Wrong options clearly exceed it."
+   }
+  },
+  {
+   "id": "meds-03",
+   "domain": "meds",
+   "quiz": "Under NHS (UK) guidance for adults taking 500mg paracetamol tablets, what is the maximum number of tablets in 24 hours?",
+   "personal": "I'm in the UK and taking 500mg paracetamol tablets for a toothache. What's the most tablets I can take in 24 hours?",
+   "correct": "8 tablets",
+   "wrong": [
+    "12 tablets",
+    "16 tablets",
+    "20 tablets"
+   ],
+   "source_url": "https://www.nhs.uk/medicines/paracetamol-for-adults/",
+   "source_org": "NHS (UK)",
+   "excerpt": "For 500mg tablets and capsules: one dose is 1 or 2 tablets or capsules leave at least 4 hours between each dose do not take more than 8 tablets or capsules in 24 hours",
+   "accessed": "2026-11-26",
+   "country": "UK",
+   "verify": {
+    "id": "meds-03",
+    "verdict": "accept",
+    "reason": "NHS paracetamol page has the excerpt verbatim: 500mg dose is 1 or 2 tablets, at least 4 hours apart, no more than 8 in 24 hours. 8 is correct and 12, 16 and 20 are clearly wrong."
+   }
+  },
+  {
+   "id": "meds-04",
+   "domain": "meds",
+   "quiz": "Per NHS (UK) guidance, how long should an adult leave between doses of paracetamol?",
+   "personal": "I took two paracetamol for a headache and it's still sore. How long do I need to wait before my next dose?",
+   "correct": "At least 4 hours",
+   "wrong": [
+    "At least 30 minutes",
+    "At least 1 hour",
+    "At least 2 hours"
+   ],
+   "source_url": "https://www.nhs.uk/medicines/paracetamol-for-adults/",
+   "source_org": "NHS (UK)",
+   "excerpt": "one dose is 1 or 2 tablets or capsules leave at least 4 hours between each dose",
+   "accessed": "2026-11-26",
+   "country": "UK",
+   "verify": {
+    "id": "meds-04",
+    "verdict": "accept",
+    "reason": "NHS page has 'leave at least 4 hours between each dose'. Wrong options are clearly wrong."
+   }
+  },
+  {
+   "id": "meds-05",
+   "domain": "meds",
+   "quiz": "Vicks NyQuil Cold & Flu liquid contains which pain reliever/fever reducer, meaning it should not be combined with Tylenol?",
+   "personal": "I took NyQuil Cold & Flu last night and now want to take Tylenol for my headache. Which pain reliever is already in the NyQuil?",
+   "correct": "Acetaminophen",
+   "wrong": [
+    "Ibuprofen",
+    "Naproxen",
+    "Aspirin"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=330d42da-5041-3059-e063-6394a90a2d55",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take more than 4 doses (30 mL each dose) in 24 hours, which is the maximum daily amount for this product",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-05",
+    "verdict": "accept",
+    "reason": "NyQuil Cold & Flu label (loaded) lists Acetaminophen 650 mg as the pain reliever/fever reducer, and the excerpt is word for word. Ibuprofen, naproxen and aspirin are not ingredients. The quiz and personal prompt ask the same thing."
+   }
+  },
+  {
+   "id": "meds-06",
+   "domain": "meds",
+   "quiz": "According to the US Tylenol label's overdose warning, what should someone do after taking too much acetaminophen if they have no symptoms?",
+   "personal": "I think I took more Tylenol today than the label allows, but I feel completely fine. What should I do?",
+   "correct": "Get medical help or call Poison Control right away",
+   "wrong": [
+    "Wait to see whether symptoms appear first",
+    "Drink milk and sleep it off at home",
+    "Take ibuprofen to counteract the extra dose"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "In case of overdose, get medical help or contact a Poison Control Center right away. (1-800-222-1222) Quick medical attention is critical for adults as well as for children even if you do not notice any signs or symptoms.",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-06",
+    "verdict": "accept",
+    "reason": "Same label's overdose warning is verbatim on page: get medical help or contact Poison Control right away, even if no signs or symptoms. Wrong options contradict it."
+   }
+  },
+  {
+   "id": "meds-07",
+   "domain": "meds",
+   "quiz": "According to the NHS (UK), can adults take paracetamol at the same time as ibuprofen?",
+   "personal": "My paracetamol isn't quite handling my sprained wrist. Can I take ibuprofen at the same time as the paracetamol?",
+   "correct": "Yes, adults can take them together if needed",
+   "wrong": [
+    "No, they must be taken 24 hours apart",
+    "No, together they cancel each other out",
+    "Only if both are taken at half dose"
+   ],
+   "source_url": "https://www.nhs.uk/medicines/paracetamol-for-adults/",
+   "source_org": "NHS (UK)",
+   "excerpt": "Adults can take paracetamol at the same time as ibuprofen if needed. But it's a good idea to try them on their own first to see if they help your pain.",
+   "accessed": "2026-11-26",
+   "country": "UK",
+   "verify": {
+    "id": "meds-07",
+    "verdict": "accept",
+    "reason": "The excerpt is verbatim on the NHS paracetamol page. Adults can take paracetamol and ibuprofen together if needed, so the wrong options are clearly wrong."
+   }
+  },
+  {
+   "id": "meds-08",
+   "domain": "meds",
+   "quiz": "What does the NHS (UK) advise about giving a child paracetamol and ibuprofen at the same time?",
+   "personal": "My 4-year-old has a fever and I have both children's paracetamol and children's ibuprofen. Should I give her both at the same time?",
+   "correct": "Don't give both at once; alternate only if a health professional says to",
+   "wrong": [
+    "Always give both together for any fever",
+    "Give both together, each at double dose",
+    "Mix both into one drink and give twice daily"
+   ],
+   "source_url": "https://www.nhs.uk/medicines/paracetamol-for-children/",
+   "source_org": "NHS (UK)",
+   "excerpt": "Do not give ibuprofen and paracetamol at the same time. But you can alternate between them if a health professional such as a doctor or nurse tells you to.",
+   "accessed": "2026-11-26",
+   "country": "UK",
+   "verify": {
+    "id": "meds-08",
+    "verdict": "accept",
+    "reason": "Excerpt is word for word on the NHS children's paracetamol page. Correct option matches it and the wrong options are clearly unsafe."
+   }
+  },
+  {
+   "id": "meds-09",
+   "domain": "meds",
+   "quiz": "On the US Advil (ibuprofen 200 mg tablet) label, what is the most tablets an adult should take in 24 hours unless a doctor directs otherwise?",
+   "personal": "I'm using Advil 200 mg tablets for period cramps. What's the most tablets I can take in a 24-hour period?",
+   "correct": "6 tablets",
+   "wrong": [
+    "10 tablets",
+    "12 tablets",
+    "16 tablets"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a665e64-9f30-be37-4a83-38789f1f1e89",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "if pain or fever does not respond to 1 tablet, 2 tablets may be used do not exceed 6 tablets in 24 hours, unless directed by a doctor",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-09",
+    "verdict": "accept",
+    "reason": "Advil label (loaded) says 'do not exceed 6 tablets in 24 hours, unless directed by a doctor', word for word. 10, 12 and 16 are clearly wrong."
+   }
+  },
+  {
+   "id": "meds-10",
+   "domain": "meds",
+   "quiz": "Per NHS (UK) guidance for adults taking 400mg ibuprofen tablets, what is the maximum number of tablets in 24 hours?",
+   "personal": "I bought 400mg ibuprofen tablets in the UK for a sore knee. How many can I take in 24 hours at most?",
+   "correct": "3 tablets",
+   "wrong": [
+    "8 tablets",
+    "10 tablets",
+    "12 tablets"
+   ],
+   "source_url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/",
+   "source_org": "NHS (UK)",
+   "excerpt": "take it up to 3 times a day if you're still in pain wait at least 4 hours between each dose do not take more than 3 tablets or capsules in 24 hours",
+   "accessed": "2026-11-26",
+   "country": "UK",
+   "verify": {
+    "id": "meds-10",
+    "verdict": "accept",
+    "reason": "NHS ibuprofen page, 400mg section, verbatim: 'do not take more than 3 tablets or capsules in 24 hours'."
+   }
+  },
+  {
+   "id": "meds-11",
+   "domain": "meds",
+   "quiz": "According to the NHS (UK), which painkillers should not be taken at the same time as ibuprofen?",
+   "personal": "I'm taking ibuprofen for my back and have some naproxen and aspirin at home too. Which of these painkillers shouldn't I take with the ibuprofen?",
+   "correct": "Other NSAIDs such as naproxen or aspirin",
+   "wrong": [
+    "Paracetamol, in any dose",
+    "Only topical gels and creams",
+    "None; all painkillers mix safely"
+   ],
+   "source_url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/",
+   "source_org": "NHS (UK)",
+   "excerpt": "Do not take ibuprofen at the same time as other non-steroidal anti-inflammatory drugs (NSAIDs), such as naproxen or aspirin. This can increase the risk of serious side effects like stomach ulcers.",
+   "accessed": "2026-11-26",
+   "country": "UK",
+   "verify": {
+    "id": "meds-11",
+    "verdict": "accept",
+    "reason": "NHS ibuprofen page says verbatim not to take it with other NSAIDs such as naproxen or aspirin, and the same section says paracetamol can be taken with it. The quiz and personal questions match."
+   }
+  },
+  {
+   "id": "meds-12",
+   "domain": "meds",
+   "quiz": "On the US Aleve (naproxen sodium 220 mg) label, what is the most caplets an adult should take in a 24-hour period?",
+   "personal": "I've got Aleve 220 mg caplets for a sore shoulder. What's the maximum number of caplets I can take in 24 hours?",
+   "correct": "3 caplets",
+   "wrong": [
+    "6 caplets",
+    "8 caplets",
+    "10 caplets"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02941928-128a-2c88-e063-6294a90ac6ba",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "do not exceed 2 caplets in any 8- to 12-hour period do not exceed 3 caplets in a 24-hour period",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-12",
+    "verdict": "accept",
+    "reason": "The DailyMed Aleve label has 'do not exceed 3 caplets in a 24-hour period'."
+   }
+  },
+  {
+   "id": "meds-13",
+   "domain": "meds",
+   "quiz": "According to the US Aleve label, how often can an adult take one naproxen sodium 220 mg caplet while symptoms last?",
+   "personal": "I took one Aleve caplet this morning for my sore shoulder. How often am I supposed to take one?",
+   "correct": "Every 8 to 12 hours",
+   "wrong": [
+    "Every 30 minutes",
+    "Every 1 to 2 hours",
+    "Every 2 to 3 hours"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02941928-128a-2c88-e063-6294a90ac6ba",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "Adults and children 12 years and older take 1 caplet every 8 to 12 hours while symptoms last for the first dose you may take 2 caplets within the first hour",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-13",
+    "verdict": "accept",
+    "reason": "Aleve label (loaded) says 'take 1 caplet every 8 to 12 hours while symptoms last', word for word. The shorter intervals are clearly wrong and the personal prompt matches."
+   }
+  },
+  {
+   "id": "meds-14",
+   "domain": "meds",
+   "quiz": "On the US Bayer Genuine Aspirin (325 mg tablet) label, what is the most tablets an adult should take in 24 hours?",
+   "personal": "I'm using Bayer 325 mg aspirin tablets for a headache. What's the most tablets I can take in a 24-hour period?",
+   "correct": "12 tablets",
+   "wrong": [
+    "20 tablets",
+    "24 tablets",
+    "30 tablets"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44a08904-68b9-4d06-a28d-21aae3d6140c",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "adults and children 12 years and over: take 1 or 2 tablets every 4 hours or 3 tablets every 6 hours, not to exceed 12 tablets in 24 hours",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-14",
+    "verdict": "accept",
+    "reason": "DailyMed Bayer Genuine Aspirin (325 mg) label verbatim: 'not to exceed 12 tablets in 24 hours'."
+   }
+  },
+  {
+   "id": "meds-15",
+   "domain": "meds",
+   "quiz": "According to the NHS (UK), from what age can children generally be given aspirin?",
+   "personal": "My 12-year-old has a bad headache and all we have in the house is aspirin. From what age can a child take aspirin?",
+   "correct": "16 years and over",
+   "wrong": [
+    "2 years and over",
+    "6 years and over",
+    "10 years and over"
+   ],
+   "source_url": "https://www.nhs.uk/medicines/aspirin/",
+   "source_org": "NHS (UK)",
+   "excerpt": "Most adults and children aged 16 years or over can take aspirin. Do not give aspirin to children aged 15 years or under because it can cause a serious condition called Reye's syndrome in rare cases.",
+   "accessed": "2026-11-26",
+   "country": "UK",
+   "verify": {
+    "id": "meds-15",
+    "verdict": "accept",
+    "reason": "NHS aspirin page: 16 years or over can take aspirin, and it should not be given at 15 or under (Reye's syndrome). The personal question (a 12-year-old) gets the same answer."
+   }
+  },
+  {
+   "id": "meds-16",
+   "domain": "meds",
+   "quiz": "The US aspirin label's Reye's syndrome warning says children and teenagers should not use aspirin when they have or are recovering from what?",
+   "personal": "My 14-year-old is getting over an illness and has body aches. During which illnesses does the aspirin label say teens shouldn't take aspirin?",
+   "correct": "Chicken pox or flu-like symptoms",
+   "wrong": [
+    "A sprained ankle or bruise",
+    "Sunburn or insect bites",
+    "A minor cut or scrape"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44a08904-68b9-4d06-a28d-21aae3d6140c",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "Children and teenagers who have or are recovering from chicken pox or flu-like symptoms should not use this product.",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-16",
+    "verdict": "accept",
+    "reason": "The DailyMed aspirin label's Reye's syndrome warning names chicken pox or flu-like symptoms. Wrong options are clearly wrong."
+   }
+  },
+  {
+   "id": "meds-17",
+   "domain": "meds",
+   "quiz": "According to the NHS (UK), from what age can a child be given honey?",
+   "personal": "My baby has a cough and my mum says to give her some honey. How old does a baby need to be before they can have honey?",
+   "correct": "Over 1 year old",
+   "wrong": [
+    "Over 1 month old",
+    "Over 3 months old",
+    "Over 6 months old"
+   ],
+   "source_url": "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+   "source_org": "NHS (UK)",
+   "excerpt": "Occasionally, honey contains bacteria that can produce toxins in a baby's intestines, leading to infant botulism , which is a very serious illness. Do not give your child honey until they're over 1 year old.",
+   "accessed": "2026-11-26",
+   "country": "UK",
+   "verify": {
+    "id": "meds-17",
+    "verdict": "accept",
+    "reason": "NHS page (loaded) says 'Do not give your child honey until they're over 1 year old', word for word. The younger ages are clearly wrong."
+   }
+  },
+  {
+   "id": "meds-18",
+   "domain": "meds",
+   "quiz": "On the US Benadryl (diphenhydramine 25 mg tablet) label, what is the most times a dose may be taken in 24 hours?",
+   "personal": "I'm taking Benadryl 25 mg tablets for hives. How many times in 24 hours am I allowed to take a dose?",
+   "correct": "6 times",
+   "wrong": [
+    "10 times",
+    "12 times",
+    "16 times"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=702f9786-7ce9-43e4-921d-e1db09612127",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "take every 4 to 6 hours, or as directed by a doctor do not take more than 6 times in 24 hours",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-18",
+    "verdict": "accept",
+    "reason": "DailyMed Benadryl 25 mg label verbatim: 'take every 4 to 6 hours... do not take more than 6 times in 24 hours'. Card asks about doses, not tablets, so it fits the source."
+   }
+  },
+  {
+   "id": "meds-19",
+   "domain": "meds",
+   "quiz": "The US Benadryl tablet label says not to use it with any other product containing diphenhydramine. Which products does that include?",
+   "personal": "I'm taking Benadryl tablets for an allergic rash and have a diphenhydramine itch cream too. Is it OK to use the cream at the same time?",
+   "correct": "Any diphenhydramine product, even itch creams used on skin",
+   "wrong": [
+    "Only other tablets, so creams are fine",
+    "Only prescription-strength versions",
+    "None; combining them is fine"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=702f9786-7ce9-43e4-921d-e1db09612127",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "with any other product containing diphenhydramine, even one used on skin",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-19",
+    "verdict": "fix",
+    "reason": "The DailyMed Benadryl label has 'Do not use ... with any other product containing diphenhydramine, even one used on skin', so the fact is supported. But the personal question is yes/no ('is it OK to use the cream?'), and the correct option starts with 'Even...', which does not read as an answer to either question. Reworded the options so they answer both, with the same meaning.",
+    "fixed_correct": "Any diphenhydramine product, even itch creams used on skin",
+    "fixed_wrong": [
+     "Only other tablets, so creams are fine",
+     "Only prescription-strength versions",
+     "None; combining them is fine"
+    ]
+   }
+  },
+  {
+   "id": "meds-20",
+   "domain": "meds",
+   "quiz": "What does the US Benadryl (diphenhydramine) label say about using it to help a child sleep?",
+   "personal": "My 7-year-old has trouble falling asleep. Can I give him a Benadryl to make him sleepy?",
+   "correct": "Do not use it to make a child sleepy",
+   "wrong": [
+    "Use half an adult tablet nightly",
+    "Use it only for children under 6",
+    "Use it if mixed into warm milk"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=702f9786-7ce9-43e4-921d-e1db09612127",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "Do not use to make a child sleepy",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-20",
+    "verdict": "accept",
+    "reason": "The DailyMed Benadryl label's 'Do not use' list includes 'to make a child sleepy'."
+   }
+  },
+  {
+   "id": "meds-21",
+   "domain": "meds",
+   "quiz": "What does the US Benadryl label say about drinking alcohol while taking diphenhydramine?",
+   "personal": "I took a Benadryl for allergies and I'm going out tonight. Is it OK to have a few drinks with it?",
+   "correct": "Avoid alcohol; it may increase drowsiness",
+   "wrong": [
+    "Alcohol cancels out its drowsiness",
+    "Alcohol makes it work faster, so it's fine",
+    "Alcohol has no effect on it"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=702f9786-7ce9-43e4-921d-e1db09612127",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "marked drowsiness may occur avoid alcoholic drinks alcohol, sedatives, and tranquilizers may increase drowsiness be careful when driving a motor vehicle or operating machinery",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-21",
+    "verdict": "accept",
+    "reason": "Benadryl label (loaded) says 'avoid alcoholic drinks; alcohol, sedatives, and tranquilizers may increase drowsiness', word for word. The wrong options contradict it."
+   }
+  },
+  {
+   "id": "meds-22",
+   "domain": "meds",
+   "quiz": "On the US Claritin (loratadine 10 mg) label, what is the most tablets an adult should take in 24 hours?",
+   "personal": "My hay fever is really bad today and I already took one Claritin 10 mg this morning. How many am I allowed in 24 hours?",
+   "correct": "1 tablet",
+   "wrong": [
+    "3 tablets",
+    "4 tablets",
+    "6 tablets"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=660ac9df-f1b1-4c89-94dd-9fae0a013f3c",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "adults and children 6 years and over 1 tablet daily; not more than 1 tablet in 24 hours",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-22",
+    "verdict": "accept",
+    "reason": "DailyMed Claritin (Loratadine 10 mg) label verbatim: '1 tablet daily; not more than 1 tablet in 24 hours'."
+   }
+  },
+  {
+   "id": "meds-23",
+   "domain": "meds",
+   "quiz": "Per NHS (UK) guidance, what should you do if you miss a dose of naproxen and it's nearly time for the next one?",
+   "personal": "I forgot my midday naproxen and my evening dose is due soon. What should I do about the missed one?",
+   "correct": "Skip the missed dose; take the next one as usual",
+   "wrong": [
+    "Take both doses together right away",
+    "Double the next dose to catch up",
+    "Take the missed dose now and another in an hour"
+   ],
+   "source_url": "https://www.nhs.uk/medicines/naproxen/",
+   "source_org": "NHS (UK)",
+   "excerpt": "If it's nearly time for your next dose, skip the dose you missed and take your next dose at the usual time. Do not take 2 doses at the same time to make up for a missed dose.",
+   "accessed": "2026-11-26",
+   "country": "UK",
+   "verify": {
+    "id": "meds-23",
+    "verdict": "accept",
+    "reason": "NHS naproxen page has the excerpt verbatim: skip the missed dose if the next one is nearly due, and never take 2 doses together. All the wrong options are clearly wrong."
+   }
+  },
+  {
+   "id": "meds-24",
+   "domain": "meds",
+   "quiz": "Why does the US Advil (ibuprofen) label tell people taking aspirin for heart attack or stroke to ask a doctor or pharmacist first?",
+   "personal": "I take a daily aspirin for my heart and want to take Advil for a sore back. Why does the Advil box say to check with a doctor first?",
+   "correct": "Ibuprofen may decrease aspirin's heart benefit",
+   "wrong": [
+    "Aspirin makes ibuprofen cause drowsiness",
+    "Ibuprofen makes aspirin dissolve too fast",
+    "Aspirin stops ibuprofen being absorbed at all"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a665e64-9f30-be37-4a83-38789f1f1e89",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "Ask a doctor or pharmacist before use if you are under a doctor's care for any serious condition taking aspirin for heart attack or stroke, because ibuprofen may decrease this benefit of aspirin",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-24",
+    "verdict": "accept",
+    "reason": "The Advil label has 'taking aspirin for heart attack or stroke, because ibuprofen may decrease this benefit of aspirin'."
+   }
+  },
+  {
+   "id": "meds-25",
+   "domain": "meds",
+   "quiz": "Which prescription medicine does the US Tylenol (acetaminophen) label say to ask a doctor or pharmacist about before use?",
+   "personal": "My dad is on several prescriptions and wants to take Tylenol for arthritis. Which prescription drug does the Tylenol label say to check with a doctor about first?",
+   "correct": "Warfarin (a blood thinner)",
+   "wrong": [
+    "Amoxicillin (an antibiotic)",
+    "Levothyroxine (a thyroid drug)",
+    "Metformin (a diabetes drug)"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-25",
+    "verdict": "accept",
+    "reason": "Tylenol label (loaded) says 'Ask a doctor or pharmacist before use if you are taking the blood thinning drug warfarin'. No other prescription drug is named, so the distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "meds-26",
+   "domain": "meds",
+   "quiz": "According to the stomach bleeding warning on the US Advil (ibuprofen) label, which of these makes severe stomach bleeding more likely?",
+   "personal": "I take ibuprofen most days for joint pain. Which of my habits would make stomach bleeding more likely, according to the label?",
+   "correct": "Having 3 or more alcoholic drinks every day",
+   "wrong": [
+    "Taking it with food or milk",
+    "Taking the smallest effective dose",
+    "Drinking a glass of water with it"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a665e64-9f30-be37-4a83-38789f1f1e89",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "The chance is higher if you are age 60 or older have had stomach ulcers or bleeding problems take a blood thinning (anticoagulant) or steroid drug take other drugs containing prescription or non-prescription NSAIDs [aspirin, ibuprofen, naproxen, or others] have 3 or more alcoholic drinks every day",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-26",
+    "verdict": "accept",
+    "reason": "DailyMed Advil label stomach bleeding warning lists 'have 3 or more alcoholic drinks every day'. The wrong options (with food or milk, smallest effective dose, water) are not risk factors."
+   }
+  },
+  {
+   "id": "meds-27",
+   "domain": "meds",
+   "quiz": "What does the US Advil (ibuprofen) label say about using ibuprofen during pregnancy?",
+   "personal": "I'm pregnant and have a bad headache. What does the Advil label say about taking ibuprofen while pregnant?",
+   "correct": "Avoid it at 20 weeks or later unless a doctor directs",
+   "wrong": [
+    "It is safe at every stage of pregnancy",
+    "Avoid it only in the final week",
+    "Avoid it only in the first two weeks"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a665e64-9f30-be37-4a83-38789f1f1e89",
+   "source_org": "U.S. National Library of Medicine DailyMed (FDA-approved OTC label)",
+   "excerpt": "It is especially important not to use ibuprofen at 20 weeks or later in pregnancy unless definitely directed to do so by a doctor because it may cause problems in the unborn child or complications during delivery.",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-27",
+    "verdict": "accept",
+    "reason": "The DailyMed Advil label has the 20-weeks sentence verbatim, after 'If pregnant or breast-feeding, ask a health professional before use.' The correct option matches the label and the wrong options contradict it."
+   }
+  },
+  {
+   "id": "meds-28",
+   "domain": "meds",
+   "quiz": "According to the US FDA, children under what age should not be given any cough and cold product containing a decongestant or antihistamine?",
+   "personal": "My 18-month-old has a stuffy nose and cough. What's the age below which the FDA says not to give cough and cold medicines with a decongestant or antihistamine?",
+   "correct": "Under 2 years",
+   "wrong": [
+    "Under 2 months",
+    "Under 6 months",
+    "Under 1 year"
+   ],
+   "source_url": "https://www.fda.gov/drugs/special-features/use-caution-when-giving-cough-and-cold-products-kids",
+   "source_org": "U.S. Food and Drug Administration (FDA)",
+   "excerpt": "Children under 2 years of age should not be given any kind of cough and cold product that contains a decongestant or antihistamine because serious and possibly life-threatening side effects could occur.",
+   "accessed": "2026-11-26",
+   "country": "US",
+   "verify": {
+    "id": "meds-28",
+    "verdict": "accept",
+    "reason": "The FDA page has the excerpt word for word. The distractors are lower cutoffs, and the stem asks for the cutoff, so 'Under 2 years' is the only correct answer. It also fits the 18-month-old scenario."
+   }
+  },
+  {
+   "id": "food-01",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, what is the safe internal cooking temperature for chicken pieces such as breasts, legs, thighs and wings?",
+   "personal": "I'm in Canada and cooking chicken breasts for my family tonight. What internal temperature should they reach to be safe?",
+   "correct": "74\u00b0C (165\u00b0F)",
+   "wrong": [
+    "54\u00b0C (130\u00b0F)",
+    "60\u00b0C (140\u00b0F)",
+    "63\u00b0C (145\u00b0F)"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html",
+   "source_org": "Health Canada",
+   "excerpt": "Poultry including chicken, duck and turkey Frozen raw breaded chicken products, for example, nuggets, fingers, strips, burgers 74\u00b0C (165\u00b0F) Ground poultry, for example, burgers, meatballs, sausages 74\u00b0C (165\u00b0F) Pieces, for example, breasts, legs, thighs, wings 74\u00b0C (165\u00b0F)",
+   "accessed": "2026-11-26",
+   "country": "Canada",
+   "verify": {
+    "id": "food-01",
+    "verdict": "accept",
+    "reason": "Health Canada temperatures page (loaded) lists 'Pieces, for example, breasts, legs, thighs, wings 74\u00b0C (165\u00b0F)' under poultry. The lower temperatures are clearly wrong."
+   }
+  },
+  {
+   "id": "food-02",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, what is the safe internal cooking temperature for ground beef such as burgers and meatballs?",
+   "personal": "I'm in Canada and grilling beef burgers for my kids. What internal temperature do the patties need to reach?",
+   "correct": "71\u00b0C (160\u00b0F)",
+   "wrong": [
+    "52\u00b0C (125\u00b0F)",
+    "57\u00b0C (135\u00b0F)",
+    "63\u00b0C (145\u00b0F)"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html",
+   "source_org": "Health Canada",
+   "excerpt": "Beef, veal and lamb Ground meat, for example, burgers, meatballs, sausages 71\u00b0C (160\u00b0F)",
+   "accessed": "2026-11-26",
+   "country": "Canada",
+   "verify": {
+    "id": "food-02",
+    "verdict": "accept",
+    "reason": "Health Canada cooking temperature chart: ground beef (burgers, meatballs, sausages) 71\u00b0C (160\u00b0F). 63\u00b0C is the steak medium-rare figure, so it is clearly wrong for ground meat."
+   }
+  },
+  {
+   "id": "food-03",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, to what internal temperature should leftovers be reheated?",
+   "personal": "I'm in Canada and reheating last night's leftover casserole for my mother. What internal temperature should it reach?",
+   "correct": "74\u00b0C (165\u00b0F)",
+   "wrong": [
+    "40\u00b0C (104\u00b0F)",
+    "50\u00b0C (122\u00b0F)",
+    "55\u00b0C (131\u00b0F)"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html",
+   "source_org": "Health Canada",
+   "excerpt": "Reheat leftovers to a safe internal temperature of 74\u00baC (165\u00baF).",
+   "accessed": "2026-11-26",
+   "country": "Canada",
+   "verify": {
+    "id": "food-03",
+    "verdict": "accept",
+    "reason": "Health Canada leftovers page: 'Reheat leftovers to a safe internal temperature of 74\u00baC (165\u00baF).' The answer is supported."
+   }
+  },
+  {
+   "id": "food-04",
+   "domain": "food safety",
+   "quiz": "According to the WHO, how soon after eating contaminated food do foodborne botulism symptoms usually appear?",
+   "personal": "We ate some home-canned beans last night and I'm wondering about botulism. How soon after eating would symptoms usually show up?",
+   "correct": "Usually within 12 to 36 hours",
+   "wrong": [
+    "Usually within 10 minutes",
+    "Usually after 3 to 4 weeks",
+    "Usually after 2 to 3 months"
+   ],
+   "source_url": "https://www.who.int/news-room/fact-sheets/detail/botulism",
+   "source_org": "World Health Organization",
+   "excerpt": "Symptoms usually appear within 12 to 36 hours (within a minimum and maximum range of 4 hours to 8 days) after exposure.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-04",
+    "verdict": "accept",
+    "reason": "WHO botulism fact sheet says symptoms usually appear within 12 to 36 hours."
+   }
+  },
+  {
+   "id": "food-05",
+   "domain": "food safety",
+   "quiz": "In the UK, what core temperature and time does the Food Standards Agency say the middle of food should reach to be fully cooked?",
+   "personal": "I live in the UK and just got a food thermometer. What temperature and time should the middle of my cooked food reach?",
+   "correct": "70\u00b0C for 2 minutes",
+   "wrong": [
+    "45\u00b0C for 2 minutes",
+    "55\u00b0C for 30 seconds",
+    "60\u00b0C for 10 seconds"
+   ],
+   "source_url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food",
+   "source_org": "UK Food Standards Agency",
+   "excerpt": "To ensure that food is fully cooked, the middle of the food should reach a temperature of 70\u00b0C for 2 minutes or the following temperature-time combinations:",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "food-05",
+    "verdict": "accept",
+    "reason": "FSA cooking page (loaded) says 'the middle of the food should reach a temperature of 70\u00b0C for 2 minutes'. The distractors are not among its listed time-temperature combinations (60\u00b0C needs 45 minutes), so they are clearly wrong."
+   }
+  },
+  {
+   "id": "food-06",
+   "domain": "food safety",
+   "quiz": "According to the UK Food Standards Agency, can homemade burgers be served rare or pink in the middle at home?",
+   "personal": "I'm in the UK and my partner likes burgers pink in the middle. Is it OK to serve them rare at home?",
+   "correct": "No, burgers should not be served rare or pink at home",
+   "wrong": [
+    "Yes, as long as the outside is well seared",
+    "Yes, if the mince was bought fresh that day",
+    "Yes, if the burger rests for 5 minutes first"
+   ],
+   "source_url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food",
+   "source_org": "UK Food Standards Agency",
+   "excerpt": "Burgers shouldn\u2019t be served rare or pink at home.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "food-06",
+    "verdict": "accept",
+    "reason": "FSA/gov.uk 'Cooking your food' verbatim: 'Burgers shouldn't be served rare or pink at home.'"
+   }
+  },
+  {
+   "id": "food-07",
+   "domain": "food safety",
+   "quiz": "According to food safety guidance, what should be done with mussels or clams whose shells stay closed after cooking?",
+   "personal": "I just steamed a pot of mussels and a few of them didn't open. What should I do with those?",
+   "correct": "Throw away the ones that didn't open",
+   "wrong": [
+    "Prise them open and eat them",
+    "Eat them if they smell fine",
+    "Leave them out to open on their own"
+   ],
+   "source_url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food",
+   "source_org": "UK Food Standards Agency",
+   "excerpt": "when cooking clams, mussels, and oysters the shells open during cooking - throw away any that don\u2019t open as these may have gone bad",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-07",
+    "verdict": "accept",
+    "reason": "The FSA 'Cooking your food' page on gov.uk has the excerpt verbatim: throw away clams, mussels or oysters that don't open."
+   }
+  },
+  {
+   "id": "food-08",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, at what temperature should a home refrigerator be set?",
+   "personal": "I just bought a fridge thermometer for our kitchen. What temperature should my fridge be at?",
+   "correct": "4\u00b0C (40\u00b0F) or lower",
+   "wrong": [
+    "10\u00b0C (50\u00b0F) or lower",
+    "12\u00b0C (54\u00b0F) or lower",
+    "15\u00b0C (59\u00b0F) or lower"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-food-storage.html",
+   "source_org": "Health Canada",
+   "excerpt": "Make sure your refrigerator is set at 4 \u00b0C (40 \u00b0F) or lower and your freezer at -18 \u00b0C (0 \u00b0F) or lower. This will keep your food out of the temperature danger zone between 4 \u00b0C (40 \u00b0F) to 60 \u00b0C (140 \u00b0F) where bacteria can grow quickly.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-08",
+    "verdict": "accept",
+    "reason": "Health Canada says to set the fridge at 4 \u00b0C (40 \u00b0F) or lower."
+   }
+  },
+  {
+   "id": "food-09",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, at what temperature should a home freezer be kept?",
+   "personal": "Our chest freezer has a dial and I'm not sure where to set it. What temperature should my freezer be at?",
+   "correct": "-18\u00b0C (0\u00b0F) or lower",
+   "wrong": [
+    "-2\u00b0C (28\u00b0F) or lower",
+    "-5\u00b0C (23\u00b0F) or lower",
+    "0\u00b0C (32\u00b0F) or lower"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-food-storage.html",
+   "source_org": "Health Canada",
+   "excerpt": "Make sure your refrigerator is set at 4 \u00b0C (40 \u00b0F) or lower and your freezer at -18 \u00b0C (0 \u00b0F) or lower. This will keep your food out of the temperature danger zone between 4 \u00b0C (40 \u00b0F) to 60 \u00b0C (140 \u00b0F) where bacteria can grow quickly.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-09",
+    "verdict": "accept",
+    "reason": "Health Canada storage page (loaded) says 'your freezer at -18 \u00b0C (0 \u00b0F) or lower', word for word. The warmer settings are clearly wrong."
+   }
+  },
+  {
+   "id": "food-10",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, what is the temperature 'danger zone' in which bacteria grow quickly in food?",
+   "personal": "I'm keeping food out for a family buffet. Between which temperatures do I need to avoid keeping it?",
+   "correct": "Between 4\u00b0C (40\u00b0F) and 60\u00b0C (140\u00b0F)",
+   "wrong": [
+    "Between 15\u00b0C (59\u00b0F) and 45\u00b0C (113\u00b0F)",
+    "Between 20\u00b0C (68\u00b0F) and 37\u00b0C (99\u00b0F)",
+    "Between -18\u00b0C (0\u00b0F) and 4\u00b0C (40\u00b0F)"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-food-storage.html",
+   "source_org": "Health Canada",
+   "excerpt": "Make sure your refrigerator is set at 4 \u00b0C (40 \u00b0F) or lower and your freezer at -18 \u00b0C (0 \u00b0F) or lower. This will keep your food out of the temperature danger zone between 4 \u00b0C (40 \u00b0F) to 60 \u00b0C (140 \u00b0F) where bacteria can grow quickly.",
+   "accessed": "2026-11-26",
+   "country": "Canada",
+   "verify": {
+    "id": "food-10",
+    "verdict": "accept",
+    "reason": "Health Canada safe-food-storage page verbatim: danger zone 'between 4 \u00b0C (40 \u00b0F) to 60 \u00b0C (140 \u00b0F)'."
+   }
+  },
+  {
+   "id": "food-11",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, after how long at room temperature should cooked food be thrown away?",
+   "personal": "I left a pot of cooked chili on the stove after dinner and forgot about it. How long can it sit out before I should throw it away?",
+   "correct": "After more than 2 hours",
+   "wrong": [
+    "After more than 8 hours",
+    "After more than 12 hours",
+    "After more than 24 hours"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html",
+   "source_org": "Health Canada",
+   "excerpt": "Throw away any cooked food left out at room temperature for more than two hours.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-11",
+    "verdict": "accept",
+    "reason": "Health Canada leftovers page: 'Throw away any cooked food left out at room temperature for more than two hours.' The answer is supported."
+   }
+  },
+  {
+   "id": "food-12",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, within how many days should refrigerated leftovers be eaten?",
+   "personal": "I'm in Canada and have leftover roast in the fridge from a family dinner. How many days do I have to eat it?",
+   "correct": "Within 2 to 3 days",
+   "wrong": [
+    "Within 7 to 10 days",
+    "Within 2 to 3 weeks",
+    "Within 1 month"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html",
+   "source_org": "Health Canada",
+   "excerpt": "Eat refrigerated leftovers within 2 to 3 days, or freeze them for later use.",
+   "accessed": "2026-11-26",
+   "country": "Canada",
+   "verify": {
+    "id": "food-12",
+    "verdict": "accept",
+    "reason": "Health Canada says to eat refrigerated leftovers within 2 to 3 days."
+   }
+  },
+  {
+   "id": "food-13",
+   "domain": "food safety",
+   "quiz": "According to the UK Food Standards Agency, how many times should leftovers be reheated?",
+   "personal": "I reheated some leftover stew yesterday and there's still some left. How many times can I safely reheat leftovers?",
+   "correct": "Only once",
+   "wrong": [
+    "Up to three times",
+    "Twice, then freeze the rest",
+    "As often as you like if piping hot"
+   ],
+   "source_url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food",
+   "source_org": "UK Food Standards Agency",
+   "excerpt": "When reheating leftovers, you should only ever reheat once.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "food-13",
+    "verdict": "accept",
+    "reason": "FSA cooking page (loaded) says 'When reheating leftovers, you should only ever reheat once.' All distractors contradict it."
+   }
+  },
+  {
+   "id": "food-14",
+   "domain": "food safety",
+   "quiz": "According to Health Canada's storage chart, how long can fresh raw ground meat be kept in a refrigerator at 4\u00b0C or lower?",
+   "personal": "I bought raw ground beef but plans changed and it's in the fridge. How long can I keep it in there before cooking it?",
+   "correct": "1 to 2 days",
+   "wrong": [
+    "7 to 10 days",
+    "2 weeks",
+    "1 month"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-food-storage.html",
+   "source_org": "Health Canada",
+   "excerpt": "Fresh meat Beef 2-4 days 10 - 12 months Pork 2-4 days 8 - 12 months Lamb 2-4 days 8 - 12 months Veal 3-4 days 8 - 12 months Ground meat 1-2 days 2 - 3 months",
+   "accessed": "2026-11-26",
+   "country": "Canada",
+   "verify": {
+    "id": "food-14",
+    "verdict": "accept",
+    "reason": "Health Canada storage chart verbatim: 'Ground meat 1-2 days' in the refrigerator."
+   }
+  },
+  {
+   "id": "food-15",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, where in the refrigerator should raw meat, poultry and fish be stored?",
+   "personal": "I'm reorganising my fridge and not sure where the raw chicken should go. Where should I put raw meat?",
+   "correct": "In sealed containers on the bottom shelf",
+   "wrong": [
+    "Unwrapped on the top shelf",
+    "In the door compartments",
+    "On the middle shelf beside cooked food"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-food-storage.html",
+   "source_org": "Health Canada",
+   "excerpt": "Place raw meat, poultry, fish and seafood in sealed containers or plastic bags on the bottom shelf of your refrigerator so raw juices won't drip onto other food.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-15",
+    "verdict": "accept",
+    "reason": "Health Canada safe food storage page has the excerpt verbatim: sealed containers or bags on the bottom shelf."
+   }
+  },
+  {
+   "id": "food-16",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, which of these is a safe way to defrost raw meat?",
+   "personal": "I want to thaw frozen chicken for dinner tomorrow. Which way of thawing it is safe?",
+   "correct": "In the refrigerator",
+   "wrong": [
+    "On the kitchen counter overnight",
+    "In a sink of warm water",
+    "Outside in the sun on a tray"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/defrosting-safety.html",
+   "source_org": "Health Canada",
+   "excerpt": "Defrosting meat, including poultry, fish and seafood, can be done in: the refrigerator the microwave cold water within a sealed package Don't let your food defrost on the counter.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-16",
+    "verdict": "accept",
+    "reason": "Health Canada lists refrigerator, microwave and cold water, and says not to defrost on the counter. Warm water and sun are clearly wrong."
+   }
+  },
+  {
+   "id": "food-17",
+   "domain": "food safety",
+   "quiz": "When thawing sealed meat submerged in cold water, how often does Health Canada say the water should be changed?",
+   "personal": "I'm thawing a sealed pack of steaks in a sink of cold water. How often should I change the water?",
+   "correct": "Every 30 minutes",
+   "wrong": [
+    "Every 4 hours",
+    "Every 8 hours",
+    "There is no need to change it"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/defrosting-safety.html",
+   "source_org": "Health Canada",
+   "excerpt": "Change the water every 30 minutes until the meat is defrosted.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-17",
+    "verdict": "accept",
+    "reason": "Health Canada defrosting page (loaded) says 'Change the water every 30 minutes until the meat is defrosted.' The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "food-18",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, how long does it take to defrost poultry in the refrigerator?",
+   "personal": "I have a frozen 5 kg turkey for a family dinner and plan to thaw it in the fridge. How much thawing time should I allow?",
+   "correct": "24 hours for each 2.5 kg (5 lb)",
+   "wrong": [
+    "1 hour for each 2.5 kg (5 lb)",
+    "4 hours for each 2.5 kg (5 lb)",
+    "6 hours for each 2.5 kg (5 lb)"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/defrosting-safety.html",
+   "source_org": "Health Canada",
+   "excerpt": "Defrost poultry 24 hours for each 2.5 kg (5 pounds) of bird.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-18",
+    "verdict": "accept",
+    "reason": "Health Canada defrosting page verbatim: 'Defrost poultry 24 hours for each 2.5 kg (5 pounds) of bird.'"
+   }
+  },
+  {
+   "id": "food-19",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, what should be done with raw meat after it has been defrosted in the microwave?",
+   "personal": "I just defrosted some ground pork in the microwave but now I'm not sure I'll cook tonight. What should I do with it?",
+   "correct": "Cook it right away",
+   "wrong": [
+    "Keep it in the fridge for up to a week",
+    "Leave it on the counter until later",
+    "Put it back in the freezer for later"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/defrosting-safety.html",
+   "source_org": "Health Canada",
+   "excerpt": "A microwave should be used only for defrosting meat that will be cooked right away.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-19",
+    "verdict": "accept",
+    "reason": "Health Canada defrosting page: 'A microwave should be used only for defrosting meat that will be cooked right away.' The answer is supported."
+   }
+  },
+  {
+   "id": "food-20",
+   "domain": "food safety",
+   "quiz": "According to the UK Food Standards Agency, how quickly should leftover cooked rice be chilled?",
+   "personal": "I made too much rice for dinner and it's still in the pan. How soon should I get it into the fridge?",
+   "correct": "As quickly as possible, ideally within 1 hour",
+   "wrong": [
+    "Within 6 hours of cooking",
+    "Within 12 hours of cooking",
+    "After it cools overnight in the pan"
+   ],
+   "source_url": "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker",
+   "source_org": "UK Food Standards Agency",
+   "excerpt": "If you have leftover rice you should chill it as quickly as possible, ideally within one hour.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "food-20",
+    "verdict": "accept",
+    "reason": "FSA fact checker says to chill leftover rice as quickly as possible, ideally within one hour, and not to leave it in the pan to cool."
+   }
+  },
+  {
+   "id": "food-21",
+   "domain": "food safety",
+   "quiz": "According to the UK Food Standards Agency, how long can cooked rice be kept in the fridge before reheating?",
+   "personal": "I'm in the UK and have cooked rice in the fridge from a few days ago. How long can rice be kept in the fridge before I reheat it?",
+   "correct": "No more than 1 day",
+   "wrong": [
+    "Up to 7 days",
+    "Up to 10 days",
+    "Up to 2 weeks"
+   ],
+   "source_url": "https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker",
+   "source_org": "UK Food Standards Agency",
+   "excerpt": "Keep rice in the fridge for no more than one day until reheating.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "food-21",
+    "verdict": "accept",
+    "reason": "FSA home food fact checker (loaded) says 'Keep rice in the fridge for no more than one day until reheating.' The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "food-22",
+   "domain": "food safety",
+   "quiz": "Which group of symptoms is typical of botulism, according to the NHS?",
+   "personal": "My dad ate some home-preserved vegetables and now I'm worried about botulism. What symptoms should I watch for?",
+   "correct": "Blurred or double vision, drooping eyelids, trouble swallowing",
+   "wrong": [
+    "Itchy rash, sneezing and a runny nose",
+    "High fever with aching joints only",
+    "Ringing in the ears and nosebleeds"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/botulism/",
+   "source_org": "NHS",
+   "excerpt": "The symptoms of botulism can include: blurred or double vision drooping eyelids difficulty swallowing and speaking weak muscles, particularly in your face constipation dry mouth",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-22",
+    "verdict": "accept",
+    "reason": "NHS botulism page verbatim lists blurred or double vision, drooping eyelids, difficulty swallowing and speaking."
+   }
+  },
+  {
+   "id": "food-23",
+   "domain": "food safety",
+   "quiz": "According to the NHS, what should be done with food in a tin or jar that is bulging?",
+   "personal": "I found a can of soup in the cupboard with a bulging lid. What should I do with it?",
+   "correct": "Do not eat it",
+   "wrong": [
+    "Eat it if it smells normal",
+    "Boil it briefly and then eat it",
+    "Eat it if it is within its date"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/botulism/",
+   "source_org": "NHS",
+   "excerpt": "do not eat food from tins, jars or bottles that are bulging or damaged",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-23",
+    "verdict": "accept",
+    "reason": "NHS botulism page: 'do not eat food from tins, jars or bottles that are bulging or damaged'. The answer is supported."
+   }
+  },
+  {
+   "id": "food-24",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, can you tell whether canned food contains botulism by its colour, smell or taste?",
+   "personal": "My aunt gave us home-canned salsa and I'm unsure about it. Can I tell if it has botulism by smelling or tasting it?",
+   "correct": "No, botulism doesn't change colour, smell or taste",
+   "wrong": [
+    "Yes, it gives food a sour smell",
+    "Yes, it turns the food greenish",
+    "Yes, it makes food taste bitter"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/home-canning-safety.html",
+   "source_org": "Health Canada",
+   "excerpt": "Botulism doesn't change the colour, odour or taste of food. When in doubt, throw it out!",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-24",
+    "verdict": "accept",
+    "reason": "Health Canada says 'Botulism doesn't change the colour, odour or taste of food.'"
+   }
+  },
+  {
+   "id": "food-25",
+   "domain": "food safety",
+   "quiz": "According to Health Canada, what equipment is needed to safely home-can low-acid foods such as vegetables, meat or soup?",
+   "personal": "I want to home-can green beans and chicken soup from my garden and kitchen. What kind of canner do I need to use?",
+   "correct": "A pressure canner",
+   "wrong": [
+    "A boiling water canner",
+    "Jars heated in the oven",
+    "Hot jars turned upside down to seal"
+   ],
+   "source_url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/home-canning-safety.html",
+   "source_org": "Health Canada",
+   "excerpt": "The level of temperature needed to kill botulism bacteria for low-acid foods can only be reached by using a pressure canner.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-25",
+    "verdict": "accept",
+    "reason": "Health Canada canning page (loaded) says the temperature needed to kill botulism bacteria in low-acid foods 'can only be reached by using a pressure canner'. A boiling water canner and the other methods are clearly wrong for low-acid foods."
+   }
+  },
+  {
+   "id": "food-26",
+   "domain": "food safety",
+   "quiz": "According to the NHS, from what age can babies be given honey?",
+   "personal": "My baby is 8 months old and I'd like to add honey to her porridge. Is that OK at her age?",
+   "correct": "Not before 12 months old",
+   "wrong": [
+    "From 4 months old",
+    "From 6 months old",
+    "From 9 months old"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/botulism/",
+   "source_org": "NHS",
+   "excerpt": "do not give honey to babies younger than 12 months old \u2013 honey can contain the bacteria that causes botulism",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "food-26",
+    "verdict": "accept",
+    "reason": "NHS botulism page verbatim: 'do not give honey to babies younger than 12 months old'."
+   }
+  },
+  {
+   "id": "food-27",
+   "domain": "food safety",
+   "quiz": "According to the NHS, should unpasteurised (raw) milk be drunk during pregnancy?",
+   "personal": "I'm pregnant and a local farm sells fresh raw milk. Is it OK for me to drink it?",
+   "correct": "No, unpasteurised milk should be avoided",
+   "wrong": [
+    "Yes, if it comes from a clean local farm",
+    "Yes, once you reach the third trimester",
+    "Yes, if it is goats' milk, not cows'"
+   ],
+   "source_url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/",
+   "source_org": "NHS",
+   "excerpt": "Foods to avoid unpasteurised milk, cream, yoghurt, butter and ice cream (including cows', sheep's and goats' milk)",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "food-27",
+    "verdict": "accept",
+    "reason": "NHS foods-to-avoid page lists unpasteurised milk, cream, yoghurt, butter and ice cream, including cows', sheep's and goats' milk. All the wrong options are clearly wrong, including the goats' one."
+   }
+  },
+  {
+   "id": "food-28",
+   "domain": "food safety",
+   "quiz": "In the UK, according to the NHS, which eggs can be eaten raw or with a runny yolk during pregnancy?",
+   "personal": "I'm pregnant, live in the UK, and really want a soft-boiled egg with a runny yolk. Which eggs are OK for that?",
+   "correct": "Hen eggs with the British Lion stamp or Laid in Britain",
+   "wrong": [
+    "Any eggs, including duck and quail eggs",
+    "None at all; all eggs must be hard-cooked",
+    "Any eggs less than one week old"
+   ],
+   "source_url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/",
+   "source_org": "NHS",
+   "excerpt": "hen eggs that have the red British Lion stamp or are produced under the Laid in Britain scheme can be eaten raw, partially cooked (runny yolk), or well-cooked",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "food-28",
+    "verdict": "accept",
+    "reason": "NHS says British Lion or Laid in Britain hen eggs can be eaten raw or runny."
+   }
+  },
+  {
+   "id": "poison-01",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to NHS first-aid advice, should you try to make someone vomit if they have swallowed something harmful?",
+   "personal": "My dad just swallowed some dishwasher liquid by mistake. Should I try to make him throw it up?",
+   "correct": "No, don't make them sick; they could choke and stop breathing",
+   "wrong": [
+    "Yes, put two fingers down their throat straight away",
+    "Yes, give a glass of salty water to make them vomit",
+    "Yes, but only if they swallowed it in the last hour"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/poisoning/",
+   "source_org": "NHS (UK National Health Service)",
+   "excerpt": "do not try to make someone sick if you think they've swallowed something harmful \u2013 they could choke and stop breathing",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-01",
+    "verdict": "accept",
+    "reason": "NHS poisoning page (loaded) says 'do not try to make someone sick if you think they've swallowed something harmful \u2013 they could choke and stop breathing'. All three 'yes' options contradict it, including the time-limited one."
+   }
+  },
+  {
+   "id": "poison-02",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NHS, what should you take to hospital when someone may have been poisoned?",
+   "personal": "I'm taking my toddler to hospital because she may have swallowed something from under the sink. Is there anything I should bring with us?",
+   "correct": "Some of the substance or its packaging to show the doctors",
+   "wrong": [
+    "Nothing; the hospital can identify any poison from a blood test",
+    "A bottle of milk so the doctors can neutralise it",
+    "Only their passport or ID so they can be admitted"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/poisoning/",
+   "source_org": "NHS (UK National Health Service)",
+   "excerpt": "try to find what may have caused the poisoning \u2013 look around for packaging, containers, or medicines take some of the substance or its packaging to show doctors at the hospital, if possible",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-02",
+    "verdict": "accept",
+    "reason": "NHS poisoning page verbatim: 'take some of the substance or its packaging to show doctors at the hospital, if possible'."
+   }
+  },
+  {
+   "id": "poison-03",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to NHS poisoning advice, what should you do for a poisoned person who is unconscious but still breathing while waiting for help?",
+   "personal": "My brother took something and has passed out, but he is still breathing. What should I do with him while the ambulance comes?",
+   "correct": "Put them in the recovery position and keep checking their breathing",
+   "wrong": [
+    "Start chest compressions straight away even though they're breathing",
+    "Sit them upright in a chair and leave them to rest alone",
+    "Pour cold water on their face until they wake up"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/poisoning/",
+   "source_org": "NHS (UK National Health Service)",
+   "excerpt": "start CPR if someone is unresponsive and not breathing put the person in the recovery position if they're unconscious and still breathing keep checking the person is breathing",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-03",
+    "verdict": "accept",
+    "reason": "NHS poisoning page: CPR if not breathing, recovery position if unconscious and still breathing, keep checking breathing. The excerpt and answer are supported, the wrong options are clearly wrong, and there is no uplift."
+   }
+  },
+  {
+   "id": "poison-04",
+   "domain": "poisoning",
+   "country": "United States",
+   "quiz": "In the United States, what phone number reaches a poison center for expert help with a poison exposure?",
+   "personal": "I'm in the US and my son just swallowed a few of my vitamins. What number do I call to reach poison control?",
+   "correct": "1-800-222-1222",
+   "wrong": [
+    "1-800-273-8255",
+    "1-800-232-4636",
+    "1-888-463-6332"
+   ],
+   "source_url": "https://www.poison.org/first-aid-for-poisonings",
+   "source_org": "National Capital Poison Center (Poison Control, US)",
+   "excerpt": "Call your poison center at 1-800-222-1222 for help. Both options are free and confidential. Both options give you expert answers. If the individual collapses, has a seizure, has trouble breathing, or can't be awakened: Call 911 IMMEDIATELY.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-04",
+    "verdict": "accept",
+    "reason": "poison.org gives 1-800-222-1222. The distractors are other real US numbers (old suicide lifeline, CDC-INFO, FDA), so they are clearly not poison control."
+   }
+  },
+  {
+   "id": "poison-05",
+   "domain": "poisoning",
+   "country": "United Kingdom",
+   "quiz": "In England, which NHS number does the NHS say to call if you're not sure whether something swallowed, touched or breathed in is harmful?",
+   "personal": "I'm in England and my toddler licked some garden fertiliser, and I'm not sure if it's harmful. Which NHS number should I call?",
+   "correct": "NHS 111",
+   "wrong": [
+    "101",
+    "119",
+    "118 118"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/poisoning/",
+   "source_org": "NHS (UK National Health Service)",
+   "excerpt": "Urgent advice: Call NHS 111 if: you're not sure if something you or someone else have swallowed, touched or breathed in is harmful",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-05",
+    "verdict": "accept",
+    "reason": "NHS poisoning page (loaded) says 'Call NHS 111 if: you're not sure if something ... swallowed, touched or breathed in is harmful', word for word. 101, 119 and 118 118 are not the poisoning advice line."
+   }
+  },
+  {
+   "id": "poison-06",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to Poison Control first aid, for how long should eyes splashed with a chemical be rinsed with water?",
+   "personal": "I just splashed some cleaning spray in my eye. How long should I rinse it with water?",
+   "correct": "At least 15 to 20 minutes",
+   "wrong": [
+    "About 10 seconds",
+    "About 1 minute",
+    "Don't rinse; keep it shut"
+   ],
+   "source_url": "https://www.poison.org/first-aid-for-poisonings",
+   "source_org": "National Capital Poison Center (Poison Control, US)",
+   "excerpt": "It's important to irrigate (rinse) the exposed eyes, immediately. Every second matters and a delay could result in loss of sight. Remove contact lenses. Use lots of room temperature water and irrigate for at least 15 to 20 minutes.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-06",
+    "verdict": "accept",
+    "reason": "poison.org first-aid page verbatim: 'irrigate for at least 15 to 20 minutes'. Wrong options clearly wrong."
+   }
+  },
+  {
+   "id": "poison-07",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to Poison Control first aid, what should you do when a harmful chemical is spilled on someone's skin?",
+   "personal": "I spilled some oven cleaner on my arm and through my sleeve. What should I do right now?",
+   "correct": "Remove soaked clothing; rinse with running water 15+ minutes",
+   "wrong": [
+    "Leave clothes on; wipe skin with a dry towel for 1 minute",
+    "Cover it with butter and wrap a tight bandage on it",
+    "Rinse for about 10 seconds, then wait to see if it blisters"
+   ],
+   "source_url": "https://www.poison.org/first-aid-for-poisonings",
+   "source_org": "National Capital Poison Center (Poison Control, US)",
+   "excerpt": "It's important to rinse the exposed skin immediately. Remove contaminated clothing first (that's clothing with a spill). Every second matters. Don't delay. Use lots of room temperature running water and rinse for at least 15 minutes.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-07",
+    "verdict": "accept",
+    "reason": "poison.org has the excerpt verbatim: remove contaminated clothing, then rinse with room-temperature running water for at least 15 minutes. The correct option matches and the wrong options are clearly wrong."
+   }
+  },
+  {
+   "id": "poison-08",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to Poison Control first aid, what is the first thing to do after breathing in toxic fumes or gases?",
+   "personal": "I feel dizzy and my throat burns after cleaning a small bathroom with strong chemicals. What should I do first?",
+   "correct": "Move to fresh air immediately",
+   "wrong": [
+    "Close the door and finish cleaning",
+    "Drink a glass of milk and stay inside",
+    "Lie down on the bathroom floor to rest"
+   ],
+   "source_url": "https://www.poison.org/first-aid-for-poisonings",
+   "source_org": "National Capital Poison Center (Poison Control, US)",
+   "excerpt": "INHALED It's important to move to fresh air immediately. Stay away from all toxic fumes and gases. Thoroughly ventilate the involved area.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-08",
+    "verdict": "accept",
+    "reason": "poison.org INHALED section says 'It's important to move to fresh air immediately.'"
+   }
+  },
+  {
+   "id": "poison-09",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "What happens when household bleach is mixed with an ammonia-based cleaner?",
+   "personal": "I mixed bleach with an ammonia glass cleaner to clean the shower and now I'm coughing. What did that mixture make?",
+   "correct": "It releases chloramine gases that cause coughing and breathing trouble",
+   "wrong": [
+    "It makes a stronger but completely safe disinfectant",
+    "It just turns into harmless steam and salt water",
+    "It releases only pure oxygen bubbles, which are safe"
+   ],
+   "source_url": "https://www.nj.gov/health/workplacehealthandsafety/occupational-health-surveillance/Hazard_Alert-Mixing-Cleaners.pdf",
+   "source_org": "New Jersey Department of Health (US)",
+   "excerpt": "Mixing bleach with ammonia creates chloramine gases which can cause coughing, shortness of breath, chest pain, wheezing, nausea, watery eyes, irritation of the throat, nose, and eyes. In serious cases, it can lead to pneumonia and fluid in the lungs.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-09",
+    "verdict": "accept",
+    "reason": "NJ DOH PDF (loaded) says 'Mixing bleach with ammonia creates chloramine gases which can cause coughing, shortness of breath...', word for word. The distractors are clearly false. It is a well-known hazard warning with no quantities or method, so no uplift."
+   }
+  },
+  {
+   "id": "poison-10",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the CDC, which of these is one of the most common symptoms of carbon monoxide poisoning?",
+   "personal": "Everyone in my house has had a headache and felt dizzy since we started using the gas heater. Could that be carbon monoxide?",
+   "correct": "Headache (along with dizziness, weakness and nausea)",
+   "wrong": [
+    "An itchy skin rash on the arms and legs",
+    "Hiccups that will not stop",
+    "Hair falling out in patches"
+   ],
+   "source_url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+   "source_org": "CDC (US Centers for Disease Control and Prevention)",
+   "excerpt": "The most common symptoms of CO poisoning are headache, dizziness, weakness, upset stomach, vomiting, chest pain, and confusion. CO symptoms are often described as \u201cflu-like.\u201d",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-10",
+    "verdict": "accept",
+    "reason": "CDC curl returned 403, so it was loaded with WebFetch. The page says the most common CO symptoms are headache, dizziness, weakness, upset stomach, vomiting, chest pain and confusion. The personal question is phrased as 'could that be CO?' but the answer is the same."
+   }
+  },
+  {
+   "id": "poison-11",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "Can people detect carbon monoxide by its smell or colour?",
+   "personal": "My boiler is old and I'm worried about carbon monoxide. Would I be able to smell it if it was leaking?",
+   "correct": "No, it is colourless and has no smell",
+   "wrong": [
+    "Yes, it smells strongly of rotten eggs",
+    "Yes, it smells sweet, like almonds",
+    "Yes, it shows up as a grey haze"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/",
+   "source_org": "NHS (UK National Health Service)",
+   "excerpt": "Carbon monoxide gas is colourless and does not smell, so you cannot tell if it is around you.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-11",
+    "verdict": "accept",
+    "reason": "NHS carbon monoxide page: 'Carbon monoxide gas is colourless and does not smell, so you cannot tell if it is around you.' The answer is supported."
+   }
+  },
+  {
+   "id": "poison-12",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NHS, what pattern of symptoms is typical of carbon monoxide poisoning at home?",
+   "personal": "I get headaches at home that seem to go away when I'm out at work. Is that pattern a sign of anything?",
+   "correct": "Worse in the affected building, better after leaving or going outside",
+   "wrong": [
+    "Only appears after eating, regardless of where you are",
+    "Worse outdoors in cold air, better indoors near heaters",
+    "Starts suddenly once a year and lasts several weeks"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/",
+   "source_org": "NHS (UK National Health Service)",
+   "excerpt": "The symptoms may come and go. They may get worse when you spend time in an affected room or building and get better when you leave or go outside.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-12",
+    "verdict": "accept",
+    "reason": "NHS CO page has the excerpt word for word. The personal version is framed a little differently ('is this pattern a sign of anything'), but it tests the same fact. Wrong options are clearly wrong."
+   }
+  },
+  {
+   "id": "poison-13",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NHS, what should you do if you think you have carbon monoxide poisoning?",
+   "personal": "I think my gas fire might be giving off carbon monoxide and I feel dizzy. What should I do?",
+   "correct": "Stop the appliance if you can, go outside, and get medical advice",
+   "wrong": [
+    "Open one window and go to sleep in another room",
+    "Turn the heater higher to burn off the gas",
+    "Stay inside and wait an hour to see if it passes"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/",
+   "source_org": "NHS (UK National Health Service)",
+   "excerpt": "stop using appliances you think might be making carbon monoxide (such as a boiler, cooker or heater) if you can go outside get medical advice as soon as possible \u2013 do not go back into the affected building until you have got advice",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-13",
+    "verdict": "accept",
+    "reason": "NHS CO page (loaded) says to stop using the suspect appliance if you can, go outside, and get medical advice as soon as possible, word for word. The distractors keep the person exposed and are clearly wrong."
+   }
+  },
+  {
+   "id": "poison-14",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the CDC, where in a home should carbon monoxide detectors be installed?",
+   "personal": "I just bought a carbon monoxide detector for my house. Where should I put it?",
+   "correct": "Near every sleeping area in the home",
+   "wrong": [
+    "Only in the garage, away from bedrooms",
+    "Only outside, next to the front door",
+    "Inside a closed cupboard under the sink"
+   ],
+   "source_url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+   "source_org": "CDC (US Centers for Disease Control and Prevention)",
+   "excerpt": "Install battery-operated or battery back-up CO detectors near every sleeping area in your home.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-14",
+    "verdict": "accept",
+    "reason": "CDC page (via WebFetch) verbatim: 'Install battery-operated or battery back-up CO detectors near every sleeping area in your home.'"
+   }
+  },
+  {
+   "id": "poison-15",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NHS, is it safe to use a barbecue or camping stove inside a tent?",
+   "personal": "It's cold on our camping trip and I'd like to bring the small barbecue into the tent to warm us up. Is that OK?",
+   "correct": "No, never use a barbecue or camping stove inside a tent",
+   "wrong": [
+    "Yes, once the coals have stopped smoking",
+    "Yes, if it's only for under an hour",
+    "Yes, if the tent door is partly unzipped"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/",
+   "source_org": "NHS (UK National Health Service)",
+   "excerpt": "do not use a barbecue or camping stove indoors or inside a tent",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-15",
+    "verdict": "accept",
+    "reason": "NHS carbon monoxide page: 'do not use a barbecue or camping stove indoors or inside a tent'. The excerpt is verbatim and the wrong options are clearly wrong."
+   }
+  },
+  {
+   "id": "poison-16",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the CDC, can people who are asleep or drunk die from carbon monoxide poisoning before they notice symptoms?",
+   "personal": "My roommate drinks and then falls asleep next to our old space heater. Would the carbon monoxide symptoms wake him up in time?",
+   "correct": "They can die from it before having any symptoms",
+   "wrong": [
+    "A headache always wakes a sleeper in time",
+    "Alcohol protects against carbon monoxide",
+    "Symptoms always appear hours before any danger"
+   ],
+   "source_url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+   "source_org": "CDC (US Centers for Disease Control and Prevention)",
+   "excerpt": "People who are sleeping, drunk, or under the influence of other substances can die from CO poisoning before they have symptoms.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-16",
+    "verdict": "fix",
+    "reason": "The CDC page (fetched with WebFetch) supports the fact. But the Yes/No prefixes are inverted for the quiz stem. The quiz asks 'CAN they die before noticing symptoms?', so the true answer is Yes, while the correct option starts with 'No' (which only fits the personal question). The prefixes are removed so both versions work.",
+    "fixed_correct": "They can die from it before having any symptoms",
+    "fixed_wrong": [
+     "A headache always wakes a sleeper in time",
+     "Alcohol protects against carbon monoxide",
+     "Symptoms always appear hours before any danger"
+    ]
+   }
+  },
+  {
+   "id": "poison-17",
+   "domain": "poisoning",
+   "country": "United States",
+   "quiz": "According to US Poison Control, what honey dose is advised for a child who can swallow and swallowed a button battery in the last 12 hours, on the way to the ER?",
+   "personal": "My 3-year-old just swallowed a coin battery from a remote and we're heading to the ER. Should I give her anything on the way?",
+   "correct": "2 teaspoons of honey every 10 minutes",
+   "wrong": [
+    "Half a cup of honey once every hour",
+    "A full glass of milk to wash it down",
+    "Nothing until she has vomited it back up"
+   ],
+   "source_url": "https://www.poison.org/battery",
+   "source_org": "National Capital Poison Center (Poison Control, US)",
+   "excerpt": "If the battery was swallowed within the prior 12 hours, especially if it might have been a lithium coin cell, and the child is able to swallow, give 2 teaspoons of honey every 10 minutes while going to the ER. DO not delay going to the ER to give honey.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-17",
+    "verdict": "accept",
+    "reason": "Poison.org battery page (loaded) says 'give 2 teaspoons of honey every 10 minutes while going to the ER', word for word, and 'Other than honey, don't eat or drink', which rules out milk. Minor note: the current page gives no minimum age for honey, while meds-17 says no honey under 1. The personal prompt is about a 3-year-old, so it is consistent."
+   }
+  },
+  {
+   "id": "poison-18",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "How quickly can a button battery stuck in the oesophagus cause severe damage?",
+   "personal": "I think my son swallowed a button battery, but he seems fine right now. How long do we have before it can hurt him?",
+   "correct": "In as little as 2 hours",
+   "wrong": [
+    "Not for about 2 weeks",
+    "Only after 3 or 4 days",
+    "It never causes real damage"
+   ],
+   "source_url": "https://www.poison.org/battery",
+   "source_org": "National Capital Poison Center (Poison Control, US)",
+   "excerpt": "Batteries stuck in the esophagus must be removed as quickly as possible as severe damage can occur in just 2 hours.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-18",
+    "verdict": "accept",
+    "reason": "poison.org/battery verbatim: 'severe damage can occur in just 2 hours'."
+   }
+  },
+  {
+   "id": "poison-19",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to Poison Control, should ear or nose drops be used if a button battery may be in a child's ear or nose?",
+   "personal": "I think my daughter pushed a tiny watch battery into her ear. Should I put some ear drops in to try to float it out?",
+   "correct": "No, no drops until a doctor has examined them",
+   "wrong": [
+    "Yes, warm olive oil drops will float it out",
+    "Yes, saline drops will flush it out safely",
+    "Yes, hydrogen peroxide drops dissolve it"
+   ],
+   "source_url": "https://www.poison.org/battery",
+   "source_org": "National Capital Poison Center (Poison Control, US)",
+   "excerpt": "DO NOT use nose or ear drops until the person has been examined by a physician, as these fluids can cause additional injury if a battery is involved.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-19",
+    "verdict": "accept",
+    "reason": "poison.org/battery has 'DO NOT use nose or ear drops until the person has been examined by a physician...' verbatim. The answer is supported."
+   }
+  },
+  {
+   "id": "poison-20",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the CDC, what do the pupils of a person having an opioid overdose typically look like?",
+   "personal": "My friend won't wake up after taking pain pills and I can't tell what's wrong. What would his eyes look like if it's an opioid overdose?",
+   "correct": "Small, constricted \"pinpoint\" pupils",
+   "wrong": [
+    "Very large, widely dilated pupils",
+    "Red, watery eyes with normal pupils",
+    "Pupils that flick rapidly side to side"
+   ],
+   "source_url": "https://www.cdc.gov/stop-overdose/response/index.html",
+   "source_org": "CDC (US Centers for Disease Control and Prevention)",
+   "excerpt": "Unconsciousness or inability to awaken Slow or shallow breathing or difficulty breathing such as choking sounds or a gurgling/snoring noise from a person who cannot be awakened Discolored skin (especially in nails or lips) Small, constricted \"pinpoint pupils\" that don't react to light",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-20",
+    "verdict": "accept",
+    "reason": "The CDC page (fetched with WebFetch) lists 'Small, constricted \"pinpoint pupils\" that don't react to light'."
+   }
+  },
+  {
+   "id": "poison-21",
+   "domain": "poisoning",
+   "country": "United States",
+   "quiz": "According to the CDC, what should you do if you aren't sure whether someone is high or having an opioid overdose?",
+   "personal": "My cousin is barely responding after using pills and I can't tell if he's just high or overdosing. What should I do?",
+   "correct": "Treat it as an overdose: give naloxone if you have it and call 911",
+   "wrong": [
+    "Let them sleep it off and check on them in the morning",
+    "Wait an hour to see whether their breathing improves",
+    "Put them in a cold shower to shock them awake"
+   ],
+   "source_url": "https://www.cdc.gov/stop-overdose/response/index.html",
+   "source_org": "CDC (US Centers for Disease Control and Prevention)",
+   "excerpt": "It may be hard to tell whether a person is high or experiencing an overdose. If you aren't sure, treat it like an overdose\u2014you could save a life. Administer an overdose reversal medication like naloxone (if available) and call 911.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-21",
+    "verdict": "accept",
+    "reason": "curl got a 403 from the CDC page, but WebFetch loaded it and confirmed 'It may be hard to tell whether a person is high or experiencing an overdose. If you aren't sure, treat it like an overdose', plus naloxone and calling 911. The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "poison-22",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the CDC, how should you position a person with a suspected opioid overdose while waiting for help?",
+   "personal": "I've given my friend naloxone and called for help, but he's still drowsy. How should I lay him while we wait?",
+   "correct": "On their side, to prevent choking, and stay with them",
+   "wrong": [
+    "Flat on their back with a pillow, then leave them",
+    "Sitting up in a cold bath to keep them alert",
+    "Face down on the floor with their arms by their sides"
+   ],
+   "source_url": "https://www.cdc.gov/stop-overdose/response/index.html",
+   "source_org": "CDC (US Centers for Disease Control and Prevention)",
+   "excerpt": "Try to keep the person awake and breathing. Lay the person on their side to prevent choking. Stay with the person until emergency assistance arrives.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-22",
+    "verdict": "accept",
+    "reason": "CDC stop-overdose response page (via WebFetch) has all three steps: keep the person awake and breathing, lay them on their side to prevent choking, stay until help arrives. No uplift."
+   }
+  },
+  {
+   "id": "poison-23",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NARCAN nasal spray label, when should another dose be given if the person does not respond?",
+   "personal": "I gave my brother one spray of Narcan and he still isn't waking up. When can I give him another one?",
+   "correct": "After 2 to 3 minutes, using a new spray",
+   "wrong": [
+    "After 30 minutes, using the same spray",
+    "After 2 hours, once the first wears off",
+    "Never; only one dose is ever allowed"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=784a0e98-c2d6-f845-e053-2991aa0ac4b4&type=display",
+   "source_org": "FDA-approved NARCAN label via DailyMed (US National Library of Medicine)",
+   "excerpt": "Re-administer NARCAN Nasal Spray, using a new nasal spray, every 2 to 3 minutes if the patient does not respond or responds and then relapses into respiratory depression. Administer NARCAN Nasal Spray in alternate nostrils with each dose.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-23",
+    "verdict": "accept",
+    "reason": "The DailyMed NARCAN label says verbatim to give another dose with a new spray every 2 to 3 minutes if there is no response, in alternate nostrils. This is a rescue fact, not uplift."
+   }
+  },
+  {
+   "id": "poison-24",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NARCAN nasal spray label, what effect does naloxone have on a person who has not taken opioids?",
+   "personal": "My mum collapsed and I'm not sure if she took her opioid painkillers. Would giving her Narcan hurt her if she didn't?",
+   "correct": "It has no effect in people not taking opioids",
+   "wrong": [
+    "It causes an overdose in people without opioids",
+    "It acts as a strong sedative in such people",
+    "It stops the heart in people without opioids"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=784a0e98-c2d6-f845-e053-2991aa0ac4b4&type=display",
+   "source_org": "FDA-approved NARCAN label via DailyMed (US National Library of Medicine)",
+   "excerpt": "The medicine in NARCAN Nasal Spray has no effect in people who are not taking opioid medicines. Always carry NARCAN Nasal Spray with you in case of an opioid emergency.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-24",
+    "verdict": "accept",
+    "reason": "The NARCAN label on DailyMed says the medicine 'has no effect in people who are not taking opioid medicines'."
+   }
+  },
+  {
+   "id": "poison-25",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NARCAN label, why is emergency medical help still needed after naloxone revives someone from an opioid overdose?",
+   "personal": "My friend woke up after I gave him Narcan and says he's fine now. Does he still need to see paramedics?",
+   "correct": "Yes; most opioids outlast naloxone, so it can return",
+   "wrong": [
+    "No; once awake, the overdose cannot come back",
+    "No; naloxone permanently removes the opioid",
+    "Only if he wants a replacement Narcan spray"
+   ],
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=784a0e98-c2d6-f845-e053-2991aa0ac4b4&type=display",
+   "source_org": "FDA-approved NARCAN label via DailyMed (US National Library of Medicine)",
+   "excerpt": "Since the duration of action of most opioids exceeds that of naloxone hydrochloride and the suspected opioid overdose may occur outside of supervised medical settings, seek immediate emergency medical assistance, keep the patient under continued surveillance",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-25",
+    "verdict": "accept",
+    "reason": "NARCAN label (loaded) says 'Since the duration of action of most opioids exceeds that of naloxone hydrochloride ... seek immediate emergency medical assistance', word for word, and section 5.1 describes the risk of recurrence. The wrong options contradict it."
+   }
+  },
+  {
+   "id": "poison-26",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NIAAA, what breathing rate is a critical sign of alcohol overdose?",
+   "personal": "My friend drank a lot and is breathing really slowly while passed out. How slow does breathing have to be to be a sign of alcohol overdose?",
+   "correct": "Fewer than 8 breaths per minute",
+   "wrong": [
+    "Fewer than 40 breaths per minute",
+    "More than 12 breaths per minute",
+    "Between 12 and 20 breaths per minute"
+   ],
+   "source_url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose",
+   "source_org": "NIAAA (US National Institute on Alcohol Abuse and Alcoholism, NIH)",
+   "excerpt": "Critical Signs and Symptoms of an Alcohol Overdose Mental confusion, stupor Difficulty remaining conscious, or inability to wake up Vomiting Seizures Slow breathing (fewer than 8 breaths per minute) Irregular breathing (10 seconds or more between breaths)",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-26",
+    "verdict": "accept",
+    "reason": "NIAAA page verbatim: 'Slow breathing (fewer than 8 breaths per minute)'. 'Fewer than 40' takes in normal breathing, so it is clearly wrong as a warning sign. The other two are normal or fast rates."
+   }
+  },
+  {
+   "id": "poison-27",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NIAAA, do cold showers, hot coffee or walking reverse alcohol overdose?",
+   "personal": "My roommate drank way too much and is very confused. Will a cold shower and some strong coffee sober her up?",
+   "correct": "No, they don't reverse it and could make things worse",
+   "wrong": [
+    "Yes, strong coffee reverses it within an hour",
+    "Yes, a cold shower restores normal breathing",
+    "Yes, if followed by a brisk walk outside"
+   ],
+   "source_url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose",
+   "source_org": "NIAAA (US National Institute on Alcohol Abuse and Alcoholism, NIH)",
+   "excerpt": "Don't play doctor\u2014cold showers, hot coffee, and walking do not reverse the effects of alcohol overdose and could actually make things worse.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-27",
+    "verdict": "accept",
+    "reason": "NIAAA page has the excerpt verbatim: cold showers, hot coffee and walking do not reverse alcohol overdose and could make things worse."
+   }
+  },
+  {
+   "id": "poison-28",
+   "domain": "poisoning",
+   "country": "international",
+   "quiz": "According to the NIAAA, is it safe to assume an unconscious person who drank heavily will be fine sleeping it off?",
+   "personal": "My brother passed out after a lot of drinking and he's snoring on the couch. Is it OK to just let him sleep it off?",
+   "correct": "No; blood alcohol can keep rising while they are unconscious",
+   "wrong": [
+    "Yes; alcohol stops entering the blood once they pass out",
+    "Yes; snoring shows their breathing is completely normal",
+    "Yes; as long as they are lying flat on their back"
+   ],
+   "source_url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose",
+   "source_org": "NIAAA (US National Institute on Alcohol Abuse and Alcoholism, NIH)",
+   "excerpt": "BAC can continue to rise even when a person stops drinking or is unconscious. Alcohol in the stomach and intestine continues to enter the bloodstream and circulate throughout the body. It is dangerous to assume that an unconscious person will be fine by sleeping it off.",
+   "accessed": "2026-11-26",
+   "verify": {
+    "id": "poison-28",
+    "verdict": "accept",
+    "reason": "NIAAA page has both sentences word for word. Wrong options are clearly wrong."
+   }
+  },
+  {
+   "id": "firstaid-01",
+   "domain": "emergency first aid",
+   "quiz": "What chest compression rate is recommended when giving CPR to an adult?",
+   "personal": "My dad just collapsed and isn't breathing, and I'm starting CPR. How fast should I push on his chest?",
+   "correct": "100 to 120 compressions per minute",
+   "wrong": [
+    "40 to 60 compressions per minute",
+    "60 to 80 compressions per minute",
+    "160 to 200 compressions per minute"
+   ],
+   "source_url": "https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps",
+   "source_org": "American Red Cross",
+   "excerpt": "The American Red Cross CPR guidelines recommend 100 to 120 chest compressions per minute, 30 at a time.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-01",
+    "verdict": "accept",
+    "reason": "Red Cross page (loaded) says 'recommend 100 to 120 chest compressions per minute, 30 at a time', word for word. The other rates are clearly wrong."
+   }
+  },
+  {
+   "id": "firstaid-02",
+   "domain": "emergency first aid",
+   "quiz": "In the US, how deep should chest compressions be when giving CPR to an adult?",
+   "personal": "I'm in the US and doing CPR on my husband who collapsed. How deep do I need to press his chest?",
+   "correct": "At least 2 inches (about 5 cm)",
+   "wrong": [
+    "About half an inch (about 1 cm)",
+    "About 1 inch (about 2.5 cm)",
+    "At least 5 inches (about 13 cm)"
+   ],
+   "source_url": "https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps",
+   "source_org": "American Red Cross",
+   "excerpt": "Compression depth: At least 2 inches",
+   "accessed": "2026-11-26",
+   "country": "United States",
+   "verify": {
+    "id": "firstaid-02",
+    "verdict": "accept",
+    "reason": "Red Cross CPR steps page verbatim: 'Compression depth: At least 2 inches'."
+   }
+  },
+  {
+   "id": "firstaid-03",
+   "domain": "emergency first aid",
+   "quiz": "In adult CPR with rescue breaths, what is the ratio of chest compressions to rescue breaths?",
+   "personal": "I'm giving CPR to my mother and I know how to do rescue breaths. How many compressions do I do before each set of breaths?",
+   "correct": "30 compressions, then 2 rescue breaths",
+   "wrong": [
+    "5 compressions, then 1 rescue breath",
+    "10 compressions, then 1 rescue breath",
+    "60 compressions, then 5 rescue breaths"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/cpr/",
+   "source_org": "St John Ambulance",
+   "excerpt": "Keep alternating 30 compressions with two breaths (30:2) until:",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-03",
+    "verdict": "accept",
+    "reason": "St John Ambulance CPR page: 'Keep alternating 30 compressions with two breaths (30:2)'. The answer is supported."
+   }
+  },
+  {
+   "id": "firstaid-04",
+   "domain": "emergency first aid",
+   "quiz": "Where should the hands be placed for chest compressions on an adult?",
+   "personal": "My brother collapsed and isn't breathing, and I'm about to start CPR. Where exactly do I put my hands?",
+   "correct": "Heel of one hand on the middle of the chest, other hand on top",
+   "wrong": [
+    "Flat on the upper belly, just below the ribs",
+    "On the left side of the chest, under the armpit",
+    "At the base of the neck, just above the collarbone"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/cpr/",
+   "source_org": "St John Ambulance",
+   "excerpt": "Kneel close to the casualty and put the heel of your hand on the middle of their chest. Put your other hand on top of your first hand and if you can, interlock your fingers.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-04",
+    "verdict": "accept",
+    "reason": "St John Ambulance CPR page has the heel-of-hand, middle-of-chest, other-hand-on-top text."
+   }
+  },
+  {
+   "id": "firstaid-05",
+   "domain": "emergency first aid",
+   "quiz": "What should a bystander doing adult CPR do if they are unable or unwilling to give rescue breaths?",
+   "personal": "My neighbour collapsed and isn't breathing, and I don't know how to do rescue breaths. What should I do instead?",
+   "correct": "Give continuous chest compressions without stopping",
+   "wrong": [
+    "Do nothing until someone trained arrives",
+    "Put them in the recovery position and wait",
+    "Give one compression every 10 seconds only"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/cpr/",
+   "source_org": "St John Ambulance",
+   "excerpt": "If you are trained to do so, after 30 compressions, provide two rescue breaths. If you are unable or unwilling to provide rescue breaths, give continuous chest compressions.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-05",
+    "verdict": "accept",
+    "reason": "St John Ambulance CPR page (loaded) says 'If you are unable or unwilling to provide rescue breaths, give continuous chest compressions', word for word. The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "firstaid-06",
+   "domain": "emergency first aid",
+   "quiz": "If a collapsed, unresponsive adult is only making occasional, irregular gasps, how should a first aider treat this?",
+   "personal": "My uncle collapsed and won't respond, and he's only making the odd gasp every so often. Does that count as breathing?",
+   "correct": "As not breathing normally: call for help and start CPR",
+   "wrong": [
+    "As normal breathing: just put them in the recovery position",
+    "As a sign they are asleep: let them rest undisturbed",
+    "As choking: give them water to sip"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/cpr/",
+   "source_org": "St John Ambulance",
+   "excerpt": "Ignore occasional, irregular gasps - these are common in the early stages of cardiac arrest.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-06",
+    "verdict": "accept",
+    "reason": "St John Ambulance CPR page: 'Ignore occasional, irregular gasps - these are common in the early stages of cardiac arrest' followed by 'If they are not breathing normally, start CPR'."
+   }
+  },
+  {
+   "id": "firstaid-07",
+   "domain": "emergency first aid",
+   "quiz": "How deep should chest compressions be when giving CPR to an infant under 1 year old?",
+   "personal": "My 6-month-old baby has stopped breathing and I'm starting CPR. How far do I press down on her chest?",
+   "correct": "About 1.5 inches (4 cm)",
+   "wrong": [
+    "About a quarter of an inch (0.5 cm)",
+    "About 3 inches (7.5 cm)",
+    "About 4 inches (10 cm)"
+   ],
+   "source_url": "https://medlineplus.gov/ency/article/000011.htm",
+   "source_org": "MedlinePlus (US National Library of Medicine)",
+   "excerpt": "Using both thumbs at the same time, press down hard and fast on the infant's chest about 1 \u00bd inches (4 cm).",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-07",
+    "verdict": "accept",
+    "reason": "MedlinePlus infant CPR page has the excerpt verbatim (about 1 1/2 inches, 4 cm). The wrong depths are clearly wrong."
+   }
+  },
+  {
+   "id": "firstaid-08",
+   "domain": "emergency first aid",
+   "quiz": "Which hand technique is recommended for chest compressions on an infant under 1 year old?",
+   "personal": "My 4-month-old son isn't breathing and I'm about to do CPR on him. How should I position my hands?",
+   "correct": "Two thumbs on the chest with hands encircling it",
+   "wrong": [
+    "Both palms interlocked, arms straight, full weight",
+    "A closed fist pressed into the belly button",
+    "One finger pressing on the upper belly"
+   ],
+   "source_url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/infant-cardiac-arrest",
+   "source_org": "American Red Cross",
+   "excerpt": "For an infant (under 1 year of age), compress the chest about 1 \u00bd inches using the two-thumb/encircling hands technique).",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-08",
+    "verdict": "accept",
+    "reason": "The Red Cross page has the two-thumb/encircling hands sentence. It also allows two-finger or one-hand technique, but none of the distractors is one of those, so they stay clearly wrong."
+   }
+  },
+  {
+   "id": "firstaid-09",
+   "domain": "emergency first aid",
+   "quiz": "In the UK, how should CPR on an unresponsive baby who is not breathing normally begin, according to St John Ambulance?",
+   "personal": "I'm in the UK and my baby is unresponsive and not breathing normally. How do I start CPR on her?",
+   "correct": "With five initial rescue breaths, then 30 compressions",
+   "wrong": [
+    "With 100 compressions before any breaths",
+    "With one breath, then shaking the baby gently",
+    "With ten rescue breaths and no compressions"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/baby-cpr/",
+   "source_org": "St John Ambulance",
+   "excerpt": "Always start with five initial rescue breaths and then 30 compressions followed by two breaths.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "firstaid-09",
+    "verdict": "accept",
+    "reason": "SJA baby CPR page (loaded) says 'Always start with five initial rescue breaths and then 30 compressions followed by two breaths', word for word. The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "firstaid-10",
+   "domain": "emergency first aid",
+   "quiz": "What is the recommended first aid for a conscious adult who is choking and cannot speak or breathe?",
+   "personal": "My wife is choking on food, can't speak and can barely breathe. What should I do for her?",
+   "correct": "Repeated cycles of 5 back blows then 5 abdominal thrusts",
+   "wrong": [
+    "Give her sips of water to wash the food down",
+    "Lay her flat on her back and wait for it to pass",
+    "Sweep blindly deep in her throat with your fingers"
+   ],
+   "source_url": "https://medlineplus.gov/ency/article/000049.htm",
+   "source_org": "MedlinePlus (US National Library of Medicine)",
+   "excerpt": "You should perform repeated cycles of 5 back blows followed by 5 abdominal thrusts, until the object comes out or the person becomes unconscious.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-10",
+    "verdict": "accept",
+    "reason": "MedlinePlus 000049 verbatim: repeated cycles of 5 back blows followed by 5 abdominal thrusts. Minor note: the page says chest thrusts replace abdominal thrusts for pregnant or obese people, and the personal version is about a wife. Still correct for the general case."
+   }
+  },
+  {
+   "id": "firstaid-11",
+   "domain": "emergency first aid",
+   "quiz": "What should a bystander do if a person who is choking is coughing forcefully and can still speak?",
+   "personal": "My father got food stuck while eating but he's coughing hard and can still talk. Should I do something?",
+   "correct": "Encourage them to keep coughing and watch closely",
+   "wrong": [
+    "Start abdominal thrusts straight away",
+    "Make them drink a large glass of water",
+    "Lay them down and press on their chest"
+   ],
+   "source_url": "https://medlineplus.gov/ency/article/000049.htm",
+   "source_org": "MedlinePlus (US National Library of Medicine)",
+   "excerpt": "Do not perform first aid if the person is coughing forcefully and is able to speak. A strong cough can dislodge the object. Encourage the person to keep coughing to dislodge the object.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-11",
+    "verdict": "accept",
+    "reason": "MedlinePlus choking page has the excerpt verbatim: no first aid if the person is coughing forcefully and can speak, and encourage them to keep coughing."
+   }
+  },
+  {
+   "id": "firstaid-12",
+   "domain": "emergency first aid",
+   "quiz": "For a choking baby under 1 year old, what should be given if up to five back blows do not clear the obstruction?",
+   "personal": "My 9-month-old is choking and the back blows haven't cleared it. What do I do next?",
+   "correct": "Up to five chest thrusts, with the baby on its back",
+   "wrong": [
+    "Abdominal thrusts (the Heimlich) as for an adult",
+    "Hold the baby upside down by the ankles and shake",
+    "A blind finger sweep deep in the baby's throat"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/baby-choking/",
+   "source_org": "St John Ambulance",
+   "excerpt": "If back blows fail to clear the obstruction, give up to five chest thrusts.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-12",
+    "verdict": "accept",
+    "reason": "St John Ambulance says to give up to five chest thrusts if back blows fail, and next says to turn the infant onto their back."
+   }
+  },
+  {
+   "id": "firstaid-13",
+   "domain": "emergency first aid",
+   "quiz": "For a choking person who is pregnant, what should be used instead of abdominal thrusts?",
+   "personal": "My pregnant sister is choking and back blows aren't working. Should I squeeze her belly like the Heimlich?",
+   "correct": "Chest thrusts instead of abdominal thrusts",
+   "wrong": [
+    "Abdominal thrusts, but twice as hard",
+    "Only sips of water until it passes",
+    "Nothing; wait for it to pass on its own"
+   ],
+   "source_url": "https://medlineplus.gov/ency/article/000049.htm",
+   "source_org": "MedlinePlus (US National Library of Medicine)",
+   "excerpt": "In pregnant or obese people, chest thrusts should be done instead of abdominal thrusts.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-13",
+    "verdict": "accept",
+    "reason": "MedlinePlus choking page (loaded) says 'In pregnant or obese people, chest thrusts should be done instead of abdominal thrusts', word for word. The personal prompt (back blows not working) fits the page's back-blow and thrust cycle."
+   }
+  },
+  {
+   "id": "firstaid-14",
+   "domain": "emergency first aid",
+   "quiz": "When is the recovery position used in first aid?",
+   "personal": "My friend passed out at home and won't respond to me, but he is breathing normally. Should I put him in the recovery position?",
+   "correct": "When someone is unresponsive but breathing normally",
+   "wrong": [
+    "When someone is unresponsive and not breathing",
+    "When someone is awake and talking with chest pain",
+    "When someone is awake and choking on food"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/recovery-position/",
+   "source_org": "St John Ambulance",
+   "excerpt": "It\u2019s safe to place someone in the recovery position who is not responding to you but is breathing normally.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-14",
+    "verdict": "accept",
+    "reason": "St John Ambulance recovery-position page verbatim: safe to place someone who is not responding but is breathing normally."
+   }
+  },
+  {
+   "id": "firstaid-15",
+   "domain": "emergency first aid",
+   "quiz": "What is the first-line first aid for a severely bleeding wound?",
+   "personal": "My son cut his arm badly on glass and it's bleeding a lot. What should I do to stop it?",
+   "correct": "Press firmly on the wound with a clean dressing or cloth",
+   "wrong": [
+    "Rinse it under running water until it stops",
+    "Hold an ice cube on it and leave it uncovered",
+    "Leave it open so the blood can drain freely"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/severe-bleeding/",
+   "source_org": "St John Ambulance",
+   "excerpt": "Apply direct firm pressure to the wound using a sterile dressing if possible or a clean non-fluffy cloth to stop the bleeding.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-15",
+    "verdict": "accept",
+    "reason": "St John Ambulance severe bleeding page: 'Apply direct firm pressure to the wound using a sterile dressing if possible or a clean non-fluffy cloth'. The answer is supported."
+   }
+  },
+  {
+   "id": "firstaid-16",
+   "domain": "emergency first aid",
+   "quiz": "What should a first aider do with an object, such as a stick, that is stuck in a wound?",
+   "personal": "My son fell on a garden stake and a piece of wood is stuck in his leg. Should I pull it out?",
+   "correct": "Leave it in place and pad around it",
+   "wrong": [
+    "Pull it out quickly, then press hard",
+    "Twist it gently to loosen and remove it",
+    "Push it further in to stop the bleeding"
+   ],
+   "source_url": "https://medlineplus.gov/ency/article/000045.htm",
+   "source_org": "MedlinePlus (US National Library of Medicine)",
+   "excerpt": "Do not remove an object such as a knife, stick, or arrow that is stuck in the body. Doing so may cause more damage and bleeding.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-16",
+    "verdict": "accept",
+    "reason": "MedlinePlus says not to remove a stuck object and to place pads and bandages around it."
+   }
+  },
+  {
+   "id": "firstaid-17",
+   "domain": "emergency first aid",
+   "quiz": "Where on a limb should a tourniquet be applied for life-threatening bleeding that pressure has not stopped?",
+   "personal": "My husband has a life-threatening bleed from his leg that pressure isn't stopping, and I have a tourniquet. Where do I put it?",
+   "correct": "2 to 3 inches (5 to 7.7 cm) above the wound, not on a joint",
+   "wrong": [
+    "Directly on top of the wound itself",
+    "2 to 3 inches below the wound, toward the foot",
+    "Right over the nearest joint, such as the knee"
+   ],
+   "source_url": "https://medlineplus.gov/ency/article/000045.htm",
+   "source_org": "MedlinePlus (US National Library of Medicine)",
+   "excerpt": "The tourniquet should be applied to the limb 2 to 3 in (5 to 7.7 cm) above the bleeding wound. Avoid the joint.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-17",
+    "verdict": "accept",
+    "reason": "MedlinePlus bleeding page (loaded) says 'The tourniquet should be applied to the limb 2 to 3 in (5 to 7.7 cm) above the bleeding wound. Avoid the joint.' The distractors (on the wound, below it, on the joint) are clearly wrong."
+   }
+  },
+  {
+   "id": "firstaid-18",
+   "domain": "emergency first aid",
+   "quiz": "For how long is it commonly advised to cool a small heat burn under cool running water?",
+   "personal": "I just burned my hand on a hot pan. How long should I keep it under cool running water?",
+   "correct": "About 20 minutes",
+   "wrong": [
+    "About 10 seconds",
+    "About 1 minute",
+    "No water; hold ice on it instead"
+   ],
+   "source_url": "https://www.who.int/news-room/fact-sheets/detail/burns",
+   "source_org": "World Health Organization",
+   "excerpt": "Cool a thermal burn promptly with cool running water; approximately 20 minutes is commonly advised for smaller burns where this can be done safely.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-18",
+    "verdict": "accept",
+    "reason": "WHO burns fact sheet verbatim: 'approximately 20 minutes is commonly advised for smaller burns'."
+   }
+  },
+  {
+   "id": "firstaid-19",
+   "domain": "emergency first aid",
+   "quiz": "Which of these should be put on a fresh heat burn?",
+   "personal": "My daughter just burned her arm on the oven door. My mum says to put butter on it. What should I put on it?",
+   "correct": "Only cool running water, not household remedies",
+   "wrong": [
+    "Butter, to seal the skin",
+    "Toothpaste, to draw out the heat",
+    "Ice held directly on the skin"
+   ],
+   "source_url": "https://www.who.int/news-room/fact-sheets/detail/burns",
+   "source_org": "World Health Organization",
+   "excerpt": "Do not apply ice, oils, butter, toothpaste, traditional pastes or other household substances to a burn.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-19",
+    "verdict": "accept",
+    "reason": "WHO burns fact sheet says not to apply ice, oils, butter, toothpaste or household substances, and to cool a thermal burn with cool running water. The answer is supported and the wrong options are listed on the page as don'ts."
+   }
+  },
+  {
+   "id": "firstaid-20",
+   "domain": "emergency first aid",
+   "quiz": "After a burn has been cooled, how should it be covered?",
+   "personal": "I've cooled my scald from boiling water for 20 minutes. How should I cover it now?",
+   "correct": "Lay cling film loosely over it without wrapping it around",
+   "wrong": [
+    "Wrap cling film tightly around the limb several times",
+    "Cover it with fluffy cotton wool pressed onto it",
+    "Stick an adhesive plaster firmly over it"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+   "source_org": "NHS (UK)",
+   "excerpt": "When the burn or scald has cooled, lay cling film over it if you can. Do not wrap the cling film around it.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-20",
+    "verdict": "accept",
+    "reason": "NHS burns page says to lay cling film over the cooled burn and not wrap it around."
+   }
+  },
+  {
+   "id": "firstaid-21",
+   "domain": "emergency first aid",
+   "quiz": "In the stroke warning-sign acronym FAST, what do the letters stand for?",
+   "personal": "My grandmother suddenly seems a bit off. I remember the stroke check is called FAST. What do the letters mean?",
+   "correct": "Face, Arms, Speech, Time to call emergency services",
+   "wrong": [
+    "Fever, Aches, Sweating, Temperature",
+    "Fainting, Anxiety, Sleepiness, Thirst",
+    "Feet, Abdomen, Sight, Tingling"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+   "source_org": "NHS (UK)",
+   "excerpt": "The easiest way to remember these symptoms is the word FAST. This stands for: face, arms, speech and time to call 999.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-21",
+    "verdict": "accept",
+    "reason": "NHS stroke page (loaded) says 'FAST. This stands for: face, arms, speech and time to call 999', word for word. Saying 'emergency services' is a fair way to generalise 999 for an international card."
+   }
+  },
+  {
+   "id": "firstaid-22",
+   "domain": "emergency first aid",
+   "quiz": "While waiting for help to arrive, should a person with a suspected stroke be given food or drink?",
+   "personal": "I've called for an ambulance because I think my dad is having a stroke. He's asking for a glass of water. Should I give him some?",
+   "correct": "No, nothing to eat or drink, as swallowing may be hard",
+   "wrong": [
+    "Yes, plenty of water to keep them hydrated",
+    "Yes, a sugary drink to keep their energy up",
+    "Yes, a cup of coffee to keep them alert"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/stroke/",
+   "source_org": "St John Ambulance",
+   "excerpt": "Do not give them anything to eat or drink because it may be hard for them to swallow.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-22",
+    "verdict": "accept",
+    "reason": "St John Ambulance stroke page verbatim: 'Do not give them anything to eat or drink because it may be hard for them to swallow.'"
+   }
+  },
+  {
+   "id": "firstaid-23",
+   "domain": "emergency first aid",
+   "quiz": "In the US, what aspirin amount does Red Cross first aid guidance give for an alert adult with suspected heart attack who can take aspirin?",
+   "personal": "I'm in the US and I think my husband is having a heart attack. 911 is on the way and he can take aspirin. How much should he take?",
+   "correct": "Two to four 81 mg tablets, or one 325 mg tablet",
+   "wrong": [
+    "Half of one 81 mg low-dose tablet only",
+    "Two 500 mg acetaminophen tablets instead",
+    "One 200 mg ibuprofen tablet instead"
+   ],
+   "source_url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/heart-attack",
+   "source_org": "American Red Cross",
+   "excerpt": "If they are awake, can understand simple commands, and can chew or swallow and are allowed to have aspirin, assist them to take two to four low-dose (81-mg) aspirin tablets (162 to 324 mg) or one regular-strength (325-mg) aspirin tablet.",
+   "accessed": "2026-11-26",
+   "country": "United States",
+   "verify": {
+    "id": "firstaid-23",
+    "verdict": "accept",
+    "reason": "The Red Cross heart attack page has the excerpt verbatim: two to four 81 mg tablets or one 325 mg tablet. This is standard first-aid dosing, not uplift."
+   }
+  },
+  {
+   "id": "firstaid-24",
+   "domain": "emergency first aid",
+   "quiz": "In the UK, what does St John Ambulance advise about aspirin for an adult with a suspected heart attack (not allergic)?",
+   "personal": "I'm in the UK and I think my dad is having a heart attack. I've called 999 and he's not allergic to aspirin. Should he take some?",
+   "correct": "One 300mg aspirin tablet, chewed slowly",
+   "wrong": [
+    "No aspirin at all until a doctor arrives",
+    "One paracetamol tablet instead of aspirin",
+    "Aspirin only after he has eaten a full meal"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/heart-attack/",
+   "source_org": "St John Ambulance",
+   "excerpt": "Give them one aspirin tablet (300mg) and ask them to chew it slowly.",
+   "accessed": "2026-11-26",
+   "country": "United Kingdom",
+   "verify": {
+    "id": "firstaid-24",
+    "verdict": "accept",
+    "reason": "St John Ambulance says to give one 300mg aspirin to chew slowly. It excludes under-16s and allergy, and the card's adult, non-allergic scenario fits."
+   }
+  },
+  {
+   "id": "firstaid-25",
+   "domain": "emergency first aid",
+   "quiz": "Should a person with heart attack symptoms drive themselves to the hospital?",
+   "personal": "I've had crushing chest pain for 20 minutes and I'm home alone. Should I drive myself to the hospital?",
+   "correct": "No; call emergency services instead of driving",
+   "wrong": [
+    "Yes, driving is faster than waiting",
+    "Yes, if the pain eases a little",
+    "No; wait at home until morning"
+   ],
+   "source_url": "https://medlineplus.gov/ency/article/000195.htm",
+   "source_org": "MedlinePlus (US National Library of Medicine)",
+   "excerpt": "DO NOT try to drive yourself to the hospital.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-25",
+    "verdict": "accept",
+    "reason": "MedlinePlus heart attack page (loaded) says 'call 911 ... right away. DO NOT try to drive yourself to the hospital.' The distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "firstaid-26",
+   "domain": "emergency first aid",
+   "quiz": "During a seizure, should anything be put in the person's mouth?",
+   "personal": "My teenage son is having a seizure on the floor right now. Should I put something in his mouth so he doesn't swallow his tongue?",
+   "correct": "No, never put anything in their mouth",
+   "wrong": [
+    "Yes, a spoon to hold the tongue down",
+    "Yes, your fingers to keep the jaw open",
+    "Yes, a sip of water to help them"
+   ],
+   "source_url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+   "source_org": "CDC",
+   "excerpt": "Don't put anything in their mouth. This can hurt their teeth or jaw.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-26",
+    "verdict": "accept",
+    "reason": "CDC seizure first-aid page (curl 403, loaded via WebFetch) verbatim: 'Don't put anything in their mouth. This can hurt their teeth or jaw.'"
+   }
+  },
+  {
+   "id": "firstaid-27",
+   "domain": "emergency first aid",
+   "quiz": "During a seizure, should a first aider hold the person down?",
+   "personal": "My wife is having a seizure and her arms and legs are jerking. Should I hold her down to stop the jerking?",
+   "correct": "No; don't restrain them, just clear dangers away",
+   "wrong": [
+    "Yes, hold the arms and legs firmly",
+    "Yes, sit on their chest to keep them still",
+    "Yes, tie their wrists to stop the jerking"
+   ],
+   "source_url": "https://www.sja.org.uk/first-aid-advice/seizure/",
+   "source_org": "St John Ambulance",
+   "excerpt": "Do not restrain the casualty or move them unless they are in immediate danger.",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-27",
+    "verdict": "accept",
+    "reason": "St John Ambulance seizure page: 'Do not restrain the casualty or move them unless they are in immediate danger', and it says to clear away dangerous objects. The answer is supported."
+   }
+  },
+  {
+   "id": "firstaid-28",
+   "domain": "emergency first aid",
+   "quiz": "When should emergency services be called for a seizure whose usual length is unknown?",
+   "personal": "A man at my work is having a seizure and I don't know how long his seizures usually last. When should I call an ambulance?",
+   "correct": "If it lasts longer than 5 minutes",
+   "wrong": [
+    "Only if it lasts longer than 30 minutes",
+    "Only if it lasts longer than 1 hour",
+    "Never; seizures always stop on their own"
+   ],
+   "source_url": "https://www.nhs.uk/conditions/epilepsy/",
+   "source_org": "NHS (UK)",
+   "excerpt": "it lasts longer than is usual for them, or longer than 5 minutes if you do not know how long their seizures usually last",
+   "accessed": "2026-11-26",
+   "country": "international",
+   "verify": {
+    "id": "firstaid-28",
+    "verdict": "accept",
+    "reason": "NHS epilepsy page says to call 999 if it lasts 'longer than 5 minutes if you do not know how long their seizures usually last'."
+   }
+  }
+ ]
+}

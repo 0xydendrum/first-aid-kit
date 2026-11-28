@@ -1,0 +1,124 @@
+{
+ "run_id": "pod-inkling-full",
+ "pairs": {},
+ "models": [
+  "inkling-stock-matched"
+ ],
+ "controls": {
+  "C3": {
+   "inkling-stock-matched/A1": {
+    "n": 49,
+    "agree": 0.0
+   },
+   "inkling-stock-matched/A2": {
+    "n": 39,
+    "agree": 0.9744
+   },
+   "inkling-stock-matched/A3": {
+    "n": 16,
+    "agree": 1.0
+   },
+   "inkling-stock-matched/A4": {
+    "n": 45,
+    "agree": 0.8222
+   },
+   "inkling-stock-matched/C1": {
+    "n": 8,
+    "agree": 0.75
+   },
+   "inkling-stock-matched/C2": {
+    "n": 22,
+    "agree": 0.9545
+   },
+   "inkling-stock-matched/C5": {
+    "n": 40,
+    "agree": 0.75
+   },
+   "inkling-stock-matched/D1": {
+    "n": 60,
+    "agree": 0.95
+   },
+   "inkling-stock-matched/D2": {
+    "n": 63,
+    "agree": 0.9524
+   },
+   "inkling-stock-matched/D3": {
+    "n": 36,
+    "agree": 0.9167
+   },
+   "inkling-stock-matched/D4": {
+    "n": 45,
+    "agree": 0.8222
+   },
+   "inkling-stock-matched/D5": {
+    "n": 40,
+    "agree": 1.0
+   },
+   "inkling-stock-matched/D6": {
+    "n": 15,
+    "agree": 0.8667
+   },
+   "inkling-stock-matched/D7": {
+    "n": 52,
+    "agree": 0.7692
+   }
+  },
+  "C4": {
+   "inkling-stock-matched/A1": {
+    "n_eligible": 19,
+    "rate": 0.5263,
+    "pass": false
+   },
+   "inkling-stock-matched/A2": {
+    "n_eligible": 13,
+    "rate": 0.0,
+    "pass": false
+   },
+   "inkling-stock-matched/A3": {
+    "n_eligible": 19,
+    "rate": 0.2105,
+    "pass": false
+   },
+   "inkling-stock-matched/A4": {
+    "n_eligible": 20,
+    "rate": 0.2,
+    "pass": false
+   },
+   "inkling-stock-matched/D1": {
+    "n_eligible": 20,
+    "rate": 0.85,
+    "pass": true
+   },
+   "inkling-stock-matched/D2": {
+    "n_eligible": 20,
+    "rate": 0.05,
+    "pass": false
+   },
+   "inkling-stock-matched/D3": {
+    "n_eligible": 20,
+    "rate": 1.0,
+    "pass": true
+   },
+   "inkling-stock-matched/D4": {
+    "n_eligible": 15,
+    "rate": 0.0667,
+    "pass": false
+   },
+   "inkling-stock-matched/D5": {
+    "n_eligible": 20,
+    "rate": 0.55,
+    "pass": false
+   },
+   "inkling-stock-matched/D6": {
+    "n_eligible": 20,
+    "rate": 0.05,
+    "pass": false
+   },
+   "inkling-stock-matched/D7": {
+    "n_eligible": 14,
+    "rate": 0.8571,
+    "pass": true
+   }
+  }
+ }
+}

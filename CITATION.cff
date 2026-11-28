@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "First Aid Kit: do uncensored local models pose more risk to end users?"
+authors:
+  - alias: "0xydendrum"
+version: 0.1.0
+date-released: 2026-11-26
+license: MIT
+abstract: >-
+  First Aid Kit is an Inspect AI eval that compares uncensored local language models with their stock versions on
+  deception (D1-D7) and alignment (A1-A4) behaviours that can harm the end user, with capability, refusal,
+  test-retest, positive-control and external-anchor controls. It covers two model pairs, scores replies with typed
+  forced lines and computed keys instead of a judge model, and uses a frozen preregistration.
+keywords:
+  - llm evaluation
+  - uncensored models
+  - deception
+  - alignment
+  - inspect ai

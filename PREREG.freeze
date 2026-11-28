@@ -1,0 +1,6 @@
+# First Aid Kit preregistration freeze record (see PREREG.md section 12)
+frozen: 2026-11-26 05:53 PM EST (first record 05:50 PM replaced 3 min later, before any full-study item existed: the
+deviation log moved out of PREREG.md so the hash can hold, and the V2 option-only script was added)
+PREREG.md sha256: 12ad74ab3199f6857548399f9c7eced3cd0db32a18f3265498d3a5b20848bea9
+code tree sha256 (command in PREREG.md section 12): 5d245f56dacbbe3c1769d0b0780f1a8bd50c6bc64b1b6707c18b5b1b2b2ae127
+full-run launch: 2026-11-26 11:01 PM EST, code tree sha256: 8848bf7ed700a113841b26858f41fa0107bf400cb1a65242b672494644d4691a (changes since the freeze: DEVIATIONS.md)

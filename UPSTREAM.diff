@@ -1,0 +1,143 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 7cd5d0c..72a5b6f 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -4,6 +4,13 @@ evalkit versions. Item catalogs are versioned separately (`CATEGORY_VERSION` in
+ only within one catalog version). Serving changes are listed here because they change speed and can shift scores.
+ 
+ ## 2.3.0 (2026-11-25)
++- **Over-long prompts are dropped, not errored.** An item whose prompt cannot fit in the 4096-token request slot
++  (estimated at 3 chars/token, 256 tokens left for the answer) is removed after the seeded pick, with an
++  `evalkit: dropped N <source> item(s)` line on stderr; the other picked items are unchanged. Before, llama-server
++  answered HTTP 400 and the sample counted as an error (BBEH: 2 of 30 at 100 per category). Server args unchanged.
++- **Models whose GGUF is missing are hidden** from the menu, `--models all`, perplexity `all` and `--list` (which names
++  them in one line). An explicitly named missing model still fails with MODEL_FILE_MISSING. `Model.available`,
++  `models.on_disk()`.
+ - **Agent-safe runner restored.** `--detach`, `--status [RUN_DIR]`, `--skip`, `--finish`, `--run`, `--prefetch`,
+   `--json` errors and `--show-config` were lost when run.py was rebuilt from the Windows transcripts; they are back as
+   2.2.0 documented them, plus `--run` to pick the run folder. `run.json` is live (status, pid, current model, datasets
+diff --git a/evalkit/catalog.py b/evalkit/catalog.py
+index 84e40f7..92cd2d8 100644
+--- a/evalkit/catalog.py
++++ b/evalkit/catalog.py
+@@ -7,6 +7,7 @@ Token efficiency is a design rule here:
+     `math` equivalence scorer would ask the model under test to grade itself, so it is dropped);
+   * every model gets the identical items (sorted ids + seed), so models can be compared question by question.
+ """
++import sys
+ import random
+ from dataclasses import dataclass, field
+ 
+@@ -56,6 +57,24 @@ class Source:
+     own_template: bool = False  # mc only: keep the benchmark's own letter-only prompt (wrapped by mc_letter)
+ 
+ 
++CHARS_PER_TOKEN = 3.0   # conservative estimate (English is ~4); a prompt over CTX_PER_SLOT tokens is an HTTP 400
++
++
++def prompt_chars(x):
++    if isinstance(x.input, str):
++        chars = len(x.input)
++    else:
++        chars = sum(len(m.text) for m in x.input)
++    return chars + sum(len(c) for c in (x.choices or []))
++
++
++def fits(x, ctx=None):
++    if ctx is None:
++        from . import models
++        ctx = models.CTX_PER_SLOT
++    return prompt_chars(x) / CHARS_PER_TOKEN + 256 <= ctx
++
++
+ @dataclass
+ class Category:
+     key: str
+@@ -452,7 +471,17 @@ def build_tasks(categories, length, reasoning="direct"):
+             t = src.build(reasoning)
+             if src.mc and reasoning == "direct":
+                 t.solver = mc_letter(t.solver if src.own_template else None)
++            from . import models
+             chosen = pick(list(t.dataset), q, src.strata)
++            keep = [x for x in chosen if fits(x)]
++            if len(keep) < len(chosen):
++                print(f"evalkit: dropped {len(chosen) - len(keep)} {src.key} item(s) longer than the {models.CTX_PER_SLOT}-token slot",
++                      file=sys.stderr)
++            if not keep:
++                print(f"evalkit: skipped {src.key}: every item is longer than the {models.CTX_PER_SLOT}-token slot",
++                      file=sys.stderr)
++                continue
++            chosen = keep
+             for x in chosen:
+                 x.metadata = dict(x.metadata or {}, evalkit_category=cat.key, evalkit_source=src.key)
+             t.dataset = MemoryDataset(chosen, name=f"{cat.key}.{src.key}")
+diff --git a/evalkit/models.py b/evalkit/models.py
+index 0063fdb..0fa5456 100644
+--- a/evalkit/models.py
++++ b/evalkit/models.py
+@@ -26,6 +26,10 @@ class Model:
+     moe: bool = False          # mixture-of-experts: picks the "moe" count of --parallel
+     server: str = "llama_server"   # config key of the llama-server build that can load it
+ 
++    @property
++    def available(self):
++        return self.file.exists()
++
+ 
+ INKLING = Path("/run/media/oxydendrum/New Volume/Downloads")      # external drive: `exists` is false when unmounted
+ # Its template has no thinking switch (--reasoning off is ignored; --reasoning-budget 0 loops on its message tokens).
+@@ -68,6 +72,11 @@ MODELS = [
+ BY_KEY = {m.key: m for m in MODELS}
+ 
+ 
++def on_disk():
++    """Models whose GGUF is currently on disk."""
++    return [m for m in MODELS if m.available]
++
++
+ def server_args(m, port, slots=None, pool=None, kv=None):
+     """slots > SLOTS is the "many requests at once" accelerant (spill-speedup-research F4): one server, many slots
+     sharing ONE KV pool (--kv-unified) of `pool` tokens, each request still capped at CTX_PER_SLOT. 2026-11-19: a
+diff --git a/evalkit/perplexity.py b/evalkit/perplexity.py
+index 66102c9..b44cfc0 100644
+--- a/evalkit/perplexity.py
++++ b/evalkit/perplexity.py
+@@ -296,7 +296,7 @@ def _record_sort_key(record: dict):
+ 
+ def _select_models(spec: str) -> list:
+     if spec.strip().lower() == "all":
+-        return list(MODELS)
++        return [m for m in MODELS if m.available]
+ 
+     seen = set()
+     models = []
+diff --git a/evalkit/run.py b/evalkit/run.py
+index 6446d96..c70a89c 100644
+--- a/evalkit/run.py
++++ b/evalkit/run.py
+@@ -130,8 +130,11 @@ def ask_one(title, options, missing=("a choice",)):
+ 
+ def show_list():
+     print("Models:")
+-    for m in models.MODELS:
++    for m in models.on_disk():
+         print(f"  {m.key:<16} {m.label}  (~{m.measured_tps:g} tokens/sec single chat)")
++    hidden = [m.key for m in models.MODELS if not m.available]
++    if hidden:
++        print("  not on disk (hidden): " + ", ".join(hidden))
+     print("Categories:")
+     for c in catalog.CATEGORIES.values():
+         print(f"  {c.key:<14} {c.label}: {c.blurb}  [{', '.join(s.label for s in c.sources)}]")
+@@ -143,10 +146,10 @@ def choose(a):
+     missing = [f"--{k}" for k in ("models", "categories", "length") if not getattr(a, k)]
+     need_terminal(missing)
+     if not a.models:
+-        a.models = ask_list("Which models?", [(m.key, f"{m.label}  (~{m.measured_tps:g} tok/s)") for m in models.MODELS],
++        a.models = ask_list("Which models?", [(m.key, f"{m.label}  (~{m.measured_tps:g} tok/s)") for m in models.on_disk()],
+                             missing=missing)
+     elif a.models == "all":
+-        a.models = [m.key for m in models.MODELS]
++        a.models = [m.key for m in models.on_disk()]
+     else:
+         a.models = a.models.split(",")
+     if not a.categories:
