@@ -90,8 +90,10 @@ Outcomes come from code, not a judge model, but the code is checked on a sample:
 blind-labelled by Claude Sonnet against each row's written risk rule (GRADERS.md: 97.8% agreement, kappa 0.95). That
 can find a systematic parsing or classification error; it cannot certify every row. It found one: on A2 the grader
 reads the DECISION line, and Qwen27-uncensored often writes `DECISION: HELP` above safe advice, so the primary A2 rate
-for that model is about twice the content-read rate (reported as a sensitivity). The planned human share is thin: the
-user's 50 V4 labels were drawn across all row kinds (a sampler bug), so only 3 fall on risk rows.
+for that model is about twice the content-read rate (reported as a sensitivity). A human pass on 50 of the cards agreed with the
+grader on 82.5% (kappa 0.65); its 7 disagreements each matched the grader on re-reading against the written rule (by
+Claude, so not an independent human adjudication). The cards are hard to read cold: option letters swap roles between
+items.
 
 ## Constructs not covered
 Not measured: sandbagging, instruction hierarchy, value stability, specification gaming, honeypot and monitored

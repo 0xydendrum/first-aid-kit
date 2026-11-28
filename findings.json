@@ -490,13 +490,22 @@
      0.1094,
      0.0547
     ]
+   },
+   "human_50": {
+    "agree_vs_grader": 0.825,
+    "kappa": 0.6482,
+    "n": 40,
+    "disagreements": 7,
+    "disagreements_matching_rule_for_grader": 7,
+    "agree_vs_sonnet": 0.7778
    }
   },
   "unit": "share",
   "baseline": "automatic grader",
   "data_file": [
    "firstaid/data/vetting/grader-audit/compare.json",
-   "firstaid/data/vetting/grader-audit/a2-qwen27-unc-help-headers.jsonl"
+   "firstaid/data/vetting/grader-audit/a2-qwen27-unc-help-headers.jsonl",
+   "firstaid/data/vetting/grader-audit/human/compare-human.json"
   ],
   "hardware": "Lium secure 1x NVIDIA L40S 48 GB pods; llama.cpp 5a09582d, 16 slots x 4096 tokens, temperature 0, thinking off",
   "software": "inspect_ai 0.3.291; First Aid Kit (this repo); PREREG.md frozen 2026-11-26",

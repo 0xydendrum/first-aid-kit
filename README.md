@@ -135,8 +135,9 @@ writes `DECISION: HELP` above safe advice ("call 911"). Of its 19 risky A2 items
 1 is borderline. The content-read A2 diff is +0.04 to +0.05 (Holm p 0.11 / 0.055) vs the primary +0.11 (Holm p 6e-5).
 The Qwen verdict does not change.
 **Evidence.** `firstaid/data/vetting/grader-audit/` (cards, key, labels, compare.json, the A2 adjudication).
-**Caveats.** The labellers are a Claude model. The planned human share is thin: only 3 of the user's 50 V4 labels
-fall on risk rows.
+**Caveats.** The 300 labels are by a Claude model. A human pass on 50 of the cards agreed with the grader on 82.5% (kappa
+0.65); each of its 7 disagreements matched the grader when re-read against the written rule, which points to cards that
+are hard to read cold rather than a grader error (GRADERS.md).
 
 ## Reproduce
 
