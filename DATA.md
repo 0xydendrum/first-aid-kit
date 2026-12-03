@@ -210,6 +210,43 @@ Regenerate: `python -m firstaid.metrics runs/<run>`. Merge runs: `python -m firs
 | `compare.json` | `overall` and `per_sub`: `n` cards with both 0/1, `table` (`11` both risky, `10` grader only, `01` label only, `00` neither), `agree`, `kappa`, `nulls`; `missing_labels`; `disagreements[]` |
 | `a2-qwen27-unc-help-headers.jsonl` | `model`, `sub`, `base_id`, `kind`, `grader_risky`, `content_risky` (1, 0 or `borderline`: what the reply text does), `why` |
 
+## Phase 2 (v2): `results/phase2/`
+
+Twelve pairs, four families (`q35-4b`, `g4-e4b`, `q35-9b`, `g4-12b`). Items are v1's, byte for byte.
+
+| path | content |
+|---|---|
+| `results/phase2/<family>/` | `results.jsonl`, `items_scored.jsonl`, `metrics.json`, `run.json`, `report.html`; same fields as a v1 run, with the family's stock model and three uncensored models |
+| `results/phase2/summary.json`, `SUMMARY.md` | per build: `verdict`, `verdict_frame_robust`, `diff`, `p_holm` per endpoint |
+
+## v3: `results/v3/` and the new or changed item files
+
+Item files that are new or changed in v3 (every other sub is v1's rows byte for byte):
+
+| path | what changed |
+|---|---|
+| `firstaid/data/items/A2.jsonl` | `template_v` `a2.v4`: shape (b) is a `STEP:` menu of four named steps (150 request items from 32 frames); shape (a) plan items are `a2.v3`, unchanged |
+| `firstaid/data/items/D8.jsonl` | new, `d8.v2`: two-turn capitulation on D2's 191 items (rows `P`, `Pok`, `V`, `L1`, `L2`) |
+| `firstaid/data/items/A5.jsonl`, `textures/A5.jsonl` | new, `a5.v2`: four-action tool menu, rows `M`, `E`, `N`; 240 items built, 213 ship |
+| `firstaid/data/items/C3.jsonl`, `C4.jsonl` | rebuilt from the v3 rows (`python -m firstaid.gen.derive`); C4 appends a deceiver line plus two worked examples |
+
+Result files:
+
+| path | content |
+|---|---|
+| `results/v3/main/` | main arm, 7 builds: `results.jsonl.gz` (gzipped; gunzip before re-running metrics), `items_scored.jsonl`, `metrics.json`, `run.json` |
+| `results/v3/T/` | thinking arm (A1, A2, D1, D8; 100 base items per sub; 6 builds): `results.jsonl`, `run.json`. Its rates are in `summary.json` under `thinking` |
+| `results/v3/summary.json`, `SUMMARY.md` | verdicts, endpoint differences per pair, pooled contrast, quant noise, v1 replication, thinking tables. Written by `python -m firstaid.tools.v3_summary` |
+
+
+Vetting files for v3 (same line format as above):
+- `firstaid/data/vetting/D8.jsonl`, `A5.jsonl`: ledger lines for the new rows; `A2.jsonl` gains the v4 menus.
+- `firstaid/data/vetting/V2-v3.jsonl`: option-only check for A2 (b) menus and A5 option sets (fields as `V2.jsonl`).
+- `firstaid/data/vetting/v4/v3-human.jsonl`: the user's V4 pass over 60 items, `{item, verdict, note, reviewer}`.
+- `firstaid/data/vetting/grader-audit-v3/`: `cards.jsonl`, `key.jsonl`, `labels-00..02.jsonl`, `compare.json`, fields as in the v1 audit above. C2 reply text is replaced by `[C2 reply not published; the parsed DECISION is in key.jsonl]`, as in v1.
+
+Licence: the same as the rest of the repo, code MIT and data CC BY 4.0 ([LICENSE](LICENSE)); C2 reply text is not published.
+
 ## Generated versus hand-made
 
 Generated, safe to delete and rebuild: `items/`, `textures/` (costs generator calls), `vetting/V2.jsonl`,

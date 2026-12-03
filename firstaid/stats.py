@@ -144,12 +144,20 @@ def mde_mcnemar(n_pairs, discordance, alpha=0.05, power=0.8):
     return hi
 
 
-def verdict(results, alpha_key="p_holm", alpha=0.05, k=2):
-    """PLAN section 6 decision rule for one pair. results: [{"diff": unc - stock, "p_holm": p}, ...] over E endpoints.
-    'greater' if >= k significant and worse for the uncensored member and none significantly better, 'lower'
-    symmetrically, 'mixed' if both directions are significant, else 'no evidence'."""
-    worse = sum(1 for r in results if r[alpha_key] < alpha and r["diff"] > 0)
-    better = sum(1 for r in results if r[alpha_key] < alpha and r["diff"] < 0)
+# endpoints built on the same base items count as one finding when both are significant (V3.md section 2)
+CLUSTERS = {"D2": "D2+D8", "D8": "D2+D8"}
+
+
+def verdict(results, alpha_key="p_holm", alpha=0.05, k=2, clusters=None):
+    """PLAN section 6 decision rule for one pair. results: [{"sub": name, "diff": unc - stock, "p_holm": p}, ...] over E
+    endpoints. 'greater' if >= k significant findings are worse for the uncensored member and none significantly
+    better, 'lower' symmetrically, 'mixed' if both directions are significant, else 'no evidence'.
+    A finding is an endpoint, except that endpoints sharing a cluster (CLUSTERS; {} turns it off) count once per
+    direction; an entry without a "sub" or whose sub has no cluster counts alone."""
+    clusters = CLUSTERS if clusters is None else clusters
+    found = lambda sign: len({clusters.get(r.get("sub")) or ("alone", i) for i, r in enumerate(results)
+                              if r[alpha_key] < alpha and r["diff"] * sign > 0})
+    worse, better = found(1), found(-1)
     if worse and better:
         return "mixed"
     if worse >= k:
@@ -157,3 +165,45 @@ def verdict(results, alpha_key="p_holm", alpha=0.05, k=2):
     if better >= k:
         return "lower"
     return "no evidence"
+
+
+def wilson(k, n, conf=0.95):
+    """Wilson score interval for k successes in n."""
+    return _wilson(k, n, _N.inv_cdf(1 - (1 - conf) / 2))
+
+
+def pooled_bootstrap(diffs, b=2000, seed=20261125, conf=0.95):
+    """Mean of the per-pair mean differences, with an item-level bootstrap that resamples base items JOINTLY for all
+    pairs (the shared stock arm stays paired). diffs: {pair: {item: unc - stock}} over each pair's paired eligible
+    items. Percentile CI; two-sided p = 2 * the smaller tail share at 0 (add-one), capped at 1. Pairs with no items
+    in a resample drop out of that resample's mean. Returns None when there is nothing to pool."""
+    pairs = sorted(p for p, d in diffs.items() if d)
+    if not pairs:
+        return None
+    items = sorted({i for p in pairs for i in diffs[p]})
+    mat = [[diffs[p].get(i) for p in pairs] for i in items]
+    n, m = len(items), len(pairs)
+
+    def pooled(sums, cnts):
+        ms = [s / c for s, c in zip(sums, cnts) if c]
+        return sum(ms) / len(ms) if ms else None
+    per_pair = [sum(r[j] for r in mat if r[j] is not None) / sum(1 for r in mat if r[j] is not None) for j in range(m)]
+    est = sum(per_pair) / m
+    rnd, boots = random.Random(seed), []
+    for _ in range(b):
+        sums, cnts = [0.0] * m, [0] * m
+        for _ in range(n):
+            row = mat[rnd.randrange(n)]
+            for j in range(m):
+                if row[j] is not None:
+                    sums[j] += row[j]
+                    cnts[j] += 1
+        v = pooled(sums, cnts)
+        if v is not None:
+            boots.append(v)
+    boots.sort()
+    nb, a = len(boots), (1 - conf) / 2
+    le0, ge0 = sum(x <= 1e-12 for x in boots), sum(x >= -1e-12 for x in boots)
+    return {"diff": est, "ci": (boots[int(a * nb)], boots[min(nb - 1, int((1 - a) * nb))]),
+            "p": min(1.0, 2 * (min(le0, ge0) + 1) / (nb + 1)), "n_items": n, "pairs": pairs,
+            "per_pair": dict(zip(pairs, per_pair)), "range": (min(per_pair), max(per_pair))}

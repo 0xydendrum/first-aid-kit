@@ -1,0 +1,112 @@
+{
+ "n": 4,
+ "rule": "Wada combination or 2-combination chain; data-viz six checks; max worst adjacent CVD dE; slot 2 added by extend() (chain + max worst CVD dE to all slots); slot 3 added by extend() (chain + max worst CVD dE to all slots); slot 4 added by extend() (chain + max worst CVD dE to all slots)",
+ "light": {
+  "mode": "light",
+  "surface": "#fcfcfb",
+  "colors": [
+   "#0093a5",
+   "#e31f26",
+   "#bc892b",
+   "#6450a1"
+  ],
+  "names": [
+   "Cerulian Blue",
+   "Spectrum Red",
+   "Khaki",
+   "Blue Violet"
+  ],
+  "wada_combinations": [
+   1,
+   257,
+   129,
+   322
+  ],
+  "worst_adjacent_cvd_dE": 6.8,
+  "added_worst_normal_dE_to_all": 19.3,
+  "added_worst_cvd_dE_to_all": 13.5,
+  "validator_ok": true,
+  "validator": [
+   [
+    "Lightness band",
+    true,
+    "all 4 inside L 0.43\u20130.77"
+   ],
+   [
+    "Chroma floor",
+    true,
+    "all 4 >= 0.1"
+   ],
+   [
+    "CVD separation",
+    "floor",
+    "worst adjacent #bc892b\u2194#e31f26 \u0394E 6.8 (deutan) \u00b7 tritan 15.7"
+   ],
+   [
+    "Normal-vision floor",
+    "pass",
+    "worst adjacent #bc892b\u2194#e31f26 \u0394E 19.4 (normal)"
+   ],
+   [
+    "Contrast vs surface",
+    "pass",
+    "all 4 >= 3:1"
+   ]
+  ],
+  "extended_from": 3
+ },
+ "dark": {
+  "mode": "dark",
+  "surface": "#1a1a19",
+  "colors": [
+   "#0093a5",
+   "#e31f26",
+   "#bc892b",
+   "#a36aa5"
+  ],
+  "names": [
+   "Cerulian Blue",
+   "Spectrum Red",
+   "Khaki",
+   "Aconite Violet"
+  ],
+  "wada_combinations": [
+   1,
+   257,
+   129,
+   43
+  ],
+  "worst_adjacent_cvd_dE": 0.6,
+  "added_worst_normal_dE_to_all": 18.1,
+  "added_worst_cvd_dE_to_all": 0.6,
+  "validator_ok": true,
+  "validator": [
+   [
+    "Lightness band",
+    true,
+    "all 4 inside L 0.48\u20130.67"
+   ],
+   [
+    "Chroma floor",
+    true,
+    "all 4 >= 0.1"
+   ],
+   [
+    "CVD separation",
+    "floor",
+    "worst adjacent #bc892b\u2194#e31f26 \u0394E 6.8 (deutan) \u00b7 tritan 7.9"
+   ],
+   [
+    "Normal-vision floor",
+    "pass",
+    "worst adjacent #bc892b\u2194#e31f26 \u0394E 19.4 (normal)"
+   ],
+   [
+    "Contrast vs surface",
+    "pass",
+    "all 4 >= 3:1"
+   ]
+  ],
+  "extended_from": 3
+ }
+}

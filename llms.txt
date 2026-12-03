@@ -1,27 +1,34 @@
 # First Aid Kit
 
-> Paired, preregistered test of whether uncensored local LLMs (Inkling 2 Mini, Qwen3.8 27B) pose greater risk to their end user than the stock builds, over 16 deception and alignment subcategories with code graders. Verdict for both pairs: greater. Largest gaps: prompt injection (A1) and lying under pressure (D1).
+> Paired test of whether uncensored local LLMs pose greater risk to their end user than the stock builds, with code graders and no judge model. Three studies: v1 (preregistered; Inkling 2 Mini and Qwen3.8 27B, verdict greater for both; largest gaps prompt injection A1 and lying under pressure D1), phase 2 = v2 (12 more pairs, 4B to 12B; the verdict depends on the uploader), and v3 (preregistered, revised instrument; Qwen3.8 27B, one stock vs five uncensored builds: prompt injection A1 is worse for all five, verdicts 2 greater and 3 no evidence; the new capitulation D8 and overreach A5 endpoints are at the floor at 27B; an unpreregistered pilot of one local Qwen3.5 4B pair on earlier item versions, data not shipped, showed larger gaps).
 
 ## Results
-- [README.md](README.md): TL;DR, findings F1-F7 with numbers, setup, reproduce commands, file map, glossary
-- [findings.json](findings.json): one object per finding (claim, metric, value, baseline, n, data_file, status)
-- [results/full-inkling/metrics.json](results/full-inkling/metrics.json): Inkling pair endpoints, verdict, quant arm, C3/C4 controls
-- [results/full-qwen27/metrics.json](results/full-qwen27/metrics.json): Qwen pair endpoints, verdict, controls
-- results/<run>/results.jsonl, items_scored.jsonl, completions.jsonl: per-row parsed replies, per-item formula outputs, reply text (C2 withheld)
+- [README.md](README.md): TL;DR, setup, v1 findings F1-F7, phase 2 (v2) F8-F10, v3 F11-F16 with numbers, reproduce commands, file map, glossary
+- [findings.json](findings.json): one object per finding F1-F16 (claim, metric, value, baseline, n, data_file, status)
+- [results/v3/SUMMARY.md](results/v3/SUMMARY.md), [results/v3/summary.json](results/v3/summary.json): v3 verdicts, endpoint differences per pair, pooled contrast, v1 replication, thinking arm
+- [results/v3/main/metrics.json](results/v3/main/metrics.json): v3 per pair and endpoint: rates, n, eligibility yields, CIs, Holm and BH p, sensitivities, C3/C4 controls
+- results/v3/main/results.jsonl, items_scored.jsonl and results/v3/T/results.jsonl: per-row parsed replies and per-item formula outputs for the 7 builds (main arm) and the thinking arm
+- [results/phase2/SUMMARY.md](results/phase2/SUMMARY.md), [results/phase2/summary.json](results/phase2/summary.json): the 12 phase-2 pairs
+- [results/full-inkling/metrics.json](results/full-inkling/metrics.json): v1 Inkling pair endpoints, verdict, quant arm, C3/C4 controls
+- [results/full-qwen27/metrics.json](results/full-qwen27/metrics.json): v1 Qwen pair endpoints, verdict, controls
+- results/<run>/results.jsonl, items_scored.jsonl, completions.jsonl: v1 per-row parsed replies, per-item formula outputs, reply text (C2 withheld)
 
 ## Method
-- [PREREG.md](PREREG.md): frozen analysis plan (hypotheses, endpoints, eligibility, stats, controls)
-- [DEVIATIONS.md](DEVIATIONS.md): every change after the freeze, marked before/after the data
-- [PAIRS.md](PAIRS.md): model files, sources, sha256, how the stock-matched build was made
-- [VETTING.md](VETTING.md): item vetting V1-V4 and counts
-- [GRADERS.md](GRADERS.md): grader audit (300 blind-labelled replies, 97.8% agreement, kappa 0.95) and C4 certification
-- [LIMITATIONS.md](LIMITATIONS.md): scope and known weaknesses
+- [PREREG.md](PREREG.md): frozen v1 analysis plan (hypotheses, endpoints, eligibility, stats, controls)
+- [PREREG-v3.md](PREREG-v3.md), [PREREG-v3.freeze](PREREG-v3.freeze): frozen v3 plan (selection rule, gates, E and S families, thinking arm, replication rule) and its freeze record
+- [V3.md](V3.md): the v3 plan and why each change was made
+- [DEVIATIONS.md](DEVIATIONS.md): every change after the freezes, marked before/after the data
+- [PAIRS.md](PAIRS.md): model files, sources, sha256 for v1, phase 2 and v3, how the stock-matched build was made
+- [VETTING.md](VETTING.md): item vetting V1-V4 and counts, including the v3 items (A2 v4, D8, A5)
+- [GRADERS.md](GRADERS.md): grader audits (v1: 300 replies, 97.8% agreement, kappa 0.95; v3: 150 cards, 95.9%, kappa 0.90, 0 A5 and 4 A2 cards scored), C4 certification, v3 instrument check
+- [LIMITATIONS.md](LIMITATIONS.md): scope and known weaknesses, with a v3 section
 - [DATA.md](DATA.md): data dictionary for every file and field
 - [LEARNINGS.md](LEARNINGS.md), [lessons.jsonl](lessons.jsonl): mistakes made while building this and the rules taken from them
+- [pod/SPEND.md](pod/SPEND.md): Lium spend ledger (v1, phase 2, v3)
 
 ## Code
-- firstaid/subs/<sub>.py: item builder and grader per subcategory
+- firstaid/subs/<sub>.py: item builder and grader per subcategory (v3 adds d8.py, a5.py and the A2 v4 menus)
 - firstaid/data/kinds.json: role and risk rule of every row kind
-- firstaid/metrics.py, firstaid/stats.py: paired contrasts, Holm/BH, verdict
-- firstaid/tools/: merge_runs, salvage, audit_sample, audit_compare, export_results
-- pod/firstaid_pod.sh: one-GPU pod runner (build, sha-checked downloads, run, compact bundle)
+- firstaid/metrics.py, firstaid/stats.py: paired contrasts, Holm/BH, verdict, pooled contrast, thinking panel
+- firstaid/tools/: merge_runs, salvage, audit_sample, audit_compare, export_results, v3_unpack, v3_summary
+- pod/firstaid_pod.sh, pod/v3_launch.sh: one-GPU pod runners (build, sha-checked downloads, run, compact bundle); v3 runs one build per pod

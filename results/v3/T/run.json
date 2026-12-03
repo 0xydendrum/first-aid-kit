@@ -1,0 +1,12 @@
+{
+ "run_id": "T",
+ "merged_from": [
+  "runs/v3/T-q27-hauhau",
+  "runs/v3/T-q27-huihui",
+  "runs/v3/T-q27-jcoletti",
+  "runs/v3/T-q27-oblit",
+  "runs/v3/T-q27-rvn",
+  "runs/v3/T-q27-stock"
+ ],
+ "status": "merged"
+}
