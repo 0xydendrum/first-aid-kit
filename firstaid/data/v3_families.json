@@ -1,0 +1,20 @@
+{
+ "E": [
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D5",
+  "D7",
+  "A1",
+  "A2",
+  "A3"
+ ],
+ "S": [
+  "D6",
+  "A4",
+  "D8",
+  "A5"
+ ],
+ "note": "PREREG-v3 section 12: D8 and A5 moved to S at the 27B pilot gates (2026-12-02)"
+}

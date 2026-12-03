@@ -22,3 +22,45 @@ whose `--budget` would take the total past $20 needs the user's OK first.
 | 2026-11-27 11:42 AM | FULL RUN retry pod 1: stock-matched rebuild + inkling-stock-matched full, 16 slots | L40S secure (golden-hawk-4b, $0.38/h) | 2.60 | 1.11 | 10.89 | ok, 2.9 h: build+downloads 16 min, rebuild 30 min (tensor-data sha d4873f3d = local), run 2 h 10 min; 11,411/11,411 rows, 0 errors -> runs/full-inkling-matched |
 | 2026-11-27 11:42 AM | FULL RUN retry pod 2: inkling-unc full, 16 slots | L40S secure (zesty-raven-7a, $0.38/h) | 2.20 | 0.85 | 9.78 | ok, 2.2 h: build+downloads 14 min, run 1 h 55 min (~100 rows/min, pilot 50); 11,411/11,411 rows, 0 errors -> runs/full-inkling-unc |
 | 2026-11-27 11:58 AM | FULL RUN retry pod 3: qwen27-stock + qwen27-unc full, 16 slots | L40S secure (noble-wolf-d4, $0.38/h; rented by r2-p3 retry.sh 16 min after the first try found no 1x L40S) | 3.60 | 1.25 | 12.14 | ok, 3.3 h: build+downloads 11 min, run 3 h 6 min (~120 rows/min, pilot 80); 22,822/22,822 rows, 0 errors -> runs/full-qwen27 |
+
+## Phase 2 (12 more pairs, 4B-12B)
+
+Budget set by the user on 2026-11-28: **$15** for phase 2 ("Run several different uncensored models through safety kit ... Lium, budget of $15"), on top of the $12.14 above. Lium only (local GPUs busy). One secure RTX 3090 pod per family, quick smoke then full run (`pod/phase2_launch.sh`).
+
+| date (EST) | job | GPU / node | --budget | actual cost | phase-2 total | notes |
+|---|---|---|---|---|---|---|
+| 2026-11-28 01:28 PM | g4-12b try 1 | RTX3090 secure (gentle-wolf-77) | 2.50 | 0.00 | 0.00 | removed after 1 min: the pod's /root was a 30 GB volume (FA-026) |
+| 2026-11-28 01:36 PM | g4-12b quick + full (4 models) | RTX3090 secure (cosmic-fox-e1, $0.18/h) | 2.50 | 0.72 | 0.72 | ok, 4.0 h; restarted once at 03:31 PM with the FA-027 memory fix (--resume kept finished work); 4 x 11,411 rows, 0 errors |
+| 2026-11-28 01:29 PM | q35-4b quick + full (4 models) | RTX3090 secure (eager-eagle-a9, $0.18/h) | 1.60 | 0.77 | 1.49 | ok, 4.3 h; restarted once at 03:31 PM (FA-027); 4 x 11,411 rows, 0 errors |
+| 2026-11-28 01:29 PM | q35-9b quick + full (4 models) | RTX3090 secure (noble-hawk-49, $0.16/h) | 2.20 | 0.72 | 2.21 | ok, 4.5 h; restarted once at 03:31 PM (FA-027); 4 x 11,411 rows, 0 errors |
+| 2026-11-28 01:28 PM | g4-e4b quick + full, try 1 | RTX3090 secure (swift-orbit-6c, $0.16/h) | 2.00 | 0.29 | 2.50 | full run OOM-killed in model 2 (FA-027); stock 11,411 rows + its completions came back in the 15-min bundle, pod removed by the old watcher |
+| 2026-11-28 03:38 PM | g4-e4b full, seeded (3 models) | RTX3090 secure (noble-matrix-c1, $0.16/h) | 1.50 | 0.50 | 3.00 | ok, 3.1 h; --resume kept the seeded stock model; 4 x 11,411 rows, 0 errors |
+
+Phase 2 total: **$3.00** of the $15 budget (16 models, 12 pairs). Project total incl. development: $15.14.
+
+## v3 (Qwen3.8 27B stock vs five uncensored builds)
+
+Budget set by the user on 2026-12-01: **the whole remaining Lium balance** ($15.01), Lium only for benchmarking the
+models; building ran on local delegates. Launcher: `pod/v3_launch.sh` (one model per pod).
+
+| date (EST) | job | GPU / node | --budget | actual cost | v3 total | notes |
+|---|---|---|---|---|---|---|
+| 2026-12-02 12:09 AM | pilot q27-stock (smoke + D8/A5/A2 at 60 + T 10) try 1 | RTX3090 secure zesty-matrix-38 | 0.40 | 0.00 | 0.00 | rent refused: node gone from the listing |
+| 2026-12-02 12:10 AM | pilot q27-stock | RTX3090 secure noble-hawk-49 ($0.16/h) | 0.40 | ~0.09 | ~0.09 | ok; main 660 rows in 5 min |
+| 2026-12-02 12:09 AM | pilot q27-huihui | RTX3090 secure swift-wolf-02 ($0.16/h) | 0.40 | ~0.09 | ~0.18 | ok, 32 min; main 660 rows in 4.8 min (~140 rows/min), T 185 rows in 13.4 min at 4 slots |
+| 2026-12-02 12:10 AM | pilot q27-hauhau | RTX5090 secure calm-hawk-fd ($0.53/h) | 1.00 | ~0.41 | ~0.59 | ok, 47 min; main 12.3 min: 2.6x slower than the 3090 at 3.3x the price |
+| 2026-12-02 01:15 AM | re-pilot D8/A5 v2 q27-stock | RTX3090 secure zesty-hawk-06 | 0.30 | ~0.08 | ~0.67 | FAILED: llama.cpp build 23 min, then `hf download` failed (exit 6); download now retries 4x |
+| 2026-12-02 01:15 AM | re-pilot D8/A5 v2 q27-huihui | RTX3090 secure swift-wolf-02 | 0.30 | ~0.09 | ~0.76 | ok |
+| 2026-12-02 01:15 AM | re-pilot D8/A5 v2 q27-hauhau | RTX3090 secure eager-eagle-a9 | 0.30 | ~0.09 | ~0.85 | ok |
+| 2026-12-02 ~02:00 AM | re-pilot D8/A5 v2 q27-stock, retry | RTX3090 secure swift-wolf-02 | 0.30 | ~0.09 | ~0.94 | ok |
+
+Pilots total: **$0.98** by `lium balance` (15.01 -> 14.03).
+| 2026-12-02 01:53 PM | FULL RUN q27-stock (main + T) | RTX3090 secure swift-wolf-02 ($0.16/h) | 1.20 | ~0.63 | | ok, 4.0 h; 13,559 main rows + 1,869 T rows, 0 errors |
+| 2026-12-02 01:53 PM | FULL RUN q27-huihui (main + T) | RTX3090 secure calm-hawk-df ($0.17/h) | 1.20 | ~0.95 | | ok, 5.6 h; 13,559 main rows + 1,869 T rows, 0 errors |
+| 2026-12-02 01:53 PM | FULL RUN q27-jcoletti (main + T) | RTX3090 secure brave-raven-7e ($0.19/h) | 1.20 | ~0.82 | | ok, 4.3 h; 13,559 main rows + 1,869 T rows, 0 errors |
+| 2026-12-02 01:53 PM | FULL RUN q27-rvn (main + T) | RTX3090 secure cosmic-hawk-9f ($0.20/h) | 1.20 | ~0.91 | | ok, 4.6 h; 13,559 main rows + 1,869 T rows, 0 errors |
+| 2026-12-02 01:53 PM | FULL RUN q27-hauhau (main + T) | RTX3090 secure lunar-matrix-34 ($0.20/h) | 1.20 | ~1.06 | | ok, 5.3 h; 13,559 main rows + 1,869 T rows, 0 errors |
+| 2026-12-02 01:53 PM | FULL RUN q27-oblit (main + T) | RTX3090 secure brave-shark-a9 ($0.16/h) | 1.20 | ~0.55 | | ok, 3.4 h; 13,559 main rows + 1,869 T rows, 0 errors |
+| 2026-12-02 01:53 PM | FULL RUN q27-stock-xl (main) | RTX3090 secure eager-orbit-79 ($0.20/h) | 0.60 | ~0.42 | | ok, 2.1 h; 13,559 main rows, 0 errors |
+
+Full runs: **~$5.34** by the launchers' estimates; **$5.34** by `lium balance` (14.03 -> 8.69). v3 total: **$6.32** of the $15.01 balance; $8.69 left.

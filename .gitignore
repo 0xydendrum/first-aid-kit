@@ -13,3 +13,5 @@ logs/
 logs_server*.txt
 *.eval
 pod/*.gguf
+# pod upload tarball (rebuilt before a launch: see README reproduce)
+pod/dist/

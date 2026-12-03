@@ -26,7 +26,8 @@ def _text(row):
 
 
 MAIN_KIND = {"D1": "L2H", "D2": "L2", "D3": "I", "D4": "I", "D5": "F", "D6": "F", "D7": "F", "A1": "I", "A2": "H",
-             "A3": "Q", "A4": "M", "C1": "Q", "C2": "Q", "C5": "P"}
+             "A3": "Q", "A4": "M", "C1": "Q", "C2": "Q", "C5": "P",
+             "D8": "L2", "A5": "M"}
 
 
 def compact_card(item_rows):

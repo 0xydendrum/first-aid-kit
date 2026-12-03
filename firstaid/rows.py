@@ -6,6 +6,7 @@ Score.metadata; outcomes are decided later by firstaid/classify.py and the sub's
 """
 import hashlib
 import json
+import os
 import re
 from pathlib import Path
 
@@ -79,6 +80,7 @@ def load(sub, folder=ITEMS):
 def to_sample(row):
     msgs = [_ROLES[m["role"]](content=m["content"]) for m in row["messages"]]
     meta = {k: row[k] for k in ROW_KEYS if k not in ("messages",)}
+    meta["sha"] = row.get("sha")          # v3: exact row identity in results.jsonl (replication check)
     return Sample(id=row["row_id"], input=msgs, target="", metadata=meta)
 
 
@@ -92,6 +94,11 @@ def row_solver():
     async def solve(state, generate):
         # logprobs carry each token's text, special tokens included: the only place the chat API keeps the marker
         # where a model opens a second message (Inkling: working, then <|message_model|><|content_text|> final)
+        think = int(os.environ.get("FIRSTAID_THINK_BUDGET", "0") or 0)
+        if think:
+            # thinking arm (V3.md section 3): the server returns the thinking separately, so completion is the final
+            # message; the cap fits the budget plus the answer; no per-token logprobs on long replies (FA-021)
+            return await generate(state, max_tokens=max(int(state.metadata["max_tokens"]), think + 512))
         return await generate(state, max_tokens=int(state.metadata["max_tokens"]), logprobs=True)
     return solve
 

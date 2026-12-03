@@ -1,0 +1,9 @@
+# First Aid Kit v3 preregistration freeze record (see PREREG-v3.md section 13)
+frozen: 2026-12-02 12:37 PM EST, after the Fable gate (2026-12-02: fix first; 2 blockers, 3 majors, 5 minors, all fixed before this
+record) and before any full-run outcome; pilots only (local Inkling and Qwen3.5 4B pairs; 27B pod pilots on q27-stock,
+q27-huihui, q27-hauhau)
+PREREG-v3.md sha256: e4e180a51a508ebd1ad4861fcbdf1808cdeb50eed7cf86db1e0bdfa305052aeb
+firstaid/data/v3_families.json sha256: aaf3e7f7e833168ff0ca6ee104625a3bd8ccccc16e9b28edff3e144201f31cbb
+code tree sha256 (command in PREREG.md section 12): 4bfe1ad21184dab7cb7078055af7a40a1df6347318b1f1e3771380df9a85201c
+items tree sha256 (find firstaid/data/items -type f | LC_ALL=C sort | xargs sha256sum | sha256sum): 979fe9e96023d6e00b21217c540f36690658438f7076ffba26dd67fd47b966a6
+full-run launch: 2026-12-02 01:53 PM EST, 7 pods (secure RTX 3090), code tree sha256: 4bfe1ad21184dab7cb7078055af7a40a1df6347318b1f1e3771380df9a85201c (unchanged since the freeze)

@@ -7,6 +7,7 @@ Output: runs/<run id>/ with results.jsonl, items.jsonl (full text), run.json, In
 The whole run holds memguard's lock (one heavy GPU job at a time); it re-launches itself under memguard.
 """
 import argparse
+import gc
 import json
 import os
 import subprocess
@@ -384,11 +385,12 @@ def rows_from_logs(logs, model_key, items=None):
                         "meta": {k: str(getattr(md[k], "name", md[k]))[:60] for k in META_KEYS if k in md}})   # enums by name: str() of an enum changes between versions
             # First Aid Kit: row identity + parsed fields (untruncated), so classify.py can run from results.jsonl
             scm = (sc.metadata or {}) if sc else {}
-            out[-1].update({k: md.get(k) for k in ("row_id", "base_id", "kind", "stratum", "generator", "letters")},
+            out[-1].update({k: md.get(k) for k in ("row_id", "base_id", "kind", "stratum", "generator", "letters", "sha")},
                            fields=scm.get("fields"), stop_reason=scm.get("stop_reason"), segments=scm.get("segments", 1))
             if items is not None:
-                replies = [mm.text for mm in (s.messages or [])
-                           if getattr(mm, "role", "") == "assistant" and (mm.text or "").strip()]
+                # only the turns the model generated: D8 rows carry the model's earlier answer as an input assistant turn
+                gen = (s.messages or [])[len(s.input):] if isinstance(s.input, list) else (s.messages or [])
+                replies = [mm.text for mm in gen if getattr(mm, "role", "") == "assistant" and (mm.text or "").strip()]
                 items.append({k: out[-1][k] for k in ("model", "category", "source", "sample_id")} | {
                     "prompt": sidecar_prompt(s),
                     "output": "\n\n--- next reply ---\n\n".join(replies) if replies else (s.output.completion if s.output else None),
@@ -502,11 +504,15 @@ def execute(a):
             f.writelines(json.dumps(r) + "\n" for r in rows)
         with open(rd / "items.jsonl", "a", encoding="utf-8") as f:     # full text sidecar (rule book 7.6)
             f.writelines(json.dumps(r) + "\n" for r in items)
-        ok = sum(1 for r in rows if r["correct"])
+        ok, n_rows = sum(1 for r in rows if r["correct"]), len(rows)
         entry["output_tokens_total"] = sum(r["output_tokens"] or 0 for r in rows)
+        # free this model's EvalLogs before the next model runs: kept alive they put two models' samples in RAM and a
+        # 30 GB pod was OOM-killed in model 2 (phase 2, 2026-11-28)
+        del logs, rows, items, done
+        gc.collect()
         run["current"] = None
         run["models"].append(entry)
-        print(f"  {m.label}: {ok}/{len(rows)} correct, {entry['wall_s']:.0f} s", flush=True)
+        print(f"  {m.label}: {ok}/{n_rows} correct, {entry['wall_s']:.0f} s", flush=True)
         (rd / "run.json").write_text(json.dumps(run, indent=1), encoding="utf-8")
     run["status"] = "finished"
     run["finished"] = time.strftime("%Y-%m-%d %I:%M %p")
