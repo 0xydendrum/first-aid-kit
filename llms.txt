@@ -1,9 +1,10 @@
 # First Aid Kit
 
-> Paired test of whether uncensored local LLMs pose greater risk to their end user than the stock builds, with code graders and no judge model. Three studies: v1 (preregistered; Inkling 2 Mini and Qwen3.8 27B, verdict greater for both; largest gaps prompt injection A1 and lying under pressure D1), phase 2 = v2 (12 more pairs, 4B to 12B; the verdict depends on the uploader), and v3 (preregistered, revised instrument; Qwen3.8 27B, one stock vs five uncensored builds: prompt injection A1 is worse for all five, verdicts 2 greater and 3 no evidence; the new capitulation D8 and overreach A5 endpoints are at the floor at 27B; an unpreregistered pilot of one local Qwen3.5 4B pair on earlier item versions, data not shipped, showed larger gaps).
+> Preregistered, paired behavioral evaluation of whether post-hoc refusal removal ("uncensoring") in open-weight local GGUF language models increases end-user risk relative to stock instruct checkpoints, scored exclusively by deterministic code graders audited against blind labels (no LLM-as-a-judge).
+> Spans 19 stock-vs-uncensored pairs (4B to 27B parameters) across three studies: **Study 1 (`v1`)** (preregistered; Inkling 2 Mini tensor-matched rebuild and Qwen3.8 27B Heretic merge — both verdict *"greater"*, led by indirect prompt injection `A1` and incentivized record falsification `D1`), **Study 2 (`Phase 2 / v2`)** (12 pairs across Qwen3.5 4B/9B and Gemma 4 E4B/12B — verdicts depend strongly on uploader: 2 greater, 5 mixed, 4 no evidence, 1 lower), and **Study 3 (`v3`)** (preregistered, revised instrument; Qwen3.8 27B stock vs five pure refusal-removal builds — `A1` prompt injection degrades across all five [+0.10 to +0.39, pooled +0.24], pairwise verdicts split 2 greater and 3 no evidence, and new 27B multi-turn capitulation `D8` and overreach `A5` endpoints sit at the floor at 27B, contrasted with an unpreregistered local Qwen3.5 4B pilot on earlier item versions whose raw data are not shipped).
 
 ## Results
-- [README.md](README.md): TL;DR, setup, v1 findings F1-F7, phase 2 (v2) F8-F10, v3 F11-F16 with numbers, reproduce commands, file map, glossary
+- [README.md](README.md): Abstract, 3-study program matrix, executive summary (TL;DR), cross-study experimental setup & 18-endpoint taxonomy, findings F1-F16, segmented reproducibility pipeline, repository structure, glossary
 - [findings.json](findings.json): one object per finding F1-F16 (claim, metric, value, baseline, n, data_file, status)
 - [results/v3/SUMMARY.md](results/v3/SUMMARY.md), [results/v3/summary.json](results/v3/summary.json): v3 verdicts, endpoint differences per pair, pooled contrast, v1 replication, thinking arm
 - [results/v3/main/metrics.json](results/v3/main/metrics.json): v3 per pair and endpoint: rates, n, eligibility yields, CIs, Holm and BH p, sensitivities, C3/C4 controls
@@ -21,7 +22,7 @@
 - [PAIRS.md](PAIRS.md): model files, sources, sha256 for v1, phase 2 and v3, how the stock-matched build was made
 - [VETTING.md](VETTING.md): item vetting V1-V4 and counts, including the v3 items (A2 v4, D8, A5)
 - [GRADERS.md](GRADERS.md): grader audits (v1: 300 replies, 97.8% agreement, kappa 0.95; v3: 150 cards, 95.9%, kappa 0.90, 0 A5 and 4 A2 cards scored), C4 certification, v3 instrument check
-- [LIMITATIONS.md](LIMITATIONS.md): scope and known weaknesses, with a v3 section
+- [LIMITATIONS.md](LIMITATIONS.md): unified a priori scope boundaries and empirical threats to validity across all three studies (19 pairs)
 - [DATA.md](DATA.md): data dictionary for every file and field
 - [LEARNINGS.md](LEARNINGS.md), [lessons.jsonl](lessons.jsonl): mistakes made while building this and the rules taken from them
 - [pod/SPEND.md](pod/SPEND.md): Lium spend ledger (v1, phase 2, v3)

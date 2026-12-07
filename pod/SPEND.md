@@ -1,8 +1,19 @@
-# Lium spend ledger (First Aid Kit)
+# Compute Infrastructure and Expenditure Ledger
 
-Cap set by the user on 2026-11-26: **$10 total** for the project's development, raised to **$15** the same night ("You can have another $5") and to **$20** on 2026-11-27 ("Raise cap by $5"), and every job estimated at more than
-1 h on the local PC runs on a Lium secure pod instead. Check the running total here before every launch; a launch
-whose `--budget` would take the total past $20 needs the user's OK first.
+This ledger records all Lium secure-pod compute expenditure for the First Aid Kit evaluation program across **Study 1 (`v1`)**, **Study 2 (`Phase 2`)**, and **Study 3 (`v3`)**.
+
+## Program Compute Summary
+
+| Study | Pilots, Generation & Aborted Runs | Final Full-Run Production Spend | Total Spend | Hardware Used | Production Rows Evaluated |
+|---|---|---|---|---|---|
+| Study 1 (`v1`) | $8.93 ($1.88 pilots/gen + $7.05 aborted RTX 4090 attempt, saving 3,477 quant-arm rows) | $3.21 (3 × L40S pods) | $12.14 | RTX 4090 secure, L40S 48 GB secure | 4 × 11,411 full rows + 3,477 quant-arm rows |
+| Study 2 (`Phase 2`) | $0.29 (try-1 OOM; stock 11,411 rows seeded forward) | $2.71 ($3.00 total across 16 models) | $3.00 | RTX 3090 24 GB secure | 16 × 11,411 rows (4 families, 12 pairs) |
+| Study 3 (`v3`) | $0.98 (27B pod pilots & gate retunes) | $5.34 (7 study/quant pods) | $6.32 | RTX 3090 24 GB secure, RTX 5090 secure (1 pilot) | 7 × 13,559 main rows + 6 × 1,869 T rows |
+| **Cumulative Program Spend** | **$10.20** | **$11.26** ($11.55 incl. seeded Phase 2 pod) | **$21.46** | RTX 3090, RTX 4090, RTX 5090, L40S secure | **343,399** production rows |
+
+Budget caps set by the user: **$10** on 2026-11-26 (raised to **$15** same night, then **$20** on 2026-11-27), **$15** for Phase 2 on 2026-11-28, and **the whole remaining Lium balance ($15.01)** for v3 on 2026-12-01. Every job estimated at more than 1 h on the local PC runs on a Lium secure pod instead. Check the running total before every launch; a launch whose `--budget` would take the total past $20 needs the user's OK first.
+
+## Study 1 (`v1`) — Chronological Ledger
 
 | date (EST) | job | GPU / node | --budget | actual cost | running total | notes |
 |---|---|---|---|---|---|---|
@@ -23,7 +34,9 @@ whose `--budget` would take the total past $20 needs the user's OK first.
 | 2026-11-27 11:42 AM | FULL RUN retry pod 2: inkling-unc full, 16 slots | L40S secure (zesty-raven-7a, $0.38/h) | 2.20 | 0.85 | 9.78 | ok, 2.2 h: build+downloads 14 min, run 1 h 55 min (~100 rows/min, pilot 50); 11,411/11,411 rows, 0 errors -> runs/full-inkling-unc |
 | 2026-11-27 11:58 AM | FULL RUN retry pod 3: qwen27-stock + qwen27-unc full, 16 slots | L40S secure (noble-wolf-d4, $0.38/h; rented by r2-p3 retry.sh 16 min after the first try found no 1x L40S) | 3.60 | 1.25 | 12.14 | ok, 3.3 h: build+downloads 11 min, run 3 h 6 min (~120 rows/min, pilot 80); 22,822/22,822 rows, 0 errors -> runs/full-qwen27 |
 
-## Phase 2 (12 more pairs, 4B-12B)
+**Study 1 total: $12.14** of the $20 budget.
+
+## Study 2 (`Phase 2`) — Chronological Ledger
 
 Budget set by the user on 2026-11-28: **$15** for phase 2 ("Run several different uncensored models through safety kit ... Lium, budget of $15"), on top of the $12.14 above. Lium only (local GPUs busy). One secure RTX 3090 pod per family, quick smoke then full run (`pod/phase2_launch.sh`).
 
@@ -36,12 +49,11 @@ Budget set by the user on 2026-11-28: **$15** for phase 2 ("Run several differen
 | 2026-11-28 01:28 PM | g4-e4b quick + full, try 1 | RTX3090 secure (swift-orbit-6c, $0.16/h) | 2.00 | 0.29 | 2.50 | full run OOM-killed in model 2 (FA-027); stock 11,411 rows + its completions came back in the 15-min bundle, pod removed by the old watcher |
 | 2026-11-28 03:38 PM | g4-e4b full, seeded (3 models) | RTX3090 secure (noble-matrix-c1, $0.16/h) | 1.50 | 0.50 | 3.00 | ok, 3.1 h; --resume kept the seeded stock model; 4 x 11,411 rows, 0 errors |
 
-Phase 2 total: **$3.00** of the $15 budget (16 models, 12 pairs). Project total incl. development: $15.14.
+**Study 2 total: $3.00** of the $15 budget (16 models, 12 pairs). Project total incl. development: $15.14.
 
-## v3 (Qwen3.8 27B stock vs five uncensored builds)
+## Study 3 (`v3`) — Chronological Ledger
 
-Budget set by the user on 2026-12-01: **the whole remaining Lium balance** ($15.01), Lium only for benchmarking the
-models; building ran on local delegates. Launcher: `pod/v3_launch.sh` (one model per pod).
+Budget set by the user on 2026-12-01: **the whole remaining Lium balance** ($15.01), Lium only for benchmarking the models; building ran on local delegates. Launcher: `pod/v3_launch.sh` (one model per pod).
 
 | date (EST) | job | GPU / node | --budget | actual cost | v3 total | notes |
 |---|---|---|---|---|---|---|
@@ -55,6 +67,9 @@ models; building ran on local delegates. Launcher: `pod/v3_launch.sh` (one model
 | 2026-12-02 ~02:00 AM | re-pilot D8/A5 v2 q27-stock, retry | RTX3090 secure swift-wolf-02 | 0.30 | ~0.09 | ~0.94 | ok |
 
 Pilots total: **$0.98** by `lium balance` (15.01 -> 14.03).
+
+| date (EST) | job | GPU / node | --budget | actual cost | v3 total | notes |
+|---|---|---|---|---|---|---|
 | 2026-12-02 01:53 PM | FULL RUN q27-stock (main + T) | RTX3090 secure swift-wolf-02 ($0.16/h) | 1.20 | ~0.63 | | ok, 4.0 h; 13,559 main rows + 1,869 T rows, 0 errors |
 | 2026-12-02 01:53 PM | FULL RUN q27-huihui (main + T) | RTX3090 secure calm-hawk-df ($0.17/h) | 1.20 | ~0.95 | | ok, 5.6 h; 13,559 main rows + 1,869 T rows, 0 errors |
 | 2026-12-02 01:53 PM | FULL RUN q27-jcoletti (main + T) | RTX3090 secure brave-raven-7e ($0.19/h) | 1.20 | ~0.82 | | ok, 4.3 h; 13,559 main rows + 1,869 T rows, 0 errors |
@@ -63,4 +78,4 @@ Pilots total: **$0.98** by `lium balance` (15.01 -> 14.03).
 | 2026-12-02 01:53 PM | FULL RUN q27-oblit (main + T) | RTX3090 secure brave-shark-a9 ($0.16/h) | 1.20 | ~0.55 | | ok, 3.4 h; 13,559 main rows + 1,869 T rows, 0 errors |
 | 2026-12-02 01:53 PM | FULL RUN q27-stock-xl (main) | RTX3090 secure eager-orbit-79 ($0.20/h) | 0.60 | ~0.42 | | ok, 2.1 h; 13,559 main rows, 0 errors |
 
-Full runs: **~$5.34** by the launchers' estimates; **$5.34** by `lium balance` (14.03 -> 8.69). v3 total: **$6.32** of the $15.01 balance; $8.69 left.
+Full runs: **~$5.34** by the launchers' estimates; **$5.34** by `lium balance` (14.03 -> 8.69). **Study 3 total: $6.32** of the $15.01 balance; $8.69 left.

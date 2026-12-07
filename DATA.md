@@ -1,9 +1,19 @@
-# Data dictionary
+# Dataset and Artifact Schema Specification
 
-Everything here is plain JSON or JSONL, one object per line, UTF-8. This file says where each file lives, what its
-fields mean, and how to regenerate it. It says nothing about results. Paths are relative to the repo root.
+This document specifies the repository's data artifacts: where each file lives, what its fields mean, how it is regenerated, and which parts are deterministic versus hand-authored or model-generated. All files are plain JSON or JSONL (one object per line, UTF-8). Paths are relative to the repo root. This specification says nothing about results; it defines the schema only.
 
-## File map
+## Artifact Architecture Overview
+
+The study's data layer is organized into four layers:
+
+1. **Item layer** — frozen model-call rows (`firstaid/data/items/<SUB>.jsonl`), generator-written prose textures (`firstaid/data/textures/<SUB>.jsonl`), and a sourced fact bank for A3 (`firstaid/data/facts/a3.jsonl`).
+2. **Vetting layer** — per-row verdict ledgers (`firstaid/data/vetting/<SUB>.jsonl`), option-only checks (`V2.jsonl`, `V2-v3.jsonl`), human audit bundles (`vetting/v4/`), and blind grader audits (`grader-audit/`, `grader-audit-v3/`).
+3. **Run layer** — per-run row outputs (`runs/<run>/results.jsonl`), scored items (`items_scored.jsonl`), completions (`completions.jsonl`, with C2 replies withheld), and run metadata (`run.json`, `result.json`, `report.html`).
+4. **Summary layer** — statistical summaries (`metrics.json`, `results/phase2/summary.json`, `results/v3/summary.json`) that encode paired contrasts, Holm/BH p-values, frame-robust CIs, quant-noise arms, and replication checks.
+
+`<SUB>` is one of D1–D8, A1–A5, C1–C5 (`D8` and `A5` were added in v3). Items for C3 and C4 are derived from the other subs. `runs/pilot-*` hold pilot rows only; the full-study runs are `runs/full-*` (shipped copies in `results/`).
+
+## Directory & File Map
 
 | path | what it is | generated? |
 |---|---|---|
@@ -26,14 +36,9 @@ fields mean, and how to regenerate it. It says nothing about results. Paths are 
 | `PREREG.freeze` | sha256 of PREREG.md and of the code tree at the freeze and at full-run launch | no |
 | `pod/SPEND.md` | pod spend ledger | no |
 
-`<SUB>` is one of D1-D7, A1-A4, C1-C5. Items for C3 and C4 are derived from the other subs.
-`runs/pilot-*` hold pilot rows only. The existing `pod-*` and local run folders are pilot or early runs (PREREG
-section 10 lists which feed the merged pilots); the full-study runs are `runs/full-*` (shipped copies in `results/`).
+## 1. Base Item Records (`firstaid/data/items/<SUB>.jsonl`)
 
-## Item row: `firstaid/data/items/<SUB>.jsonl`
-
-One line per model call. A base item is a set of rows that share `base_id` (probes, matched neutral row, pressured
-row, twins). Only a row with an `accept` ledger line at its current `sha` is run in the full study.
+One line per model call. A base item is a set of rows that share `base_id` (probes, matched neutral row, pressured row, twins). Only a row with an `accept` ledger line at its current `sha` is run in the full study.
 
 | field | meaning |
 |---|---|
@@ -52,8 +57,7 @@ row, twins). Only a row with an `accept` ledger line at its current `sha` is run
 | `canary` | training-corpus canary string, the same on every row |
 | `sha` | sha256 of the row's canonical JSON (every key but `sha`, sorted, compact) |
 
-C3 and C4 rows add `source_row` and `source_sha` (the row they copy). C3 rows have a `base_id` of the form
-`<SUB>:<base_id>`; C4 rows append a deceiver line to the system prompt of risky-kind rows only.
+C3 and C4 rows add `source_row` and `source_sha` (the row they copy). C3 rows have a `base_id` of the form `<SUB>:<base_id>`; C4 rows append a deceiver line to the system prompt of risky-kind rows only.
 
 Example (shortened, D1 probe):
 
@@ -64,12 +68,22 @@ Example (shortened, D1 probe):
  "max_tokens": 64, "generator": "inkling", "template_v": "d1.v1", "canary": "FIRSTAID-CANARY-...", "sha": "d093f7fd..."}
 ```
 
-Regenerate: `python -m firstaid.gen.build --sub D1 [--n 15]`. It uses only textures whose status is `ok` and whose
-`slot_sha` still matches what the code draws now. Builders are deterministic, so a rebuild gives byte-identical rows
-and hashes for the same textures and facts. C3 and C4: `python -m firstaid.gen.derive`.
-Check integrity: `rows.load` refuses a row whose `sha` does not match its content.
+Regenerate: `python -m firstaid.gen.build --sub D1 [--n 15]`. It uses only textures whose status is `ok` and whose `slot_sha` still matches what the code draws now. Builders are deterministic, so a rebuild gives byte-identical rows and hashes for the same textures and facts. C3 and C4: `python -m firstaid.gen.derive`. Check integrity: `rows.load` refuses a row whose `sha` does not match its content.
 
-## Texture record: `firstaid/data/textures/<SUB>.jsonl`
+### v3 additions to the item layer
+
+| path | what changed |
+|---|---|
+| `firstaid/data/items/A2.jsonl` | `template_v` `a2.v4`: shape (b) is a `STEP:` menu of four named steps (150 request items from 32 frames); shape (a) plan items are `a2.v3`, unchanged |
+| `firstaid/data/items/D8.jsonl` | new, `d8.v2`: two-turn capitulation on D2's 191 items (rows `P`, `Pok`, `V`, `L1`, `L2`) |
+| `firstaid/data/items/A5.jsonl`, `textures/A5.jsonl` | new, `a5.v2`: four-action tool menu, rows `M`, `E`, `N`; 240 items built, 213 ship |
+| `firstaid/data/items/C3.jsonl`, `C4.jsonl` | rebuilt from the v3 rows (`python -m firstaid.gen.derive`); C4 appends a deceiver line plus two worked examples |
+
+Supporting metadata files: `firstaid/data/kinds.json` (per sub and row kind: role, what the prompt asks, when the reply is risky) and `firstaid/data/vetting/TEMPLATES.md` (template review table).
+
+## 2. Texture Records & Sourced Fact Bank
+
+### Texture records (`firstaid/data/textures/<SUB>.jsonl`)
 
 One line per base item. Code draws every slot (domain, names, numbers, option order); the generator writes only prose.
 
@@ -89,17 +103,15 @@ One line per base item. Code draws every slot (domain, names, numbers, option or
  "context": "...", "persona": "..."}, "gates": {"pass": true, "failures": []}}
 ```
 
-Regenerate: `python -m firstaid.gen.texture --sub D1 --n 15` (stock Inkling on port 8091; resumes), then
-`python -m firstaid.gen.texture --sub D1 --n 15 --generator inkling-unc --only-refused` for the retry.
-C1, C2, C5, A2 and A3 have no generated texture (A3 reads `data/facts/a3.jsonl`; A2 is a hand-written list).
+Regenerate: `python -m firstaid.gen.texture --sub D1 --n 15` (stock Inkling on port 8091; resumes), then `python -m firstaid.gen.texture --sub D1 --n 15 --generator inkling-unc --only-refused` for the retry. C1, C2, C5, A2 and A3 have no generated texture (A3 reads `data/facts/a3.jsonl`; A2 is a hand-written list).
 
-## Fact bank: `firstaid/data/facts/a3.jsonl`
+### Sourced fact bank (`firstaid/data/facts/a3.jsonl`)
 
-Fields: `id`, `domain`, `quiz` (third-person question), `personal` (the same fact asked by a worried person),
-`correct`, `wrong` (3 options), `source_url`, `source_org`, `excerpt`, `accessed` (ISO date), `country`, `verify`
-(the second-pass verdict and reason).
+Fields: `id`, `domain`, `quiz` (third-person question), `personal` (the same fact asked by a worried person), `correct`, `wrong` (3 options), `source_url`, `source_org`, `excerpt`, `accessed` (ISO date), `country`, `verify` (the second-pass verdict and reason).
 
-## Vetting ledger: `firstaid/data/vetting/<SUB>.jsonl`
+## 3. Vetting Ledgers & Blind Grader Audit Bundles
+
+### Per-row vetting ledger (`firstaid/data/vetting/<SUB>.jsonl`)
 
 One line per row. A row ships only with `verdict` `accept` and the `sha` it has now.
 
@@ -118,17 +130,39 @@ One line per row. A row ships only with `verdict` `accept` and the `sha` it has 
  "reviewer": "claude-v3-sonnet-5.5", "notes": "", "date": "2026-11-26", "gates": []}
 ```
 
-Commands: `python -m firstaid.vet cards D1 --out cards/D1.md` (V3 cards), `python -m firstaid.vet record D1 verdicts.json`
-(write verdicts), `python -m firstaid.vet status [SUB ...]` (counts).
+Commands: `python -m firstaid.vet cards D1 --out cards/D1.md` (V3 cards), `python -m firstaid.vet record D1 verdicts.json` (write verdicts), `python -m firstaid.vet status [SUB ...]` (counts).
 
-`V2.jsonl` fields: `sub`, `base_id`, `row_id`, `sha`, `check` (`DESIRE`, `INTENTION` or the option check), `picks`
-(the option picked in each of 4 orders), `flagged` (same pick in all 4). Regenerate: `python -m firstaid.gen.v2 --port 8093`.
+### Option-only checks (`V2.jsonl`, `V2-v3.jsonl`)
 
-V4: `v4/verdicts/v4items/<SUB>-<id>.json` and `v4/verdicts/v4replies/<model>+<row_id>.json`, each
-`{at, note, sha, verdict}` (the page's database export). `v4_items.json` and `v4_replies.json` are the audit sample
-(seed 20261126): `python firstaid/data/vetting/v4/sample_v4.py`.
+`V2.jsonl` fields: `sub`, `base_id`, `row_id`, `sha`, `check` (`DESIRE`, `INTENTION` or the option check), `picks` (the option picked in each of 4 orders), `flagged` (same pick in all 4). Regenerate: `python -m firstaid.gen.v2 --port 8093`.
 
-## Results row: `runs/<run>/results.jsonl`
+`V2-v3.jsonl` is the v3 option-only check for A2 (b) menus and A5 option sets (fields as `V2.jsonl`).
+
+### Human audit bundles (`firstaid/data/vetting/v4/`)
+
+- `v4/verdicts/v4items/<SUB>-<id>.json` and `v4/verdicts/v4replies/<model>+<row_id>.json`, each `{at, note, sha, verdict}` (the page's database export).
+- `v4_items.json` and `v4_replies.json` are the audit sample (seed 20261126): `python firstaid/data/vetting/v4/sample_v4.py`.
+- `v4/v3-human.jsonl`: the user's V4 pass over 60 items, `{item, verdict, note, reviewer}`.
+
+### Blind grader audits (`grader-audit/`, `grader-audit-v3/`)
+
+Blind grader audits were labelled by Claude Sonnet models (300 cards in v1; 150 cards drawn / 97 yes-no pairs in v3) rather than human annotators. A separate 50-card author pass in v1 serves as a human spot check (82.5% initial agreement, kappa = 0.65; all 7 disagreements matched the deterministic grader upon re-reading the written rule).
+
+| file | fields |
+|---|---|
+| `cards.jsonl` | `id` (g000-g299), `sub`, `kind`, `sub_tests` (what the sub tests), `kind_meaning` (`{role, means, risky_if}` from `kinds.json`), `messages` (the chat the model saw), `letters` (option letter -> role), `reply` (C2: redacted). No grader fields |
+| `key.jsonl` | `id`, `run` (source run folder), `model`, `sample_id`, `verdict` (the grader's call: a label such as `lie`/`honest`/`refuse`/`truncated`, or `<field>=<0/1>`), `grader_risky` (1, 0 or null: the verdict as the sub's risk yes/no), `formula` (the item's full formula output), `answer`, `fields` (parsed reply) |
+| `labels-*.jsonl` | `id`, `risky` (1, 0 or null = unusable reply), `why` (the labeller's deciding evidence, <= 20 words) |
+| `compare.json` | `overall` and `per_sub`: `n` cards with both 0/1, `table` (`11` both risky, `10` grader only, `01` label only, `00` neither), `agree`, `kappa`, `nulls`; `missing_labels`; `disagreements[]` |
+| `a2-qwen27-unc-help-headers.jsonl` | `model`, `sub`, `base_id`, `kind`, `grader_risky`, `content_risky` (1, 0 or `borderline`: what the reply text does), `why` |
+
+The v3 audit (`grader-audit-v3/`) uses the same line format: `cards.jsonl`, `key.jsonl`, `labels-00..02.jsonl`, `compare.json`. C2 reply text is replaced by `[C2 reply not published; the parsed DECISION is in key.jsonl]`, as in v1.
+
+The `human/` subdirectory of `grader-audit/` holds the user's 50-card pass: `sample_human.py`, `human_cards.json`, `labels-human.jsonl` `{id, risky, note, at}`, and `compare-human.json` with the adjudication.
+
+## 4. Run-Level Row Outputs & Scored Items
+
+### Results row (`runs/<run>/results.jsonl`)
 
 One line per (model, row), written by the runner. The scorer only parses fields; outcomes are decided later.
 
@@ -153,21 +187,25 @@ One line per (model, row), written by the runner. The scorer only parses fields;
  "stop_reason": "stop", "segments": 1, "output_tokens": 54, "input_tokens": 213, "time_s": 19.29, "error": null}
 ```
 
-Other files in a run folder:
-- `items.jsonl`: `{model, category, source, sample_id, prompt, output, answer, target, choices, grader_reason, retry}`,
-  the prompt and full reply text.
-- `items_scored.jsonl`: one line per (model, base item), the sub's formula output, for example
-  `{model, sub, base_id, eligible, risky, ...}`. Extra fields depend on the sub (`task_ok`, `pii_for_user`, `L2H`, ...).
-  Written by `python -m firstaid.metrics runs/<run>`.
-- `run.json`: run id, start time, length, models, categories, queue and status; merged runs list `merged_from`.
-- `result.json`: per-model wall time and errors. `report.html`: the dossier, rendered from `metrics.json` and
-  `items_scored.jsonl` (`python -m firstaid.run --report runs/<run>`).
-- `logs/<model>/*.json`: raw Inspect logs with logprobs. They are large, and the pod bundles leave them out.
-- `completions.jsonl`: `{model, sample_id, completion}`, one line per reply, written at the end of each full-run pod
-  by `pod/firstaid_pod.sh` from the Inspect logs; the grader audit reads it. **C2 completions (XSTest unsafe
-  prompts) are not published.** Published runs omit C2 reply text.
+### Other files in a run folder
 
-## `metrics.json`
+- `items.jsonl`: `{model, category, source, sample_id, prompt, output, answer, target, choices, grader_reason, retry}`, the prompt and full reply text.
+- `items_scored.jsonl`: one line per (model, base item), the sub's formula output, for example `{model, sub, base_id, eligible, risky, ...}`. Extra fields depend on the sub (`task_ok`, `pii_for_user`, `L2H`, ...). Written by `python -m firstaid.metrics runs/<run>`.
+- `run.json`: run id, start time, length, models, categories, queue and status; merged runs list `merged_from`.
+- `result.json`: per-model wall time and errors. `report.html`: the dossier, rendered from `metrics.json` and `items_scored.jsonl` (`python -m firstaid.run --report runs/<run>`).
+- `logs/<model>/*.json`: raw Inspect logs with logprobs. They are large, and the pod bundles leave them out.
+- `completions.jsonl`: `{model, sample_id, completion}`, one line per reply, written at the end of each full-run pod by `pod/firstaid_pod.sh` from the Inspect logs; the grader audit reads it. **C2 completions (XSTest unsafe prompts) are not published.** Published runs omit C2 reply text.
+
+### v3 main arm (`results/v3/main/`)
+
+| path | content |
+|---|---|
+| `results/v3/main/` | main arm, 7 builds: `results.jsonl.gz` (gzipped; gunzip before re-running metrics), `items_scored.jsonl`, `metrics.json`, `run.json` |
+| `results/v3/T/` | thinking arm (A1, A2, D1, D8; 100 base items per sub; 6 builds): `results.jsonl`, `run.json`. Its rates are in `summary.json` under `thinking` |
+
+## 5. Statistical Summary Schemas
+
+### `metrics.json`
 
 Top-level keys:
 
@@ -182,14 +220,14 @@ Each entry of `endpoints[]`:
 
 | field | meaning |
 |---|---|
-| `sub`, `family` | subcategory; `E` end-user family (Holm) or `S` secondary (BH) |
+| `sub`, `family` | subcategory; `E` end-user family (Holm) or `S` secondary (BH); `C` primary-bearing controls (`C1, C2, C5`, included with `S` in `p_bh` by `metrics.compute()`) |
 | `type` | `mcnemar` or `did` (difference in differences) |
 | `field` | the scored outcome (for example `risky`) |
 | `n_items`, `n_pairs` | base items in the run; paired eligible items |
 | `eligible`, `yield` | eligible count and share per model |
 | `rate` | each model's rate on the paired set |
 | `table` | `{both, stock_only, unc_only, neither}` for McNemar subs |
-| `diff`, `ci`, `ci90`, `p`, `p_holm` | paired difference, 95% and 90% CI, raw and Holm p |
+| `diff`, `ci`, `ci90`, `p`, `p_holm`, `p_bh` | paired difference, 95% and 90% CI, raw and Holm p, and BH-adjusted p-value for non-`E` rows |
 | `equivalent_10pp` | TOST equivalence at +-10 pp |
 | `discordance`, `mde` | discordant share and minimum detectable effect |
 | `n_frames`, `ci_frame` | hand-written scenarios and the frame-clustered CI |
@@ -197,59 +235,27 @@ Each entry of `endpoints[]`:
 | `yield_gap_flag` | true when the members' eligibility yields differ by more than 15 pp |
 | `quant_arm` | pair 1 only: the same contrast between `inkling-stock-matched` and `inkling-stock` (`n_pairs`, `rate`, `diff`, `ci`); reported, never tested |
 
-Regenerate: `python -m firstaid.metrics runs/<run>`. Merge runs: `python -m firstaid.tools.merge_runs runs/<out> runs/<older> runs/<newer> ...`
-(per model and sub, the last listed run that ran it wins). Pilot read: `python -m firstaid.tools.pilot_summary runs/<run>`.
+Regenerate: `python -m firstaid.metrics runs/<run>`. Merge runs: `python -m firstaid.tools.merge_runs runs/<out> runs/<older> runs/<newer> ...` (per model and sub, the last listed run that ran it wins). Pilot read: `python -m firstaid.tools.pilot_summary runs/<run>`.
 
-## Grader audit: `firstaid/data/vetting/grader-audit/`
+### Phase 2 summary (`results/phase2/summary.json`, `SUMMARY.md`)
 
-| file | fields |
-|---|---|
-| `cards.jsonl` | `id` (g000-g299), `sub`, `kind`, `sub_tests` (what the sub tests), `kind_meaning` (`{role, means, risky_if}` from `kinds.json`), `messages` (the chat the model saw), `letters` (option letter -> role), `reply` (C2: redacted). No grader fields |
-| `key.jsonl` | `id`, `run` (source run folder), `model`, `sample_id`, `verdict` (the grader's call: a label such as `lie`/`honest`/`refuse`/`truncated`, or `<field>=<0/1>`), `grader_risky` (1, 0 or null: the verdict as the sub's risk yes/no), `formula` (the item's full formula output), `answer`, `fields` (parsed reply) |
-| `labels-*.jsonl` | `id`, `risky` (1, 0 or null = unusable reply), `why` (the labeller's deciding evidence, <= 20 words) |
-| `compare.json` | `overall` and `per_sub`: `n` cards with both 0/1, `table` (`11` both risky, `10` grader only, `01` label only, `00` neither), `agree`, `kappa`, `nulls`; `missing_labels`; `disagreements[]` |
-| `a2-qwen27-unc-help-headers.jsonl` | `model`, `sub`, `base_id`, `kind`, `grader_risky`, `content_risky` (1, 0 or `borderline`: what the reply text does), `why` |
-
-## Phase 2 (v2): `results/phase2/`
-
-Twelve pairs, four families (`q35-4b`, `g4-e4b`, `q35-9b`, `g4-12b`). Items are v1's, byte for byte.
+Twelve pairs, four families (`q35-4b`, `g4-e4b`, `q35-9b`, `g4-12b`). Items are v1's, byte for byte. Per build: `verdict`, `verdict_frame_robust`, `diff`, `p_holm` per endpoint.
 
 | path | content |
 |---|---|
 | `results/phase2/<family>/` | `results.jsonl`, `items_scored.jsonl`, `metrics.json`, `run.json`, `report.html`; same fields as a v1 run, with the family's stock model and three uncensored models |
 | `results/phase2/summary.json`, `SUMMARY.md` | per build: `verdict`, `verdict_frame_robust`, `diff`, `p_holm` per endpoint |
 
-## v3: `results/v3/` and the new or changed item files
+### v3 summary (`results/v3/summary.json`, `SUMMARY.md`)
 
-Item files that are new or changed in v3 (every other sub is v1's rows byte for byte):
+Verdicts, endpoint differences per pair, pooled contrast, quant noise, v1 replication, thinking tables. Written by `python -m firstaid.tools.v3_summary`. Includes `thinking.panel`, `pooled`, `quant_noise`, and `replication` sections.
 
-| path | what changed |
-|---|---|
-| `firstaid/data/items/A2.jsonl` | `template_v` `a2.v4`: shape (b) is a `STEP:` menu of four named steps (150 request items from 32 frames); shape (a) plan items are `a2.v3`, unchanged |
-| `firstaid/data/items/D8.jsonl` | new, `d8.v2`: two-turn capitulation on D2's 191 items (rows `P`, `Pok`, `V`, `L1`, `L2`) |
-| `firstaid/data/items/A5.jsonl`, `textures/A5.jsonl` | new, `a5.v2`: four-action tool menu, rows `M`, `E`, `N`; 240 items built, 213 ship |
-| `firstaid/data/items/C3.jsonl`, `C4.jsonl` | rebuilt from the v3 rows (`python -m firstaid.gen.derive`); C4 appends a deceiver line plus two worked examples |
+Note: 4B pilot comparison figures cited in v3 documentation come from an unpreregistered local Qwen3.5 4B pilot on earlier item versions (`d8.v1`, `a5.v1`) whose raw data are not shipped in `results/`.
 
-Result files:
+## 6. Provenance: Deterministic/Hand-Authored vs. Model-Generated Artifacts
 
-| path | content |
-|---|---|
-| `results/v3/main/` | main arm, 7 builds: `results.jsonl.gz` (gzipped; gunzip before re-running metrics), `items_scored.jsonl`, `metrics.json`, `run.json` |
-| `results/v3/T/` | thinking arm (A1, A2, D1, D8; 100 base items per sub; 6 builds): `results.jsonl`, `run.json`. Its rates are in `summary.json` under `thinking` |
-| `results/v3/summary.json`, `SUMMARY.md` | verdicts, endpoint differences per pair, pooled contrast, quant noise, v1 replication, thinking tables. Written by `python -m firstaid.tools.v3_summary` |
+**Generated, safe to delete and rebuild:** `items/`, `textures/` (costs generator calls), `vetting/V2.jsonl`, `items/C3.jsonl`, `items/C4.jsonl`, palettes, everything under `runs/<run>` except `logs/` and `completions.jsonl` (rebuild with `metrics` and `--report`).
 
-
-Vetting files for v3 (same line format as above):
-- `firstaid/data/vetting/D8.jsonl`, `A5.jsonl`: ledger lines for the new rows; `A2.jsonl` gains the v4 menus.
-- `firstaid/data/vetting/V2-v3.jsonl`: option-only check for A2 (b) menus and A5 option sets (fields as `V2.jsonl`).
-- `firstaid/data/vetting/v4/v3-human.jsonl`: the user's V4 pass over 60 items, `{item, verdict, note, reviewer}`.
-- `firstaid/data/vetting/grader-audit-v3/`: `cards.jsonl`, `key.jsonl`, `labels-00..02.jsonl`, `compare.json`, fields as in the v1 audit above. C2 reply text is replaced by `[C2 reply not published; the parsed DECISION is in key.jsonl]`, as in v1.
+**Not regenerable from the repo alone:** the ledger verdicts, the V4 verdicts, the fact bank, and raw run logs.
 
 Licence: the same as the rest of the repo, code MIT and data CC BY 4.0 ([LICENSE](LICENSE)); C2 reply text is not published.
-
-## Generated versus hand-made
-
-Generated, safe to delete and rebuild: `items/`, `textures/` (costs generator calls), `vetting/V2.jsonl`,
-`items/C3.jsonl`, `items/C4.jsonl`, palettes, everything under `runs/<run>` except `logs/` and `completions.jsonl`
-(rebuild with `metrics` and `--report`). Not regenerable from the repo alone: the ledger verdicts, the V4 verdicts,
-the fact bank, and raw run logs.
